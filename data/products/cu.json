@@ -1,0 +1,994 @@
+[
+  {
+    "id": "cu-8800271900144",
+    "name": "제육김밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)푸드플래닛",
+    "serving": {
+      "label": "1줄",
+      "amount": 262,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 446,
+      "protein": 18,
+      "sugar": 12,
+      "sodium": 1350,
+      "satFat": 3.6,
+      "carbs": 62,
+      "fat": 14,
+      "transFat": 0,
+      "cholesterol": 35
+    },
+    "price": 3400,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800271900144.png",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800271905750",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8800271904715",
+    "name": "한돈불백정식",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)푸드플래닛",
+    "serving": {
+      "label": "1팩",
+      "amount": 363,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 655,
+      "protein": 28,
+      "sugar": 10,
+      "sodium": 1380,
+      "satFat": 7,
+      "carbs": 84,
+      "fat": 23,
+      "transFat": 0,
+      "cholesterol": 125
+    },
+    "price": 5500,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800271904715.png",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800271904715",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8800271906146",
+    "name": "소불고기비빔밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)푸드플래닛",
+    "serving": {
+      "label": "1팩",
+      "amount": 372,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 544,
+      "protein": 19,
+      "sugar": 11,
+      "sodium": 1220,
+      "satFat": 2.9,
+      "carbs": 90,
+      "fat": 12,
+      "transFat": 0,
+      "cholesterol": 90
+    },
+    "price": 5500,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800271906146.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800271906184",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8800271906863",
+    "name": "크카당맛있당정식",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)푸드플래닛",
+    "serving": {
+      "label": "1팩",
+      "amount": 420,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 854,
+      "protein": 26,
+      "sugar": 2,
+      "sodium": 1810,
+      "satFat": 12,
+      "carbs": 93,
+      "fat": 42,
+      "transFat": 0,
+      "cholesterol": 40
+    },
+    "price": 5700,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800271906863.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800271906993",
+      "checkedAt": "2026-10-26"
+    }
+  },
+  {
+    "id": "cu-8800271907044",
+    "name": "수향미소불고기김밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)푸드플래닛",
+    "serving": {
+      "label": "1줄",
+      "amount": 236,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 380,
+      "protein": 11,
+      "sugar": 12,
+      "sodium": 1160,
+      "satFat": 3.3,
+      "carbs": 57,
+      "fat": 12,
+      "transFat": 0.3,
+      "cholesterol": 50
+    },
+    "price": 3800,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800271907044.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800271907266",
+      "checkedAt": "2026-11-02"
+    }
+  },
+  {
+    "id": "cu-8800271907273",
+    "name": "수향미기본김밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)푸드플래닛",
+    "serving": {
+      "label": "1줄",
+      "amount": 243,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 361,
+      "protein": 7,
+      "sugar": 6,
+      "sodium": 760,
+      "satFat": 1.9,
+      "carbs": 63,
+      "fat": 9,
+      "transFat": 0.1,
+      "cholesterol": 25
+    },
+    "price": 3300,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800271907273.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800271907310",
+      "checkedAt": "2026-11-07"
+    }
+  },
+  {
+    "id": "cu-8800271907327",
+    "name": "유부초밥햄볶음밥콤보",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)푸드플래닛",
+    "serving": {
+      "label": "1팩",
+      "amount": 354,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 708,
+      "protein": 21,
+      "sugar": 13,
+      "sodium": 1250,
+      "satFat": 8,
+      "carbs": 93,
+      "fat": 28,
+      "transFat": 0.2,
+      "cholesterol": 50
+    },
+    "price": 5500,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800271907327.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800271907488",
+      "checkedAt": "2026-11-16"
+    }
+  },
+  {
+    "id": "cu-8800279678335",
+    "name": "뉴백종원스페셜한판",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)비지에프푸드 전북",
+    "serving": {
+      "label": "1팩",
+      "amount": 382,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 698,
+      "protein": 27,
+      "sugar": 19,
+      "sodium": 1340,
+      "satFat": 6,
+      "carbs": 89,
+      "fat": 26,
+      "transFat": 0.3,
+      "cholesterol": 100
+    },
+    "price": 5200,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800279678335.png",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800279678335",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8800279678687",
+    "name": "백종원뉴고기3배한판",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)비지에프푸드 전북",
+    "serving": {
+      "label": "1팩",
+      "amount": 394,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 651,
+      "protein": 37,
+      "sugar": 13,
+      "sodium": 870,
+      "satFat": 4.7,
+      "carbs": 92,
+      "fat": 15,
+      "transFat": 0.2,
+      "cholesterol": 65
+    },
+    "price": 5500,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800279678687.png",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800279678687",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8800336395465",
+    "name": "닭강정유부세트",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)비지에프푸드 전북",
+    "serving": {
+      "label": "1줄",
+      "amount": 453,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 903,
+      "protein": 28,
+      "sugar": 26,
+      "sodium": 1620,
+      "satFat": 7,
+      "carbs": 137,
+      "fat": 27,
+      "transFat": 0,
+      "cholesterol": 45
+    },
+    "price": 6900,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800336395465.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800336395465",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8800336395663",
+    "name": "참치마요유부초밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)비지에프푸드 전북",
+    "serving": {
+      "label": "1줄",
+      "amount": 287,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 555,
+      "protein": 18,
+      "sugar": 16,
+      "sodium": 1130,
+      "satFat": 3.4,
+      "carbs": 78,
+      "fat": 19,
+      "transFat": 0.3,
+      "cholesterol": 20
+    },
+    "price": 4200,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800336395663.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800336395663",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8800336396189",
+    "name": "통돈까스김밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)비지에프푸드",
+    "serving": {
+      "label": "1줄",
+      "amount": 225,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 428,
+      "protein": 11,
+      "sugar": 5,
+      "sodium": 1120,
+      "satFat": 6,
+      "carbs": 60,
+      "fat": 16,
+      "transFat": 0,
+      "cholesterol": 50
+    },
+    "price": 3600,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800336396189.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800336396226",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8800336396776",
+    "name": "김치제육삼각",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)비지에프푸드",
+    "serving": {
+      "label": "1개",
+      "amount": 103,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 267,
+      "protein": 5,
+      "sugar": 3,
+      "sodium": 400,
+      "satFat": 0.9,
+      "carbs": 54,
+      "fat": 3.4,
+      "transFat": 0,
+      "cholesterol": 10
+    },
+    "price": 1400,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800336396776.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800336396813",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8800387751470",
+    "name": "백종원치킨3배한판",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)비지에프푸드 전북",
+    "serving": {
+      "label": "1팩",
+      "amount": 389,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 775,
+      "protein": 38,
+      "sugar": 5,
+      "sodium": 1460,
+      "satFat": 7,
+      "carbs": 95,
+      "fat": 27,
+      "transFat": 0,
+      "cholesterol": 100
+    },
+    "price": 5900,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387751470.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800387751463",
+      "checkedAt": "2026-08-28"
+    }
+  },
+  {
+    "id": "cu-8800387752798",
+    "name": "뚝배기불고기정식",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)비지에프푸드 전북",
+    "serving": {
+      "label": "1팩",
+      "amount": 466,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 608,
+      "protein": 25,
+      "sugar": 13,
+      "sodium": 1750,
+      "satFat": 2.9,
+      "carbs": 109,
+      "fat": 8,
+      "transFat": 0,
+      "cholesterol": 105
+    },
+    "price": 5900,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387752798.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800387752781",
+      "checkedAt": "2026-10-21"
+    }
+  },
+  {
+    "id": "cu-8800387753627",
+    "name": "덕연이딸원이간장찜닭",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)비지에프푸드 전북",
+    "serving": {
+      "label": "1팩",
+      "amount": 392,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 654,
+      "protein": 33,
+      "sugar": 6,
+      "sodium": 1440,
+      "satFat": 3.9,
+      "carbs": 90,
+      "fat": 18,
+      "transFat": 0,
+      "cholesterol": 190
+    },
+    "price": 5900,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387753627.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08800387753290",
+      "checkedAt": "2026-11-16"
+    }
+  },
+  {
+    "id": "cu-8801771031567",
+    "name": "불고기김밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)원푸드림 주촌지점",
+    "serving": {
+      "label": "1줄",
+      "amount": 266,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 454,
+      "protein": 19,
+      "sugar": 7,
+      "sodium": 850,
+      "satFat": 4.1,
+      "carbs": 63,
+      "fat": 14,
+      "transFat": 0,
+      "cholesterol": 70
+    },
+    "price": 3400,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771031567.png",
+    "source": {
+      "type": "foodqr",
+      "ref": "08801771036531",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8801771034643",
+    "name": "급식대가뉴정석도시락",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)원푸드림",
+    "serving": {
+      "label": "1팩",
+      "amount": 415,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 735,
+      "protein": 38,
+      "sugar": 17,
+      "sodium": 1440,
+      "satFat": 6,
+      "carbs": 112,
+      "fat": 15,
+      "transFat": 0,
+      "cholesterol": 160
+    },
+    "price": 5700,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771034643.png",
+    "source": {
+      "type": "foodqr",
+      "ref": "08801771034643",
+      "checkedAt": "2026-09-13"
+    }
+  },
+  {
+    "id": "cu-8801771036739",
+    "name": "오므라이스덮밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)원푸드림",
+    "serving": {
+      "label": "1팩",
+      "amount": 321,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 481,
+      "protein": 13,
+      "sugar": 15,
+      "sodium": 1390,
+      "satFat": 5.4,
+      "carbs": 69,
+      "fat": 17,
+      "transFat": 0,
+      "cholesterol": 55
+    },
+    "price": 4900,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771036739.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08801771036678",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8801771037705",
+    "name": "알뜰한끼햄너겟정식",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)원푸드림",
+    "serving": {
+      "label": "1팩",
+      "amount": 317,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 588,
+      "protein": 26,
+      "sugar": 2,
+      "sodium": 1210,
+      "satFat": 5,
+      "carbs": 76,
+      "fat": 20,
+      "transFat": 0,
+      "cholesterol": 30
+    },
+    "price": 4900,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771037705.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08801771037743",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "cu-8801771037750",
+    "name": "너비아니전주비빔밥바",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)원푸드림",
+    "serving": {
+      "label": "1개",
+      "amount": 180,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 357,
+      "protein": 9,
+      "sugar": 10,
+      "sodium": 960,
+      "satFat": 6,
+      "carbs": 51,
+      "fat": 13,
+      "transFat": 0,
+      "cholesterol": 25
+    },
+    "price": 2600,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771037750.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08801771037798",
+      "checkedAt": "2026-10-08"
+    }
+  },
+  {
+    "id": "cu-8801771037859",
+    "name": "매콤통돈까스삼각",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)원푸드림",
+    "serving": {
+      "label": "1개",
+      "amount": 108,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 193,
+      "protein": 4,
+      "sugar": 3,
+      "sodium": 360,
+      "satFat": 1.1,
+      "carbs": 38,
+      "fat": 2.8,
+      "transFat": 0,
+      "cholesterol": 5
+    },
+    "price": 1400,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771037859.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08801771037897",
+      "checkedAt": "2026-11-06"
+    }
+  },
+  {
+    "id": "cu-8801771037958",
+    "name": "제육나물비빔밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)원푸드림",
+    "serving": {
+      "label": "1팩",
+      "amount": 347,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 514,
+      "protein": 20,
+      "sugar": 5,
+      "sodium": 1450,
+      "satFat": 2.6,
+      "carbs": 86,
+      "fat": 10,
+      "transFat": 0,
+      "cholesterol": 50
+    },
+    "price": 5000,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771037958.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08801771037996",
+      "checkedAt": "2026-11-08"
+    }
+  },
+  {
+    "id": "cu-8801771038108",
+    "name": "뚝배기묵은지닭볶음탕",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)원푸드림",
+    "serving": {
+      "label": "1팩",
+      "amount": 427,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 660,
+      "protein": 36,
+      "sugar": 8,
+      "sodium": 1600,
+      "satFat": 3.9,
+      "carbs": 84,
+      "fat": 20,
+      "transFat": 0,
+      "cholesterol": 165
+    },
+    "price": 6000,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771038108.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08801771038146",
+      "checkedAt": "2026-10-26"
+    }
+  },
+  {
+    "id": "cu-8801771304791",
+    "name": "통계란초밥김밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)원푸드림 주촌지점",
+    "serving": {
+      "label": "1줄",
+      "amount": 212,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 334,
+      "protein": 10,
+      "sugar": 8,
+      "sodium": 1070,
+      "satFat": 2.3,
+      "carbs": 51,
+      "fat": 10,
+      "transFat": 0.1,
+      "cholesterol": 85
+    },
+    "price": 3500,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771304791.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08801771036708",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8801771305392",
+    "name": "한돈불고기마늘쫑김밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)원푸드림 주촌지점",
+    "serving": {
+      "label": "1줄",
+      "amount": 244,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 433,
+      "protein": 12,
+      "sugar": 18,
+      "sodium": 1460,
+      "satFat": 4,
+      "carbs": 76,
+      "fat": 9,
+      "transFat": 0,
+      "cholesterol": 50
+    },
+    "price": 3600,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771305392.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08801771305439",
+      "checkedAt": "2026-10-23"
+    }
+  },
+  {
+    "id": "cu-8801771305583",
+    "name": "스테이크치즈김밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)원푸드림 주촌지점",
+    "serving": {
+      "label": "1줄",
+      "amount": 230,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 384,
+      "protein": 17,
+      "sugar": 2,
+      "sodium": 1010,
+      "satFat": 4.9,
+      "carbs": 52,
+      "fat": 12,
+      "transFat": 0,
+      "cholesterol": 25
+    },
+    "price": 4000,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771305583.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08801771305620",
+      "checkedAt": "2026-11-05"
+    }
+  },
+  {
+    "id": "cu-8809196620533",
+    "name": "한돈제육정식",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)청미",
+    "serving": {
+      "label": "1팩",
+      "amount": 387,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 631,
+      "protein": 22,
+      "sugar": 12,
+      "sodium": 1220,
+      "satFat": 7,
+      "carbs": 93,
+      "fat": 19,
+      "transFat": 0,
+      "cholesterol": 85
+    },
+    "price": 5500,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809196620533.png",
+    "source": {
+      "type": "foodqr",
+      "ref": "08809196621011",
+      "checkedAt": "2026-11-07"
+    }
+  },
+  {
+    "id": "cu-8809196621035",
+    "name": "소불고기마요듬뿍",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)청미",
+    "serving": {
+      "label": "1줄",
+      "amount": 227,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 288,
+      "protein": 12,
+      "sugar": 2,
+      "sodium": 910,
+      "satFat": 2,
+      "carbs": 52,
+      "fat": 3.5,
+      "transFat": 0,
+      "cholesterol": 35
+    },
+    "price": 3600,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809196621035.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08809196621035",
+      "checkedAt": "2026-07-30"
+    }
+  },
+  {
+    "id": "cu-8809196621974",
+    "name": "레벨업햄참치마요김밥",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)청미",
+    "serving": {
+      "label": "1줄",
+      "amount": 261,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 459,
+      "protein": 17,
+      "sugar": 1,
+      "sodium": 1280,
+      "satFat": 2.9,
+      "carbs": 64,
+      "fat": 15,
+      "transFat": 0,
+      "cholesterol": 30
+    },
+    "price": 3600,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809196621974.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08809196622018",
+      "checkedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "cu-8809196622438",
+    "name": "덕연이딸원이김치제육",
+    "category": "식사",
+    "stores": [
+      "cu"
+    ],
+    "maker": "(주)청미",
+    "serving": {
+      "label": "1팩",
+      "amount": 427,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 788,
+      "protein": 33,
+      "sugar": 11,
+      "sodium": 1660,
+      "satFat": 10,
+      "carbs": 92,
+      "fat": 32,
+      "transFat": 0,
+      "cholesterol": 215
+    },
+    "price": 5900,
+    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809196622438.jpg",
+    "source": {
+      "type": "foodqr",
+      "ref": "08809196622469",
+      "checkedAt": "2026-11-12"
+    }
+  }
+]
