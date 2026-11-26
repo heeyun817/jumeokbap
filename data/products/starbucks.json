@@ -351,7 +351,6 @@
       "transFat": null,
       "cholesterol": null
     },
-    "image": "https://www.istarbucks.co.kr/upload/store/skuimg/2021/07/%5B9300000003468%5D_20210727081659217.jpg",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-110000000-0303",
@@ -1702,7 +1701,6 @@
       "transFat": null,
       "cholesterol": null
     },
-    "image": "https://www.istarbucks.co.kr/upload/store/skuimg/2021/07/%5B9300000003469%5D_20210727081817626.jpg",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-110000000-0304",
@@ -1822,7 +1820,6 @@
       "transFat": null,
       "cholesterol": null
     },
-    "image": "https://www.istarbucks.co.kr/upload/store/skuimg/2021/04/%5B128192%5D_20210415155639126.jpg",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0426",
