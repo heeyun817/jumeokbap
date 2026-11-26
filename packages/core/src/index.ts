@@ -1,2 +1,6 @@
 // Shared product types, validation, serving conversion, and scoring.
-export {};
+
+export * from './taxonomy';
+export * from './product';
+export * from './normalize';
+export * from './validate';
