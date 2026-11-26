@@ -75,6 +75,22 @@ describe('scoreProduct', () => {
     expect(score(lowSugarLunchBox, 'high-protein').score).toBeGreaterThan(score(bigMac, 'high-protein').score);
   });
 
+  it('does not let a sugary latte score well for muscle gain on calories alone', () => {
+    // 제주 까망 라떼 ICED Grande: 440 kcal, 10 g protein, 45 g sugar, 11 g saturated fat.
+    const latte = makeProduct({
+      category: '음료',
+      serving: { label: '1잔', amount: 473, unit: 'g' },
+      nutrition: { kcal: 440, protein: 10, sugar: 45, sodium: 208, satFat: 11, carbs: null, fat: null },
+    });
+    const proteinDrink = makeProduct({
+      category: '음료',
+      serving: { label: '1병', amount: 250, unit: 'mL' },
+      nutrition: { kcal: 120, protein: 20, sugar: 2, sodium: 150, satFat: 0.5, carbs: null, fat: null },
+    });
+    expect(score(latte, 'muscle-gain').score).toBeLessThan(50);
+    expect(score(proteinDrink, 'muscle-gain').score).toBeGreaterThan(85);
+  });
+
   it('gives black coffee full marks for low sugar but nothing for protein', () => {
     expect(score(blackCoffee, 'low-sugar').score).toBe(100);
     expect(score(blackCoffee, 'high-protein').score).toBeLessThan(10);
