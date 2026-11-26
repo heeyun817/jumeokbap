@@ -1,0 +1,43 @@
+# Daily crawl. When product data changes, opens (or updates) a PR for review.
+# Needs: repository secret DATA_GO_KR_SERVICE_KEY, and Settings → Actions →
+# General → "Allow GitHub Actions to create and approve pull requests".
+name: Crawl products
+
+on:
+  schedule:
+    - cron: '0 19 * * *' # 04:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Crawl
+        run: npm run crawl
+        env:
+          DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
+      - name: Open or update the review PR
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: data/daily-crawl
+          add-paths: data/products
+          commit-message: Update product data from the daily crawl
+          title: 상품 데이터 갱신
+          body-path: data/raw/crawl-report.md
+          delete-branch: true
