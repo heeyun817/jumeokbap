@@ -1,5 +1,10 @@
 import type { Metadata, Viewport } from 'next';
+import { Jua } from 'next/font/google';
 import './globals.css';
+
+// 배민 주아체. Google Fonts serves it in unicode-range slices, so a page loads only the
+// glyphs it uses instead of the whole 2MB font.
+const jua = Jua({ weight: '400', variable: '--font-jua', display: 'swap', preload: false });
 
 export const metadata: Metadata = {
   title: { default: '주먹밥', template: '%s | 주먹밥' },
@@ -11,7 +16,7 @@ export const viewport: Viewport = { width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ko">
+    <html lang="ko" className={jua.variable}>
       <body>
         <main>
           {children}

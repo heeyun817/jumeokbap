@@ -2,15 +2,17 @@
 
 import { useState } from 'react';
 
-/** The seller's product photo. Without one (or if it fails to load), a plain "no photo" tile. */
-export function ProductImage({ src, className }: { src?: string; className?: string }) {
-  const [failed, setFailed] = useState(false);
-  if (!src || failed) {
-    return <span className={['photo-missing', className].filter(Boolean).join(' ')}>사진 준비 중</span>;
+export function ProductImage({ src, fallbackBrand }: { src?: string; fallbackBrand?: string }) {
+  const [failedSrc, setFailedSrc] = useState<string>();
+  if (!src || failedSrc === src) {
+    if (!fallbackBrand) return <span className="photo-missing">사진 준비 중</span>;
+    return (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img className="fallback-logo" src={`/brands/${fallbackBrand}.png`} alt="" />
+    );
   }
   return (
-    // Remote store photos: plain <img> so no image proxy or domain config is needed.
     // eslint-disable-next-line @next/next/no-img-element
-    <img className={className} src={src} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
+    <img className="product-photo" src={src} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setFailedSrc(src)} />
   );
 }

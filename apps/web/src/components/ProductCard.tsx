@@ -7,20 +7,19 @@ import { GOAL_METRIC, brandName, nutrientText } from '@/lib/view';
 type Props = {
   ranked: RankedProduct;
   goal: GoalId;
-  showRank: boolean;
   tied: boolean;
   endorsements?: ProductEndorsement[];
 };
 
-export function ProductCard({ ranked, goal, showRank, tied, endorsements }: Props) {
+export function ProductCard({ ranked, goal, tied, endorsements }: Props) {
   const { rank, product, result } = ranked;
   const position = rank === null ? '점수 산정 전' : `${tied ? '공동 ' : ''}${rank}위`;
   return (
     <Link className="product" href={`/product/${product.id}?goal=${goal}`}>
-      <div className="picture"><ProductImage src={product.image} /></div>
+      <div className="picture" data-brand={product.stores[0]}><ProductImage src={product.image} fallbackBrand={product.stores[0]} /></div>
       <div className="product-copy">
         <div className="identity">
-          {showRank && rank !== null ? <span className="position">{position}</span> : <span className="sr-only">{position}</span>}
+          {!tied && rank !== null ? <span className="position">{position}</span> : <span className="sr-only">{position}</span>}
           <span>{brandName(product.stores[0]!)}</span>
         </div>
         <h3>{product.name}</h3>

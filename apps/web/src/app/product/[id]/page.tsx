@@ -53,7 +53,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
               {product.price ? `  참고가 ${formatNumber(product.price)}원` : ''}
             </p>
           </div>
-          <div className="band-stage" aria-hidden="true">
+          <div className="band-stage" data-brand={brand.id} aria-hidden="true">
             <ProductImage src={product.image} />
           </div>
         </div>

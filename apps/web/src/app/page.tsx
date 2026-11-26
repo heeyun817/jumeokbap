@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { BRANDS, CATEGORIES, GOALS, STORE_TYPES, brandsOfStoreType, type StoreType } from '@jumeokbap/core';
-import { ProductCard } from '@/components/ProductCard';
+import { ProductGrid } from '@/components/ProductGrid';
 import { SiteHeader } from '@/components/SiteHeader';
 import { catalog, productCount, ranking } from '@/lib/data';
 import { parseSelection, storeChange, toQuery, type SearchParams } from '@/lib/selection';
@@ -95,18 +95,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
             <small>{scopeLabel(selection)} / {goalName} 기준</small>
           </div>
           {picks.length > 0 ? (
-            <div className="product-grid">
-              {picks.map((r, i) => (
-                <ProductCard
-                  key={r.product.id}
-                  ranked={r}
-                  goal={selection.goal}
-                  showRank={r.rank !== ranked[i - 1]?.rank}
-                  tied={r.rank === ranked[i - 1]?.rank || r.rank === ranked[i + 1]?.rank}
-                  endorsements={data.endorsements.get(r.product.id)}
-                />
-              ))}
-            </div>
+            <ProductGrid visible={picks} ranking={ranked} goal={selection.goal} endorsements={data.endorsements} />
           ) : (
             <p className="empty-state">이 조건에 등록된 상품이 아직 없어요. 다른 브랜드나 카테고리를 골라 보세요.</p>
           )}

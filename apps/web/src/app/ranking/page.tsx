@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { GOALS, formatNumber } from '@jumeokbap/core';
-import { ProductCard } from '@/components/ProductCard';
+import { ProductGrid } from '@/components/ProductGrid';
 import { SiteHeader } from '@/components/SiteHeader';
 import { catalog, ranking } from '@/lib/data';
 import { parseSelection, toQuery, type SearchParams } from '@/lib/selection';
@@ -58,18 +58,7 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
             </p>
           )}
 
-          <div className="product-grid">
-            {shown.map((item, i) => (
-              <ProductCard
-                key={item.product.id}
-                ranked={item}
-                goal={selection.goal}
-                showRank={item.rank !== ranked[i - 1]?.rank}
-                tied={item.rank === ranked[i - 1]?.rank || item.rank === ranked[i + 1]?.rank}
-                endorsements={data.endorsements.get(item.product.id)}
-              />
-            ))}
-          </div>
+          <ProductGrid visible={shown} ranking={ranked} goal={selection.goal} endorsements={data.endorsements} />
 
           {ranked.length > shown.length && (
             <Link className="more" href={`/ranking${toQuery(selection, {}, { limit: String(limit + PAGE) })}`} scroll={false}>
