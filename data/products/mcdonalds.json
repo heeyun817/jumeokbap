@@ -22,6 +22,7 @@
       "transFat": 2,
       "cholesterol": 109
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723563759418.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0021",
@@ -51,67 +52,10 @@
       "transFat": 0,
       "cholesterol": 42
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723563415066.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0027",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mcdonalds-261834f7a5",
-    "name": "창녕갈릭치킨 버거",
-    "category": "식사",
-    "stores": [
-      "mcdonalds"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 298,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 691,
-      "protein": 25,
-      "sugar": 21,
-      "sodium": 1347,
-      "satFat": 5,
-      "carbs": 72,
-      "fat": 35,
-      "transFat": 0,
-      "cholesterol": 69
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-091000000-0212",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mcdonalds-27d5e1be8c",
-    "name": "필레오피쉬 버거",
-    "category": "식사",
-    "stores": [
-      "mcdonalds"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 137,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 343,
-      "protein": 14,
-      "sugar": 6,
-      "sodium": 595,
-      "satFat": 3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-091000000-0127",
       "checkedAt": "2026-10-13"
     }
   },
@@ -198,6 +142,7 @@
       "transFat": 0,
       "cholesterol": 63
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723564188909.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0065",
@@ -227,6 +172,7 @@
       "transFat": 0,
       "cholesterol": 42
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723563975095.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0014",
@@ -256,6 +202,7 @@
       "transFat": 0,
       "cholesterol": 70
     },
+    "image": "https://www.mcdonalds.co.kr/upload/2026/02/Corp_PC_VIEW_%EB%A7%A5%ED%81%AC%EB%A6%AC%ED%94%BC_%EC%B9%98%ED%82%A8_%EB%94%94%EB%9F%AD%EC%8A%A4_772x530_new.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0178",
@@ -285,6 +232,7 @@
       "transFat": 1,
       "cholesterol": 108
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1744956010637.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0233",
@@ -314,6 +262,7 @@
       "transFat": 1,
       "cholesterol": 59
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723564262197.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0001",
@@ -343,6 +292,7 @@
       "transFat": 1,
       "cholesterol": 57
     },
+    "image": "https://www.mcdonalds.co.kr/upload/2025/08/%EB%B9%85%EB%A7%A5%C2%AE_%EC%84%B8%ED%8A%B8.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0056",
@@ -372,6 +322,7 @@
       "transFat": 0,
       "cholesterol": 30
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723563067813.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0096",
@@ -401,6 +352,7 @@
       "transFat": 0,
       "cholesterol": 70
     },
+    "image": "https://www.mcdonalds.co.kr/upload/2026/02/Corp_PC_VIEW_%EB%A7%A5%ED%81%AC%EB%A6%AC%ED%94%BC_%EC%B9%98%ED%82%A8_%ED%81%B4%EB%9E%98%EC%8B%9D_772x530_new.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0179",
@@ -430,6 +382,7 @@
       "transFat": 0,
       "cholesterol": 43
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723562660091.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0177",
@@ -459,125 +412,10 @@
       "transFat": 1,
       "cholesterol": 62
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723563896442.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0039",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mcdonalds-c44c5575d9",
-    "name": "스파이시치킨 스낵랩",
-    "category": "식사",
-    "stores": [
-      "mcdonalds"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 112,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 304,
-      "protein": 12,
-      "sugar": 3,
-      "sodium": 812,
-      "satFat": 3.7,
-      "carbs": 26,
-      "fat": 17,
-      "transFat": 0,
-      "cholesterol": 23
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-091000000-0201",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mcdonalds-c50d5c3270",
-    "name": "창녕갈릭비프 버거",
-    "category": "식사",
-    "stores": [
-      "mcdonalds"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 270,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 675,
-      "protein": 27,
-      "sugar": 19,
-      "sodium": 948,
-      "satFat": 12,
-      "carbs": 62,
-      "fat": 36,
-      "transFat": 1,
-      "cholesterol": 58
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-091000000-0211",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mcdonalds-d2f2efac30",
-    "name": "에그불고기 버거",
-    "category": "식사",
-    "stores": [
-      "mcdonalds"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 222,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 491,
-      "protein": 21,
-      "sugar": 14,
-      "sodium": 748,
-      "satFat": 7,
-      "carbs": 44,
-      "fat": 26,
-      "transFat": 0,
-      "cholesterol": 183
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-091000000-0081",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mcdonalds-d3ecb44e61",
-    "name": "케이준비프 스낵랩",
-    "category": "식사",
-    "stores": [
-      "mcdonalds"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 102,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 308,
-      "protein": 11,
-      "sugar": 4,
-      "sodium": 450,
-      "satFat": 6,
-      "carbs": 23,
-      "fat": 19,
-      "transFat": 0,
-      "cholesterol": 26
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-091000000-0223",
       "checkedAt": "2026-10-13"
     }
   },
@@ -604,6 +442,7 @@
       "transFat": 1,
       "cholesterol": 62
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723563812629.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0111",
@@ -633,38 +472,10 @@
       "transFat": 0,
       "cholesterol": 40
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723563590522.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0066",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mcdonalds-f1c337db84",
-    "name": "더블빅맥 버거",
-    "category": "식사",
-    "stores": [
-      "mcdonalds"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 292,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 803,
-      "protein": 43,
-      "sugar": 7,
-      "sodium": 1077,
-      "satFat": 17,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-091000000-0015",
       "checkedAt": "2026-10-13"
     }
   },
@@ -691,6 +502,7 @@
       "transFat": 0,
       "cholesterol": 54
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723563301214.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0028",
@@ -720,6 +532,7 @@
       "transFat": 1,
       "cholesterol": 60
     },
+    "image": "https://www.mcdonalds.co.kr/upload/product/pcfile/1723563512104.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0020",

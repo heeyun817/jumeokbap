@@ -31,35 +31,6 @@
     }
   },
   {
-    "id": "paik-04a1424a5b",
-    "name": "녹차 빽스치노",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 547,
-      "protein": 10,
-      "sugar": 90,
-      "sodium": 156,
-      "satFat": 7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0828",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-053e23eb35",
     "name": "체리콕콕",
     "category": "음료",
@@ -274,35 +245,6 @@
     }
   },
   {
-    "id": "paik-0daaf32c33",
-    "name": "녹차 빽스치노 소프트",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 753,
-      "protein": 13,
-      "sugar": 103,
-      "sodium": 199,
-      "satFat": 17,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0829",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-1035d75efb",
     "name": "딸기 빽스치노 소프트",
     "category": "음료",
@@ -360,35 +302,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1610",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-12acfda325",
-    "name": "완전수박 주스",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 650,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 260,
-      "protein": 3,
-      "sugar": 53,
-      "sodium": 7,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0094",
       "checkedAt": "2026-10-13"
     }
   },
@@ -542,36 +455,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1424",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-168d487c2a",
-    "name": "깔라만시티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 241,
-      "protein": 0,
-      "sugar": 59,
-      "sodium": 114,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0112",
       "checkedAt": "2026-10-13"
     }
   },
@@ -730,36 +613,6 @@
     }
   },
   {
-    "id": "paik-1b7362cd92",
-    "name": "녹차 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 473,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 482,
-      "protein": 12,
-      "sugar": 63,
-      "sodium": 156,
-      "satFat": 7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723010000-0031",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-1cb3e35e9b",
     "name": "자몽티",
     "variant": "HOT",
@@ -848,36 +701,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-752000000-0187",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-20287a37ce",
-    "name": "오렌지자몽블랙티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 107,
-      "protein": 0.1,
-      "sugar": 25,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-747000000-0015",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1035,65 +858,6 @@
     }
   },
   {
-    "id": "paik-2569ce3e04",
-    "name": "배 에이드",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 650,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 293,
-      "protein": 1,
-      "sugar": 69,
-      "sodium": 85,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0034",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-273b8b0b1b",
-    "name": "블루캔디소다",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 625,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 225,
-      "protein": 0,
-      "sugar": 52,
-      "sodium": 6,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-751000000-0002",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-2f0440933b",
     "name": "밀크티",
     "variant": "ICED",
@@ -1121,36 +885,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-732000000-0241",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-3014e8871b",
-    "name": "블랙펄 밀크티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 511,
-      "protein": 6,
-      "sugar": 60,
-      "sodium": 85,
-      "satFat": 14,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-732000000-0268",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1247,65 +981,6 @@
     }
   },
   {
-    "id": "paik-38bbb45070",
-    "name": "앗메리카노",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 400,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 16,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 4,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0327",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-3a3a478df9",
-    "name": "솜사탕 딸기 밀크 쉐이크",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 582,
-      "protein": 8,
-      "sugar": 90,
-      "sodium": 227,
-      "satFat": 9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1079",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-3a4b2838df",
     "name": "콜드브루 라떼 흑당",
     "category": "음료",
@@ -1363,35 +1038,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-744000000-0015",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-3cabae9cbf",
-    "name": "딸기크림 프라페",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 636,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 611,
-      "protein": 8,
-      "sugar": 74,
-      "sodium": 172,
-      "satFat": 12,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0103",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1458,95 +1104,6 @@
     }
   },
   {
-    "id": "paik-3fe207f57e",
-    "name": "블랙펄 카페 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 426,
-      "protein": 9,
-      "sugar": 59,
-      "sodium": 114,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748110000-0033",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-41a8c12ca8",
-    "name": "원조커피 제로슈거",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 327,
-      "protein": 4,
-      "sugar": 0,
-      "sodium": 71,
-      "satFat": 16,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1537",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-4375d533d1",
-    "name": "퐁당치노 미숫가루",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 611,
-      "protein": 17,
-      "sugar": 74,
-      "sodium": 213,
-      "satFat": 9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1296",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-4400bcbcb4",
     "name": "복숭아 에이드",
     "category": "음료",
@@ -1573,35 +1130,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-742000000-0223",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-4417be8150",
-    "name": "구아바 크림 주스",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 305,
-      "protein": 1.8,
-      "sugar": 36,
-      "sodium": 43,
-      "satFat": 10,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0192",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1664,36 +1192,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0696",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-47212e32fb",
-    "name": "원조커피 제로슈거",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 473,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 374,
-      "protein": 4,
-      "sugar": 0,
-      "sodium": 85,
-      "satFat": 18,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1539",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1789,65 +1287,6 @@
     }
   },
   {
-    "id": "paik-4db6a350a1",
-    "name": "우리쌀 쉐이크",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 533,
-      "protein": 14,
-      "sugar": 48,
-      "sodium": 277,
-      "satFat": 6.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1133",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-51a3326930",
-    "name": "레몬얼그레이티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 107,
-      "protein": 0.1,
-      "sugar": 25,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-726000000-0006",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-5223ef8022",
     "name": "아샷망추",
     "category": "음료",
@@ -1870,68 +1309,10 @@
       "transFat": null,
       "cholesterol": null
     },
+    "image": "https://paikdabang.com/wp-content/uploads/2024/08/%EC%95%84%EC%83%B7%EB%A7%9D%EC%B6%94_%EC%95%84%EC%9D%B4%EC%8A%A4ICED-450x588.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-740000000-0093",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-52486fa6b1",
-    "name": "깔라만시 에이드",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 213,
-      "protein": 1,
-      "sugar": 50,
-      "sodium": 78,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0193",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-532ed5f69f",
-    "name": "삼라봉티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 625,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 269,
-      "protein": 3,
-      "sugar": 54,
-      "sodium": 19,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0011",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2151,36 +1532,6 @@
     }
   },
   {
-    "id": "paik-62e7b8b731",
-    "name": "트로피칼 후르츠티",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 473,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 66,
-      "protein": 0.1,
-      "sugar": 0,
-      "sodium": 5,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0181",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-67c2d46185",
     "name": "콜드브루 라떼 연유",
     "category": "음료",
@@ -2237,35 +1588,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1135",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-69348ad3a6",
-    "name": "미초 석류 에이드",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 142,
-      "protein": 1,
-      "sugar": 32,
-      "sodium": 7,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0222",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2332,35 +1654,6 @@
     }
   },
   {
-    "id": "paik-6d124c4cd9",
-    "name": "아이스티샷추가 아샷추 빽사이즈",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 946,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 293,
-      "protein": 1,
-      "sugar": 68,
-      "sodium": 19,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-740000000-0109",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-6de8f0610a",
     "name": "달달연유 라떼",
     "variant": "ICED",
@@ -2388,181 +1681,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1209",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-6fe756025d",
-    "name": "삼라봉 에이드",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 613,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 208,
-      "protein": 3,
-      "sugar": 42,
-      "sodium": 12,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0044",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-6ffa685f4a",
-    "name": "퐁당치노 바닐라",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 497,
-      "protein": 11,
-      "sugar": 60,
-      "sodium": 213,
-      "satFat": 9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1297",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-70015ea453",
-    "name": "멜론소다",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 473,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 454,
-      "protein": 2,
-      "sugar": 86,
-      "sodium": 76,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0221",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-71bb400a58",
-    "name": "삼라봉티",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 393,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 240,
-      "protein": 1,
-      "sugar": 56,
-      "sodium": 20,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0012",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-725a8d5f8d",
-    "name": "삼라봉 요거트 스무디",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 584,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 450,
-      "protein": 1,
-      "sugar": 68,
-      "sodium": 93,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0225",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-72d802162c",
-    "name": "아이스크러시 멜론",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 348,
-      "protein": 0.5,
-      "sugar": 79.9,
-      "sodium": 50,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1098",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2628,36 +1746,6 @@
     }
   },
   {
-    "id": "paik-7721067629",
-    "name": "미초",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 149,
-      "protein": 1,
-      "sugar": 36,
-      "sodium": 7,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-718000000-0021",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-77b7f2e5ba",
     "name": "콜드브루",
     "variant": "HOT",
@@ -2685,65 +1773,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1630",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-790cbed2a8",
-    "name": "포멜로 크림 주스",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 320,
-      "protein": 2,
-      "sugar": 36,
-      "sodium": 71,
-      "satFat": 10,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0262",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-7968b4144a",
-    "name": "깔라만시티",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 473,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 270,
-      "protein": 1,
-      "sugar": 66,
-      "sodium": 128,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0113",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2809,35 +1838,6 @@
     }
   },
   {
-    "id": "paik-7a9b83392b",
-    "name": "흰둥이도 반한 푸딩밀크 쉐이크",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 639,
-      "protein": 11,
-      "sugar": 74,
-      "sodium": 412,
-      "satFat": 17,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1358",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-7baa8b5d94",
     "name": "바나나 라떼",
     "variant": "HOT",
@@ -2869,36 +1869,6 @@
     }
   },
   {
-    "id": "paik-7ca9e04814",
-    "name": "아임파인 민트티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 50,
-      "protein": 0.1,
-      "sugar": 0,
-      "sodium": 7,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0147",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-7ce6c4a25c",
     "name": "디카페인 콜드브루 라떼",
     "variant": "ICED",
@@ -2926,64 +1896,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1317",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-7dfa7afe83",
-    "name": "배꿀 스무디",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 600,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 486,
-      "protein": 8,
-      "sugar": 83,
-      "sodium": 114,
-      "satFat": 4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0198",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-7e9a6d8f95",
-    "name": "레몬 구아바 크러시",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 270,
-      "protein": 0.8,
-      "sugar": 64,
-      "sodium": 71,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0892",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3232,35 +2144,6 @@
     }
   },
   {
-    "id": "paik-88042dc6a7",
-    "name": "아샷망추 빽사이즈",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 946,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 501,
-      "protein": 3,
-      "sugar": 106,
-      "sodium": 28,
-      "satFat": 0.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-740000000-0094",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-88578f3005",
     "name": "플레인 요거트 스무디",
     "category": "음료",
@@ -3440,36 +2323,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748110000-0092",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-94d022ee5c",
-    "name": "블랙펄 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 398,
-      "protein": 8,
-      "sugar": 51,
-      "sodium": 107,
-      "satFat": 7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0807",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3873,35 +2726,6 @@
     }
   },
   {
-    "id": "paik-a3ae185375",
-    "name": "퐁당치노 원조커피",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 483,
-      "protein": 8,
-      "sugar": 54,
-      "sodium": 107,
-      "satFat": 10,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1298",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-a3b2a3fb70",
     "name": "초코 빽스치노 소프트",
     "category": "음료",
@@ -3959,35 +2783,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1634",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-a4d5b57fe7",
-    "name": "짱구가 좋아하는 푸딩멜론 쉐이크",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 497,
-      "protein": 8,
-      "sugar": 79.9,
-      "sodium": 185,
-      "satFat": 7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1178",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4054,35 +2849,6 @@
     }
   },
   {
-    "id": "paik-ae072893fc",
-    "name": "완전성주참외 주스",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 225,
-      "protein": 3,
-      "sugar": 52,
-      "sodium": 6,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0093",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-af95c50af5",
     "name": "아메리카노",
     "variant": "ICED",
@@ -4145,36 +2911,6 @@
     }
   },
   {
-    "id": "paik-b1b24ae910",
-    "name": "오렌지자몽블랙티",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 473,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 109,
-      "protein": 0,
-      "sugar": 25,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-747000000-0016",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-b62e9c623f",
     "name": "달콤아이스티",
     "category": "음료",
@@ -4201,36 +2937,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-740000000-0061",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-b6466b2325",
-    "name": "아임파인 민트티",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 473,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 57,
-      "protein": 0.3,
-      "sugar": 0,
-      "sodium": 5,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0148",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4358,36 +3064,6 @@
     }
   },
   {
-    "id": "paik-b98fc41879",
-    "name": "빽’s 카페 라떼 빽사이즈",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 950,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 276,
-      "protein": 14,
-      "sugar": 17,
-      "sodium": 143,
-      "satFat": 9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0211",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-ba2a27df66",
     "name": "초코 빽스치노",
     "category": "음료",
@@ -4448,35 +3124,6 @@
     }
   },
   {
-    "id": "paik-be1681a4c6",
-    "name": "미초(석류) 에이드",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 650,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 143,
-      "protein": 1,
-      "sugar": 32,
-      "sodium": 7,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0033",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-c20ecf347b",
     "name": "레몬티",
     "variant": "ICED",
@@ -4508,35 +3155,6 @@
     }
   },
   {
-    "id": "paik-c2503e502b",
-    "name": "성주참외꿀 스무디",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 558,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 352,
-      "protein": 8,
-      "sugar": 64,
-      "sodium": 84,
-      "satFat": 4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0232",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-c3441d3902",
     "name": "바나나 밀크 쉐이크",
     "category": "음료",
@@ -4563,36 +3181,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1015",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-c5e2146d77",
-    "name": "트로피칼 후르츠티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 78,
-      "protein": 0.1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0180",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4683,64 +3271,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-0631",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-c8aff2cddf",
-    "name": "자몽 포멜로 크러시",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 192,
-      "protein": 1,
-      "sugar": 46,
-      "sodium": 57,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1142",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-c9345ae93e",
-    "name": "달고나크런치 아이스크림",
-    "category": "간식",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 250,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 435,
-      "protein": 4.9,
-      "sugar": 60.5,
-      "sodium": 123,
-      "satFat": 15,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-711000000-0019",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4862,35 +3392,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1328",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-cbe4f6f947",
-    "name": "트로피칼팝핑 스무디",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 473,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 454,
-      "protein": 0.7,
-      "sugar": 96,
-      "sodium": 104,
-      "satFat": 0.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1286",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5141,36 +3642,6 @@
     }
   },
   {
-    "id": "paik-db02b53f23",
-    "name": "앗메리카노 빽사이즈",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 950,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 19,
-      "protein": 4,
-      "sugar": 0,
-      "sodium": 10,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0325",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-db071e6741",
     "name": "황금캐모마일티",
     "variant": "ICED",
@@ -5325,36 +3796,6 @@
     }
   },
   {
-    "id": "paik-e1b753f978",
-    "name": "원조커피 제로슈거 빽사이즈",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 946,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 501,
-      "protein": 6,
-      "sugar": 0,
-      "sodium": 114,
-      "satFat": 25,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1538",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-e27df4ce72",
     "name": "딸기 빽스치노",
     "category": "음료",
@@ -5385,36 +3826,6 @@
     }
   },
   {
-    "id": "paik-e612adea18",
-    "name": "레몬얼그레이티",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 473,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 109,
-      "protein": 0,
-      "sugar": 25,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-726000000-0007",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "paik-eb8bc8087e",
     "name": "완전 블루베리 주스",
     "category": "음료",
@@ -5441,36 +3852,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-716000000-0247",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-ebd874c851",
-    "name": "앗메리카노",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 625,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 13,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 6,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0326",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5592,36 +3973,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1280",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-f4d9bbc2d3",
-    "name": "녹차 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 362,
-      "protein": 9,
-      "sugar": 49,
-      "sodium": 114,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723010000-0023",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5776,35 +4127,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-722000000-0006",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "paik-fd8d925f7b",
-    "name": "초코크림 프라페",
-    "category": "음료",
-    "stores": [
-      "paik"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 573,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 562,
-      "protein": 10,
-      "sugar": 70,
-      "sodium": 246,
-      "satFat": 10.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0337",
       "checkedAt": "2026-10-13"
     }
   },

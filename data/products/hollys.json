@@ -1,63 +1,5 @@
 [
   {
-    "id": "hollys-002fdb31e1",
-    "name": "피치 딸기 크러쉬",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 195,
-      "protein": 0,
-      "sugar": 47,
-      "sodium": 11,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0423",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-0105ded983",
-    "name": "티라미수 케이크 쏘스윗박스 파티팩",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 132,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 370,
-      "protein": 7,
-      "sugar": 25,
-      "sodium": 150,
-      "satFat": 11.9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0607",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-027a68e11c",
     "name": "밀크티 라떼",
     "variant": "HOT",
@@ -85,65 +27,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0155",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-05c4de9ba9",
-    "name": "트리플 베리 생크림 라운드 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 231,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 571,
-      "protein": 7,
-      "sugar": 41,
-      "sodium": 104,
-      "satFat": 15.5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0367",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-06b740a0ce",
-    "name": "제주 청귤 그린티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 83,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 153,
-      "protein": 0,
-      "sugar": 34,
-      "sodium": 9,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-717000000-0001",
       "checkedAt": "2026-10-13"
     }
   },
@@ -240,93 +123,6 @@
     }
   },
   {
-    "id": "hollys-0b35c8993d",
-    "name": "자몽 파인 스파클링",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 472,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 212,
-      "protein": 1,
-      "sugar": 51,
-      "sodium": 5,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0080",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-0e67198731",
-    "name": "쿠키앤크림 케이크 쏘스윗박스 파티팩",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 134,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 395,
-      "protein": 4,
-      "sugar": 21,
-      "sodium": 159,
-      "satFat": 16.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0599",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-0e8963d96e",
-    "name": "딸기 치즈케이크 쏘스윗박스",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 127,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 342,
-      "protein": 6,
-      "sugar": 27,
-      "sodium": 152,
-      "satFat": 12,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110330000-0005",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-0f5f9b5f5c",
     "name": "딸기 치즈케익 뚱카롱",
     "category": "간식",
@@ -384,152 +180,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-752000000-0169",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-115af69e58",
-    "name": "쿠키앤크림 케이크 쏘스윗박스",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 135,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 394,
-      "protein": 4,
-      "sugar": 20,
-      "sodium": 134,
-      "satFat": 17.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0598",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-16008722ab",
-    "name": "블루베리 베이글",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 100,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 270,
-      "protein": 10,
-      "sugar": 14,
-      "sodium": 610,
-      "satFat": 1.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-095000000-0131",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-183d2c75d1",
-    "name": "민트초코",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 315,
-      "protein": 5,
-      "sugar": 46,
-      "sodium": 145,
-      "satFat": 7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0137",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-1869b60f6d",
-    "name": "진한 마스카포네 티라미스 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 145,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 434,
-      "protein": 7,
-      "sugar": 25,
-      "sodium": 497,
-      "satFat": 16.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0306",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-1a93c1ebba",
-    "name": "베이컨 포테이토 데니쉬",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 130,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 575,
-      "protein": 31,
-      "sugar": 7,
-      "sodium": 634,
-      "satFat": 12,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-118000000-0077",
       "checkedAt": "2026-10-13"
     }
   },
@@ -688,95 +338,6 @@
     }
   },
   {
-    "id": "hollys-2526a330f9",
-    "name": "티라미수 케이크 쏘스윗박스",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 133,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 378,
-      "protein": 7,
-      "sugar": 25,
-      "sodium": 150,
-      "satFat": 12.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0606",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-25999ffe35",
-    "name": "우리 고구마 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 329,
-      "protein": 9,
-      "sugar": 36,
-      "sodium": 149,
-      "satFat": 6.5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0222",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-25e2b7b825",
-    "name": "프리미엄 블렌드 아메리카노",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 14,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 4,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0648",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-2615046f8f",
     "name": "로얄 밀크티 라떼",
     "variant": "HOT",
@@ -808,35 +369,6 @@
     }
   },
   {
-    "id": "hollys-26a933ba85",
-    "name": "초코칩 콕콕 스콘",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 102,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 480,
-      "protein": 6,
-      "sugar": 16,
-      "sodium": 366,
-      "satFat": 18.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-099000000-0047",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-29a3cb0b79",
     "name": "생크림 가득 카스텔라",
     "category": "간식",
@@ -863,35 +395,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-109000000-0022",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-2a5753a408",
-    "name": "트리플 초코 쿠키",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 80,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 389,
-      "protein": 5,
-      "sugar": 34,
-      "sodium": 128,
-      "satFat": 11,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-131000000-0055",
       "checkedAt": "2026-10-13"
     }
   },
@@ -927,36 +430,6 @@
     }
   },
   {
-    "id": "hollys-2e5dd2e82c",
-    "name": "핫초코",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 315,
-      "protein": 9,
-      "sugar": 39,
-      "sodium": 177,
-      "satFat": 7.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-749000000-0016",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-2fa717a0ab",
     "name": "에스프레소",
     "category": "음료",
@@ -983,93 +456,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1503",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-32bd6c763d",
-    "name": "자이언트 페퍼로니 프레즐",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 120,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 404,
-      "protein": 14,
-      "sugar": 5,
-      "sodium": 757,
-      "satFat": 8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-119000000-0060",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-34bb8145d2",
-    "name": "설향 생딸기 라떼",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 350,
-      "protein": 6,
-      "sugar": 63,
-      "sodium": 92,
-      "satFat": 4.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0812",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-36cd0cc580",
-    "name": "에그 마요 샌드위치",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 250,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 548,
-      "protein": 25,
-      "sugar": 5,
-      "sodium": 830,
-      "satFat": 7.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0205",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1101,66 +487,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-717000000-0019",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-37d130fd2e",
-    "name": "초코",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 365,
-      "protein": 10,
-      "sugar": 41,
-      "sodium": 195,
-      "satFat": 11.5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0932",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-38347f2884",
-    "name": "눈꽃 팥빙수",
-    "variant": "1인",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 347,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 493,
-      "protein": 10,
-      "sugar": 59,
-      "sodium": 184,
-      "satFat": 6.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-709000000-0005",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1222,65 +548,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1169",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-3a6e6c45c2",
-    "name": "우리 고구마 밀크폼 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 290,
-      "protein": 7,
-      "sugar": 26,
-      "sodium": 127,
-      "satFat": 8.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0855",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-3aa25e774d",
-    "name": "부드러운 쿠키 앤 크림 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 141,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 299,
-      "protein": 6,
-      "sugar": 25,
-      "sodium": 183,
-      "satFat": 4.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0161",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1376,65 +643,6 @@
     }
   },
   {
-    "id": "hollys-3e843c4b16",
-    "name": "프리미엄 블렌드 딥 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 110,
-      "protein": 5,
-      "sugar": 8,
-      "sodium": 74,
-      "satFat": 3.5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0646",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-3ec36effc6",
-    "name": "크림치즈비스켓&딸기잼",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 92,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 399,
-      "protein": 6,
-      "sugar": 15,
-      "sodium": 460,
-      "satFat": 13,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-131000000-0053",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-40f7b078e3",
     "name": "블랙아리아 아메리카노",
     "variant": "HOT",
@@ -1462,35 +670,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748080000-0024",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-4134273629",
-    "name": "플레인 베이글&크림치즈",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 138,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 366,
-      "protein": 13,
-      "sugar": 6,
-      "sodium": 598,
-      "satFat": 8.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-095000000-0040",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1553,123 +732,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-717000000-0020",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-4c944e0235",
-    "name": "더블샷 바닐라 딜라이트",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 280,
-      "protein": 11,
-      "sugar": 31,
-      "sodium": 234,
-      "satFat": 8.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0031",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-4e5788ccf7",
-    "name": "트리플 베리 치즈 스윗박스 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 186,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 489,
-      "protein": 6,
-      "sugar": 47,
-      "sodium": 100,
-      "satFat": 13.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0369",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-4f731600f6",
-    "name": "치킨 크림 리조또",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 241,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 446,
-      "protein": 15,
-      "sugar": 4,
-      "sodium": 523,
-      "satFat": 11.9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D201-013000000-0002",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-4fa669156d",
-    "name": "수플레 오믈렛 라이스",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 243,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 406,
-      "protein": 12,
-      "sugar": 6,
-      "sodium": 1191,
-      "satFat": 6.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D201-028000000-0001",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1827,64 +889,6 @@
     }
   },
   {
-    "id": "hollys-54bf0f0ebf",
-    "name": "민트 초코칩 할리치노",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 439,
-      "protein": 7,
-      "sugar": 57,
-      "sodium": 227,
-      "satFat": 12.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0990",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-55733baf0a",
-    "name": "콜드브루 모카 할리치노",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 322,
-      "protein": 6,
-      "sugar": 37,
-      "sodium": 177,
-      "satFat": 10.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1258",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-57d58762f8",
     "name": "페퍼민트",
     "variant": "ICED",
@@ -1916,64 +920,6 @@
     }
   },
   {
-    "id": "hollys-5850ed1350",
-    "name": "스파이시 씨푸드 리조또",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 241,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 357,
-      "protein": 14,
-      "sugar": 6,
-      "sodium": 665,
-      "satFat": 6.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D201-013000000-0001",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-5acf897d92",
-    "name": "한라산 녹차 치즈 바스크 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 181,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 637,
-      "protein": 10,
-      "sugar": 29,
-      "sodium": 340,
-      "satFat": 30.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0398",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-5d2edf25d3",
     "name": "아이스크림 크로플",
     "category": "간식",
@@ -2000,65 +946,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-142000000-0165",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-5d99c33dd4",
-    "name": "핫초코",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 251,
-      "protein": 6,
-      "sugar": 34,
-      "sodium": 127,
-      "satFat": 5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-749000000-0013",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-5f7c1a5e7b",
-    "name": "수박 달달 스무디",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 311,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 246,
-      "protein": 1,
-      "sugar": 58,
-      "sodium": 9,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0234",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2243,123 +1130,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-716000000-0252",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-67a3fcd2ca",
-    "name": "피치 딸기 블렌디드",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 195,
-      "protein": 0,
-      "sugar": 47,
-      "sodium": 11,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1339",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-684056693f",
-    "name": "블루베리 베이글&크림치즈",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 138,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 371,
-      "protein": 12,
-      "sugar": 7,
-      "sodium": 646,
-      "satFat": 8.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-095000000-0009",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-6933e62146",
-    "name": "딸기 쿠키앤크림 크레이프",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 163,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 482,
-      "protein": 7,
-      "sugar": 20,
-      "sodium": 222,
-      "satFat": 18.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0556",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-696f109695",
-    "name": "우리 고구마 밀크폼 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 382,
-      "protein": 9,
-      "sugar": 35,
-      "sodium": 170,
-      "satFat": 9.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0856",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2549,36 +1319,6 @@
     }
   },
   {
-    "id": "hollys-72e8f62b86",
-    "name": "그린티 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 198,
-      "protein": 6,
-      "sugar": 27,
-      "sodium": 92,
-      "satFat": 4.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0057",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-7316899447",
     "name": "오렌지 당근 착즙 주스",
     "category": "음료",
@@ -2701,94 +1441,6 @@
     }
   },
   {
-    "id": "hollys-7832d2c816",
-    "name": "햄치즈 스크램블 토스트",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 100,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 290,
-      "protein": 11,
-      "sugar": 7,
-      "sodium": 690,
-      "satFat": 7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-115000000-0038",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-79a39b9ca9",
-    "name": "민트초코 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 471,
-      "protein": 10,
-      "sugar": 55,
-      "sodium": 280,
-      "satFat": 15.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0765",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-7ba0d04ef9",
-    "name": "레몬 글라세 마들렌",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 44,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 172,
-      "protein": 2,
-      "sugar": 11,
-      "sodium": 76,
-      "satFat": 7.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-087000000-0055",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-7c0abb59c3",
     "name": "클래식 휘낭시에",
     "category": "간식",
@@ -2815,35 +1467,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-087000000-0070",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-7f9714c291",
-    "name": "BELT 클럽 샌드위치",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 190,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 441,
-      "protein": 18,
-      "sugar": 6,
-      "sodium": 960,
-      "satFat": 8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0005",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2909,93 +1532,6 @@
     }
   },
   {
-    "id": "hollys-80b22f46cf",
-    "name": "복숭아 발그레 스무디",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 360,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 353,
-      "protein": 2,
-      "sugar": 76,
-      "sodium": 25,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0202",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-81bbd3d844",
-    "name": "트리플 초코 라운드 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 191,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 529,
-      "protein": 10,
-      "sugar": 27,
-      "sodium": 164,
-      "satFat": 19.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0370",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-821ae4c9f1",
-    "name": "햄&치즈 프레시 샌드위치",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 217,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 414,
-      "protein": 19,
-      "sugar": 4,
-      "sodium": 833,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096434400-0002",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-827da777d9",
     "name": "카페모카",
     "variant": "ICED",
@@ -3023,65 +1559,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748120000-0039",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-82c336aa2c",
-    "name": "그린티 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 258,
-      "protein": 9,
-      "sugar": 31,
-      "sodium": 138,
-      "satFat": 6.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0061",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-84f74bfc97",
-    "name": "페스토 햄 모짜렐라 샌드위치",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 185,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 450,
-      "protein": 25,
-      "sugar": 8,
-      "sodium": 1010,
-      "satFat": 4.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0098",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3117,36 +1594,6 @@
     }
   },
   {
-    "id": "hollys-89cf947ae6",
-    "name": "리스트레또 딜라이트",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 166,
-      "protein": 6,
-      "sugar": 18,
-      "sodium": 92,
-      "satFat": 4.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0104",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-8a6bf0af9e",
     "name": "유자 캐모마일",
     "variant": "ICED",
@@ -3174,64 +1621,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-745000000-0055",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-8bb1274bad",
-    "name": "모카번 베이글",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 115,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 320,
-      "protein": 9,
-      "sugar": 9,
-      "sodium": 480,
-      "satFat": 3.5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-095000000-0129",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-8ed07741cf",
-    "name": "트러플 머쉬룸 수프볼",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 181,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 322,
-      "protein": 10,
-      "sugar": 7,
-      "sodium": 722,
-      "satFat": 3.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D204-185000000-0011",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3328,64 +1717,6 @@
     }
   },
   {
-    "id": "hollys-93c8e618b9",
-    "name": "콘 치즈 데니쉬",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 135,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 583,
-      "protein": 11,
-      "sugar": 8,
-      "sodium": 581,
-      "satFat": 18,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-118000000-0081",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-9418c66b28",
-    "name": "허니바게트볼",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 128,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 468,
-      "protein": 9,
-      "sugar": 12,
-      "sodium": 608,
-      "satFat": 4.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-090000000-0059",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-94985a435a",
     "name": "해남 녹차",
     "variant": "HOT",
@@ -3444,64 +1775,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1245",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-95713b61b2",
-    "name": "그릴드 치킨 샐러드",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 203,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 201,
-      "protein": 13,
-      "sugar": 10,
-      "sodium": 639,
-      "satFat": 1.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D214-640000000-0002",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-9631f696f8",
-    "name": "치즈 에그 브리오슈",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 140,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 388,
-      "protein": 14,
-      "sugar": 9,
-      "sodium": 840,
-      "satFat": 8.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0215",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3628,36 +1901,6 @@
     }
   },
   {
-    "id": "hollys-9bb4daed8b",
-    "name": "애플망고 치즈 케이크 빙수",
-    "variant": "1인",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 273,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 317,
-      "protein": 5,
-      "sugar": 45,
-      "sodium": 134,
-      "satFat": 7.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-709000000-0068",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-9eea92e58b",
     "name": "레몬 생강차",
     "variant": "HOT",
@@ -3689,65 +1932,6 @@
     }
   },
   {
-    "id": "hollys-9ef6b221ee",
-    "name": "더블샷 바닐라 딜라이트",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 223,
-      "protein": 7,
-      "sugar": 25,
-      "sodium": 170,
-      "satFat": 6.9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0030",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-a0cc963060",
-    "name": "반반마요 에그 감자 샌드위치",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 285,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 684,
-      "protein": 26,
-      "sugar": 9,
-      "sodium": 1576,
-      "satFat": 6.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0032",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-a233c8e845",
     "name": "복숭아 얼그레이",
     "variant": "HOT",
@@ -3775,35 +1959,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-734000000-0008",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-a5baf143d6",
-    "name": "헤이즐넛 초코칩 할리치노",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 453,
-      "protein": 9,
-      "sugar": 51,
-      "sodium": 202,
-      "satFat": 14.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1356",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3899,35 +2054,6 @@
     }
   },
   {
-    "id": "hollys-a95fd86cdd",
-    "name": "더블베리숲 치즈 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 921,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 3481,
-      "protein": 64.1,
-      "sugar": 216.3,
-      "sodium": 2303,
-      "satFat": 136.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0046",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-ab8fed3421",
     "name": "디카페인 바닐라 딜라이트",
     "variant": "HOT",
@@ -3959,35 +2085,6 @@
     }
   },
   {
-    "id": "hollys-abc7b69af8",
-    "name": "할리베어 초코홀릭 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 121,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 433,
-      "protein": 6,
-      "sugar": 37,
-      "sodium": 151,
-      "satFat": 16.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110310000-0009",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-ad194d8e3b",
     "name": "콜드브루 라떼",
     "variant": "ICED",
@@ -4015,35 +2112,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1598",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-ad84d80e64",
-    "name": "얼그레이 쉬폰 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 581,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 1749,
-      "protein": 21,
-      "sugar": 112,
-      "sodium": 988,
-      "satFat": 93.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0264",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4105,94 +2173,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-087000000-0067",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-b3adfdc564",
-    "name": "소프트 잠봉뵈르 샌드위치",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 175,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 485,
-      "protein": 16,
-      "sugar": 5,
-      "sodium": 961,
-      "satFat": 14,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0042",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-b4af347856",
-    "name": "핑크 스트로베리머치 라운드 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 293,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 604,
-      "protein": 10,
-      "sugar": 50,
-      "sodium": 316,
-      "satFat": 20.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0609",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-b70f60d6ec",
-    "name": "민트초코 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 379,
-      "protein": 5,
-      "sugar": 48,
-      "sodium": 202,
-      "satFat": 12,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0757",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4288,36 +2268,6 @@
     }
   },
   {
-    "id": "hollys-ba48914624",
-    "name": "눈꽃 팥빙수",
-    "variant": "2인",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 627,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 878,
-      "protein": 19.9,
-      "sugar": 107.8,
-      "sodium": 345,
-      "satFat": 8.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-709000000-0006",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-bb0b9b94bd",
     "name": "얼그레이",
     "variant": "ICED",
@@ -4345,35 +2295,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-753000000-0082",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-bc56a906bc",
-    "name": "크랜베리 화이트 초코 쿠키",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 80,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 373,
-      "protein": 4,
-      "sugar": 38,
-      "sodium": 103,
-      "satFat": 9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-131000000-0050",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4409,152 +2330,6 @@
     }
   },
   {
-    "id": "hollys-c01d25775e",
-    "name": "콰트로 치즈 프레즐",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 120,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 392,
-      "protein": 16,
-      "sugar": 4,
-      "sodium": 1020,
-      "satFat": 10,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-119000000-0061",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-c626dcd616",
-    "name": "트리플 베리 요거트 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 100,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 280,
-      "protein": 4,
-      "sugar": 22,
-      "sodium": 131,
-      "satFat": 9.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0601",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-c8e9a60963",
-    "name": "다크초코칩 할리치노",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 545,
-      "protein": 7,
-      "sugar": 47,
-      "sodium": 28,
-      "satFat": 20.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0047",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-c8ee8fb254",
-    "name": "프리미엄 블렌드 딥 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 142,
-      "protein": 7,
-      "sugar": 10,
-      "sodium": 99,
-      "satFat": 4.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0647",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-ca9274ac2a",
-    "name": "트리플 베리 생크림 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 104,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 268,
-      "protein": 4,
-      "sugar": 4,
-      "sodium": 105,
-      "satFat": 9.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0368",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-caedb83444",
     "name": "올리브 베이컨 파니니",
     "category": "식사",
@@ -4581,35 +2356,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-096000000-0212",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-cb9564cb43",
-    "name": "베리베리 딸기 요거트 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 112,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 286,
-      "protein": 4,
-      "sugar": 22,
-      "sodium": 130,
-      "satFat": 8.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0571",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4641,36 +2387,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1277",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-d0fbbf5dba",
-    "name": "민트초코",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 418,
-      "protein": 9,
-      "sugar": 54,
-      "sodium": 223,
-      "satFat": 10.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0138",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4797,35 +2513,6 @@
     }
   },
   {
-    "id": "hollys-d6993c4567",
-    "name": "딸기 치즈케이크 할리치노",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 414,
-      "protein": 5,
-      "sugar": 59,
-      "sodium": 166,
-      "satFat": 10.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0871",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-d8bbe229d1",
     "name": "청포도 스파클링",
     "category": "음료",
@@ -4886,36 +2573,6 @@
     }
   },
   {
-    "id": "hollys-db8e1bc3c8",
-    "name": "애플망고 치즈 케이크 빙수",
-    "variant": "2인",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 565,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 650,
-      "protein": 10,
-      "sugar": 89.8,
-      "sodium": 277,
-      "satFat": 15.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-709000000-0069",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-deb6d67f18",
     "name": "더블 초코 뚱카롱",
     "category": "간식",
@@ -4942,65 +2599,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-086000000-0152",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-dff40fecdd",
-    "name": "클래식 버터 스콘 & 딸기잼",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 112,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 476,
-      "protein": 6,
-      "sugar": 17,
-      "sodium": 446,
-      "satFat": 15.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-099000000-0049",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-e2e8a9ec17",
-    "name": "프리미엄 블렌드 아메리카노",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 14,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 4,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0649",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5066,35 +2664,6 @@
     }
   },
   {
-    "id": "hollys-e33ca9f4a8",
-    "name": "닭가슴살 프레시 샌드위치",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 237,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 422,
-      "protein": 21,
-      "sugar": 9,
-      "sodium": 889,
-      "satFat": 5.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096060000-0001",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-e51ced177c",
     "name": "크랜베리 치킨 샌드위치",
     "category": "식사",
@@ -5121,65 +2690,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-096000000-0075",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-e7f4ef5992",
-    "name": "우리 고구마 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 237,
-      "protein": 6,
-      "sugar": 26,
-      "sodium": 106,
-      "satFat": 4.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0221",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-e86eabbccd",
-    "name": "딸기는 파티 중",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 145,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 315,
-      "protein": 6,
-      "sugar": 28,
-      "sodium": 133,
-      "satFat": 9.9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0558",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5246,35 +2756,6 @@
     }
   },
   {
-    "id": "hollys-eb889aa84c",
-    "name": "설향 딸기 미니 케이크",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 133,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 281,
-      "protein": 3,
-      "sugar": 22,
-      "sodium": 176,
-      "satFat": 10.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0574",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-eba7aec456",
     "name": "얼그레이",
     "variant": "HOT",
@@ -5306,65 +2787,6 @@
     }
   },
   {
-    "id": "hollys-f10dee808d",
-    "name": "설향 생딸기 주스",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 156,
-      "protein": 1,
-      "sugar": 33,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0237",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-f2881d4139",
-    "name": "리스트레또 딜라이트",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 312,
-      "protein": 12,
-      "sugar": 34,
-      "sodium": 177,
-      "satFat": 8.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0105",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-f52ce0364b",
     "name": "사과 비트 착즙 주스",
     "category": "음료",
@@ -5391,35 +2813,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-716000000-0228",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-f57ce0ebd4",
-    "name": "그린티 할리치노",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 280,
-      "protein": 6,
-      "sugar": 56,
-      "sodium": 127,
-      "satFat": 1.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0027",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5576,65 +2969,6 @@
     }
   },
   {
-    "id": "hollys-f8a86ae6eb",
-    "name": "초코",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 354,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 304,
-      "protein": 7,
-      "sugar": 36,
-      "sodium": 145,
-      "satFat": 9.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0931",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-f8bcbbecc7",
-    "name": "딸기 치즈케이크 뚱카롱",
-    "category": "간식",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 30,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 185,
-      "protein": 2,
-      "sugar": 26,
-      "sodium": 15,
-      "satFat": 3.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-086000000-0155",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "hollys-fa9f458895",
     "name": "유자몽 스파클링",
     "category": "음료",
@@ -5692,35 +3026,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-745000000-0056",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "hollys-fe0a26eb58",
-    "name": "올리브 베이컨 치아바타 샌드위치",
-    "category": "식사",
-    "stores": [
-      "hollys"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 198,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 560,
-      "protein": 25,
-      "sugar": 3,
-      "sodium": 1111,
-      "satFat": 7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0054",
       "checkedAt": "2026-10-13"
     }
   }

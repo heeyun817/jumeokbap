@@ -31,35 +31,6 @@
     }
   },
   {
-    "id": "ediya-0144061df0",
-    "name": "크림치즈 머핀",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 110,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 432,
-      "protein": 7,
-      "sugar": 27,
-      "sodium": 472,
-      "satFat": 5.6,
-      "carbs": 50,
-      "fat": 23,
-      "transFat": 0,
-      "cholesterol": 48
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-087000000-0026",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-01e9b08aed",
     "name": "흑임자 크림라떼",
     "variant": "ICED · R",
@@ -122,64 +93,6 @@
     }
   },
   {
-    "id": "ediya-051e19a7f1",
-    "name": "스트로베리 치즈 마카롱",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 30,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 130,
-      "protein": 2,
-      "sugar": 7,
-      "sodium": 20,
-      "satFat": 4.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-086000000-0051",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-055c44ac52",
-    "name": "생과일 수박 주스",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 137,
-      "protein": 2,
-      "sugar": 23,
-      "sodium": 25,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0065",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-0589d422a9",
     "name": "살얼음 식혜",
     "variant": "ICED · EX",
@@ -238,66 +151,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1295",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-05eeb406ae",
-    "name": "홍시 동동 수정과",
-    "variant": "ICED · R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 224,
-      "protein": 1,
-      "sugar": 45,
-      "sodium": 25,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-736000000-0018",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-07ca7f19b1",
-    "name": "원터 화이트 뱅쇼",
-    "variant": "HOT · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 345,
-      "protein": 1,
-      "sugar": 68,
-      "sodium": 26,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-733000000-0024",
       "checkedAt": "2026-10-13"
     }
   },
@@ -390,65 +243,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1429",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-0b51f54f26",
-    "name": "니트로커피",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0017",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-0bec62f25e",
-    "name": "제로슈가 아이스티",
-    "variant": "R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 8,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-740000000-0122",
       "checkedAt": "2026-10-13"
     }
   },
@@ -607,35 +401,6 @@
     }
   },
   {
-    "id": "ediya-11aa50012c",
-    "name": "양송이 수프",
-    "category": "식사",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 200,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 250,
-      "protein": 3,
-      "sugar": 4,
-      "sodium": 450,
-      "satFat": 16,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D204-185000000-0002",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-121d5559ea",
     "name": "디카페인 카페 모카",
     "variant": "HOT · EX",
@@ -760,36 +525,6 @@
     }
   },
   {
-    "id": "ediya-137207722b",
-    "name": "디카페인 콜드브루 니트로",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 8,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1311",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-13fb237703",
     "name": "디카페인 민트 모카",
     "variant": "ICED",
@@ -821,35 +556,6 @@
     }
   },
   {
-    "id": "ediya-14fba568dc",
-    "name": "메이플 넛 프레드",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 240,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 850,
-      "protein": 13,
-      "sugar": 39,
-      "sodium": 744,
-      "satFat": 27,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-124000000-0048",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-158f571732",
     "name": "바닐라 라떼",
     "variant": "HOT",
@@ -877,35 +583,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-0166",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-16008722ab",
-    "name": "블루베리 베이글",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 100,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 280,
-      "protein": 7,
-      "sugar": 9,
-      "sodium": 420,
-      "satFat": 1.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-095000000-0012",
       "checkedAt": "2026-10-13"
     }
   },
@@ -971,36 +648,6 @@
     }
   },
   {
-    "id": "ediya-18c1dee80c",
-    "name": "스프링 캐모마일",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 8,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-752000000-0140",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-18c9081a22",
     "name": "배 모과차",
     "variant": "ICED · R",
@@ -1058,125 +705,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1498",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-19de23bf67",
-    "name": "홀리데이 레드뱅쇼",
-    "variant": "ICED · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 313,
-      "protein": 1,
-      "sugar": 62,
-      "sodium": 88,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-733000000-0027",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-1aa6807379",
-    "name": "피치얼그레이",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 8,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-734000000-0004",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-1ae1f509fe",
-    "name": "초코칩 머핀",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 110,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 395,
-      "protein": 6,
-      "sugar": 26,
-      "sodium": 435,
-      "satFat": 3.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-087000000-0066",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-1b7362cd92",
-    "name": "녹차 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 253,
-      "protein": 9,
-      "sugar": 30,
-      "sodium": 150,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723010000-0029",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1396,95 +924,6 @@
     }
   },
   {
-    "id": "ediya-217a1c50da",
-    "name": "제로슈가 아샷추",
-    "variant": "R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-740000000-0121",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-2197fca6c4",
-    "name": "홍시 동동 수정과",
-    "variant": "ICED · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 333,
-      "protein": 1,
-      "sugar": 67,
-      "sodium": 27,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-736000000-0017",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-2210a84d7f",
-    "name": "카라멜 플랫치노",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 356,
-      "protein": 2.1,
-      "sugar": 40.5,
-      "sodium": 190,
-      "satFat": 15.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0356",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-222de5e33d",
     "name": "카푸치노",
     "variant": "HOT",
@@ -1512,35 +951,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748130000-0027",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-223e05e554",
-    "name": "디카페인 콜드브루 티라미수",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 344,
-      "protein": 7,
-      "sugar": 36,
-      "sodium": 195,
-      "satFat": 8.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0089",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1638,65 +1048,6 @@
     }
   },
   {
-    "id": "ediya-2493288b98",
-    "name": "에스프레소 콘파냐",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 40,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 47,
-      "protein": 1,
-      "sugar": 2,
-      "sodium": 8,
-      "satFat": 3.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1516",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-2567667244",
-    "name": "소고기 브리또",
-    "category": "식사",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 160,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 421,
-      "protein": 13,
-      "sugar": 9,
-      "sodium": 520,
-      "satFat": 3.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-083000000-0027",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-264c1006a2",
     "name": "디카페인 카라멜 마끼아또",
     "variant": "ICED · EX",
@@ -1724,35 +1075,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748100000-0005",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-2680895c61",
-    "name": "팥인절미 1인빙수",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 333,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 569,
-      "protein": 11,
-      "sugar": 53,
-      "sodium": 216,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-709000000-0171",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1788,64 +1110,6 @@
     }
   },
   {
-    "id": "ediya-2832636abf",
-    "name": "커피 플랫치노",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 182,
-      "protein": 1.6,
-      "sugar": 26.1,
-      "sodium": 116,
-      "satFat": 3.5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0361",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-29135e5488",
-    "name": "콜드브루 아메리카노",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748080000-0105",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-29cebe714c",
     "name": "디카페인 카페 모카",
     "variant": "ICED · L",
@@ -1873,94 +1137,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748120000-0004",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-29e9255a98",
-    "name": "더블 토피넛 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 509,
-      "protein": 8,
-      "sugar": 47,
-      "sodium": 277,
-      "satFat": 21,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0095",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-2b397d8852",
-    "name": "산딸기 마카롱",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 27,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 102,
-      "protein": 2,
-      "sugar": 17,
-      "sodium": 25,
-      "satFat": 1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-086000000-0042",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-2bc0b1a35c",
-    "name": "토피넛 아이스크림 크로플",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 262,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 605,
-      "protein": 11,
-      "sugar": 20,
-      "sodium": 485,
-      "satFat": 13,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-103000000-0135",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2025,36 +1201,6 @@
     }
   },
   {
-    "id": "ediya-2e819dd380",
-    "name": "디카페인 민트 모히또 라떼",
-    "variant": "HOT · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 677,
-      "protein": 8,
-      "sugar": 44,
-      "sodium": 234,
-      "satFat": 37,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0680",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-2ecc26614e",
     "name": "크림치즈 와플",
     "category": "간식",
@@ -2081,66 +1227,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-103000000-0215",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-2f0440933b",
-    "name": "밀크티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 166,
-      "protein": 6,
-      "sugar": 20,
-      "sodium": 87,
-      "satFat": 3.9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-732000000-0243",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-30377b2413",
-    "name": "석류 애플라임",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 219,
-      "protein": 1,
-      "sugar": 42,
-      "sodium": 8,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0145",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2172,35 +1258,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0677",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-31ff72c965",
-    "name": "토피넛 꽈루아상",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 117,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 388,
-      "protein": 7,
-      "sugar": 21,
-      "sodium": 273,
-      "satFat": 8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-111000000-0056",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2261,35 +1318,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-095000000-0148",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-3affea022f",
-    "name": "아이스크림 호떡",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 285,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 522,
-      "protein": 14,
-      "sugar": 13,
-      "sodium": 567,
-      "satFat": 15,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-125000000-0002",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2417,35 +1445,6 @@
     }
   },
   {
-    "id": "ediya-406a44ebe9",
-    "name": "바닐라 오트 콜드브루",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 207,
-      "protein": 2,
-      "sugar": 16,
-      "sodium": 149,
-      "satFat": 4.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1441",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-41f6a3da9e",
     "name": "디카페인 카페 모카",
     "variant": "ICED · EX",
@@ -2508,65 +1507,6 @@
     }
   },
   {
-    "id": "ediya-42bafb961c",
-    "name": "제주청귤 오리지널",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 219,
-      "protein": 0.5,
-      "sugar": 50.8,
-      "sodium": 4,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-717000000-0005",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-42be248962",
-    "name": "디카페인 콜드브루 크림넛",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 253,
-      "protein": 6,
-      "sugar": 29,
-      "sodium": 99,
-      "satFat": 6.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0088",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-43037b4056",
     "name": "디카페인 화이트 초콜릿 모카",
     "variant": "HOT · L",
@@ -2594,64 +1534,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1343",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-43318bcad7",
-    "name": "떠먹는 티라미수 케이크",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 150,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 395,
-      "protein": 4,
-      "sugar": 32,
-      "sodium": 105,
-      "satFat": 14,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0078",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-45ad5f3538",
-    "name": "디카페인 바닐라 오트 콜드브루",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 207,
-      "protein": 2,
-      "sugar": 16,
-      "sodium": 149,
-      "satFat": 4.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1287",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2811,36 +1693,6 @@
     }
   },
   {
-    "id": "ediya-47efa64265",
-    "name": "밀크티",
-    "variant": "ICED · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 170,
-      "protein": 5.4,
-      "sugar": 22,
-      "sodium": 87,
-      "satFat": 3.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-732000000-0019",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-489a65f313",
     "name": "대파베이컨 크림치즈 베이글",
     "category": "간식",
@@ -2898,36 +1750,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748110000-0017",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-491f227721",
-    "name": "석류 오리지널",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 211,
-      "protein": 0,
-      "sugar": 42,
-      "sodium": 4,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0146",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3024,36 +1846,6 @@
     }
   },
   {
-    "id": "ediya-4af3fa9a9e",
-    "name": "홀리데이 레드뱅쇼",
-    "variant": "ICED · R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 203,
-      "protein": 1,
-      "sugar": 38,
-      "sodium": 54,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-733000000-0028",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-4b6f0983ef",
     "name": "카라멜마끼야또",
     "variant": "ICED",
@@ -3111,64 +1903,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-745000000-0027",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-4beeeeb0e3",
-    "name": "블루베리 머핀",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 110,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 433,
-      "protein": 6,
-      "sugar": 29,
-      "sodium": 499,
-      "satFat": 4.6,
-      "carbs": 50,
-      "fat": 23,
-      "transFat": 0,
-      "cholesterol": 53
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-087000000-0005",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-4cbda3eebe",
-    "name": "꿀호떡",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 80,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 224,
-      "protein": 5,
-      "sugar": 11,
-      "sodium": 180,
-      "satFat": 1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-125000000-0007",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3265,36 +1999,6 @@
     }
   },
   {
-    "id": "ediya-4f1393d631",
-    "name": "스프링 캐모마일",
-    "variant": "ICED · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 14,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 7,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-752000000-0141",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-50dfc87eec",
     "name": "달고나 라떼",
     "variant": "HOT",
@@ -3356,35 +2060,6 @@
     }
   },
   {
-    "id": "ediya-515fca14d4",
-    "name": "레몬 마스카포네 케이크",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 96,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 216,
-      "protein": 4,
-      "sugar": 20,
-      "sodium": 68,
-      "satFat": 3.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0099",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-52a4467d0e",
     "name": "자몽차",
     "variant": "HOT",
@@ -3416,36 +2091,6 @@
     }
   },
   {
-    "id": "ediya-546072f400",
-    "name": "디카페인 민트 모히또 라떼",
-    "variant": "ICED · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 558,
-      "protein": 6,
-      "sugar": 41,
-      "sodium": 184,
-      "satFat": 28,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0678",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-56b0350fc0",
     "name": "퓨어 페퍼민트",
     "variant": "HOT",
@@ -3473,35 +2118,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-752000000-0178",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-5752a85008",
-    "name": "디카페인 콜드브루 아메리카노",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 8,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748080000-0016",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3599,122 +2215,6 @@
     }
   },
   {
-    "id": "ediya-590caf7809",
-    "name": "디카페인 콜드브루 화이트 비엔나",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 265,
-      "protein": 5,
-      "sugar": 32,
-      "sodium": 120,
-      "satFat": 8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1331",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-59e10da94b",
-    "name": "생딸기 라떼",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 215,
-      "protein": 5,
-      "sugar": 28,
-      "sodium": 75,
-      "satFat": 3.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0177",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-5a712f9253",
-    "name": "꿀오란다",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 30,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 150,
-      "protein": 4,
-      "sugar": 7,
-      "sodium": 50,
-      "satFat": 2.1,
-      "carbs": 16,
-      "fat": 8,
-      "transFat": 0,
-      "cholesterol": 1
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-131000000-0003",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-5a826ea30c",
-    "name": "스위트칠리 킬바사 핫도그",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 165,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 408,
-      "protein": 15,
-      "sugar": 15,
-      "sodium": 1110,
-      "satFat": 10,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-122000000-0055",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-5b1a79f674",
     "name": "흑당 콜드브루",
     "category": "음료",
@@ -3741,95 +2241,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1691",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-5c4ffd7468",
-    "name": "원터 화이트 뱅쇼",
-    "variant": "HOT · R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 223,
-      "protein": 1,
-      "sugar": 42,
-      "sodium": 15,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-733000000-0025",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-5ce2441c6e",
-    "name": "프레시그린티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 4,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-721000000-0018",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-5d102811b7",
-    "name": "민트초코 생크림 브레드",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 265,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 819,
-      "protein": 11,
-      "sugar": 46,
-      "sodium": 782,
-      "satFat": 25,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-113000000-0012",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3922,36 +2333,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1294",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-5f8af16e18",
-    "name": "녹차 라떼",
-    "variant": "ICED · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 340,
-      "protein": 10,
-      "sugar": 47,
-      "sodium": 170,
-      "satFat": 7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723010000-0028",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4049,94 +2430,6 @@
     }
   },
   {
-    "id": "ediya-6146f7617e",
-    "name": "청크초코칩 크루키",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 125,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 558,
-      "protein": 7,
-      "sugar": 36,
-      "sodium": 290,
-      "satFat": 14,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-111000000-0095",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-625c440d40",
-    "name": "디카페인 콜드브루 아인슈페너",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 83,
-      "protein": 1,
-      "sugar": 7,
-      "sodium": 4,
-      "satFat": 2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0087",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-632ac185a1",
-    "name": "아샷추",
-    "variant": "R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 174,
-      "protein": 0,
-      "sugar": 39,
-      "sodium": 12,
-      "satFat": 1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-740000000-0098",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-634c93ec37",
     "name": "초콜릿",
     "variant": "ICED · EX",
@@ -4164,36 +2457,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0946",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-63bc5d7208",
-    "name": "민트모히또 라떼",
-    "variant": "ICED · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 564,
-      "protein": 7,
-      "sugar": 41,
-      "sodium": 184,
-      "satFat": 28,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0753",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4256,36 +2519,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0335",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-66fc8408c3",
-    "name": "화이트 초콜렛 모카",
-    "variant": "ICED · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 404,
-      "protein": 7.9,
-      "sugar": 42,
-      "sodium": 137,
-      "satFat": 14.9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0670",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4383,36 +2616,6 @@
     }
   },
   {
-    "id": "ediya-694efa4b12",
-    "name": "자몽 네이블 오렌지",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 196,
-      "protein": 0,
-      "sugar": 43,
-      "sodium": 8,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-746000000-0058",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-6a4a21ad09",
     "name": "연유 카페 라떼",
     "variant": "HOT · L",
@@ -4440,36 +2643,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748110000-0046",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-6afd5da30e",
-    "name": "홍시 동동 수정과",
-    "variant": "HOT · R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 227,
-      "protein": 1,
-      "sugar": 45,
-      "sodium": 23,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-736000000-0020",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4530,35 +2703,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1205",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-6c42849181",
-    "name": "콘 수프",
-    "category": "식사",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 200,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 342,
-      "protein": 4,
-      "sugar": 27,
-      "sodium": 310,
-      "satFat": 8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D204-185000000-0003",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4717,65 +2861,6 @@
     }
   },
   {
-    "id": "ediya-6fb11b741f",
-    "name": "더블 토피넛 위드샷",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 451,
-      "protein": 6,
-      "sugar": 42,
-      "sodium": 228,
-      "satFat": 19,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0052",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-6fc8f9609b",
-    "name": "더블치즈 케이크",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 90,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 280,
-      "protein": 7,
-      "sugar": 18,
-      "sodium": 243,
-      "satFat": 10,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0047",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-7077ad39cc",
     "name": "소금빵",
     "category": "간식",
@@ -4802,36 +2887,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-141000000-0016",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-70975c739a",
-    "name": "자몽 네이블오렌지",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 320,
-      "protein": 0,
-      "sugar": 73,
-      "sodium": 7,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-746000000-0059",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4894,64 +2949,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1686",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-71f4e4c966",
-    "name": "블루베리 치즈 스틱 케이크",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 45,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 155,
-      "protein": 3,
-      "sugar": 8,
-      "sodium": 150,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0179",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-727ff74638",
-    "name": "자몽 네이블오렌지",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 230,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 136,
-      "protein": 0,
-      "sugar": 30,
-      "sodium": 9,
-      "satFat": 0,
-      "carbs": 34,
-      "fat": 0,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-746000000-0010",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5049,271 +3046,6 @@
     }
   },
   {
-    "id": "ediya-7644f6c356",
-    "name": "디카페인 민트 모히또 라떼",
-    "variant": "ICED · L",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 532,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 442,
-      "protein": 5,
-      "sugar": 31,
-      "sodium": 149,
-      "satFat": 23,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0679",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-766f2b952a",
-    "name": "청포도 에이드",
-    "variant": "EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 195,
-      "protein": 0.3,
-      "sugar": 45,
-      "sodium": 7,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0090",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-76c2bd57f4",
-    "name": "자몽 에이드",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 124,
-      "protein": 0.7,
-      "sugar": 28.8,
-      "sodium": 12,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0077",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-78bad46d99",
-    "name": "갈릭 치즈 브레드",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 250,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 683,
-      "protein": 18,
-      "sugar": 19,
-      "sodium": 1228,
-      "satFat": 13.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-124000000-0002",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-78cc6ddbb1",
-    "name": "밀크 휘낭시에",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 45,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 215,
-      "protein": 3.5,
-      "sugar": 13,
-      "sodium": 35,
-      "satFat": 5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-087000000-0059",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-792cee3d93",
-    "name": "시그리처 라떼",
-    "variant": "ICED · L",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 532,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 378,
-      "protein": 6,
-      "sugar": 9,
-      "sodium": 170,
-      "satFat": 27,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0827",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-795551cac1",
-    "name": "허니 고르곤졸라 스퀘어 피자",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 100,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 254,
-      "protein": 12,
-      "sugar": 2,
-      "sodium": 516,
-      "satFat": 2.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-120000000-1941",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-7b29dace50",
-    "name": "콜드브루 아메리카노",
-    "variant": "EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 20,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748080000-0106",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-7b9d0256f0",
-    "name": "녹차 플랫치노",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 286,
-      "protein": 4.2,
-      "sugar": 27.9,
-      "sodium": 83,
-      "satFat": 14.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0045",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-7be9432edf",
     "name": "생강차",
     "variant": "HOT",
@@ -5341,64 +3073,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-736000000-0013",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-7c3e9dd1ee",
-    "name": "쌍쌍 츄로스",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 61,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 265,
-      "protein": 3,
-      "sugar": 6,
-      "sodium": 270,
-      "satFat": 8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-106000000-0040",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-7ca1d8ae16",
-    "name": "콜드브루 아인슈페너",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 83,
-      "protein": 2,
-      "sugar": 7,
-      "sodium": 0,
-      "satFat": 2.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0602",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5460,66 +3134,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0842",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-7d9b355870",
-    "name": "자몽 에이드",
-    "variant": "EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 202,
-      "protein": 1,
-      "sugar": 46.4,
-      "sodium": 20,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0075",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-7d9b82f104",
-    "name": "유자 피나콜라다",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 196,
-      "protein": 0,
-      "sugar": 43,
-      "sodium": 4,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-745000000-0057",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5586,94 +3200,6 @@
     }
   },
   {
-    "id": "ediya-7f2acbe078",
-    "name": "디카페인 에스프레소 콘파냐",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 40,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 44,
-      "protein": 0,
-      "sugar": 2,
-      "sodium": 8,
-      "satFat": 3.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1304",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-7fbb97865d",
-    "name": "민트초코 생크림 카스텔라",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 125,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 408,
-      "protein": 9,
-      "sugar": 31,
-      "sodium": 341,
-      "satFat": 11,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-109000000-0001",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-7ff9d78c55",
-    "name": "오리진 쉐이크",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 356,
-      "protein": 5,
-      "sugar": 63,
-      "sodium": 87,
-      "satFat": 3.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1125",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-8180fad346",
     "name": "초콜릿",
     "variant": "HOT",
@@ -5701,36 +3227,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0947",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-826914d5de",
-    "name": "밀크티",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 230,
-      "protein": 9,
-      "sugar": 25,
-      "sodium": 134,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-732000000-0245",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5766,35 +3262,6 @@
     }
   },
   {
-    "id": "ediya-836b616e07",
-    "name": "초코 치즈 스틱 케이크",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 45,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 199,
-      "protein": 2,
-      "sugar": 15,
-      "sodium": 85,
-      "satFat": 7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0589",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-8378d9142e",
     "name": "달고나 아이스크림 와플",
     "category": "간식",
@@ -5821,36 +3288,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-103000000-0016",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-84aba6af26",
-    "name": "민트모히또 라떼",
-    "variant": "ICED · L",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 532,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 447,
-      "protein": 5,
-      "sugar": 31,
-      "sodium": 149,
-      "satFat": 23,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0754",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5947,36 +3384,6 @@
     }
   },
   {
-    "id": "ediya-865a49d743",
-    "name": "이곡 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 236,
-      "protein": 8.7,
-      "sugar": 24.4,
-      "sodium": 91,
-      "satFat": 4.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0223",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-86aff60c56",
     "name": "초코쿠키 아이스크림",
     "category": "간식",
@@ -6003,94 +3410,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D219-711000000-0494",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-86e9dd6410",
-    "name": "콘마요 킬바사 핫도그",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 155,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 450,
-      "protein": 15,
-      "sugar": 5,
-      "sodium": 760,
-      "satFat": 10,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-122000000-0058",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-873d92df9d",
-    "name": "콜드브루 니트로",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1587",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-87f79f5bbd",
-    "name": "홀리데이 레드뱅쇼",
-    "variant": "HOT · R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 200,
-      "protein": 1,
-      "sugar": 38,
-      "sodium": 54,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-733000000-0030",
       "checkedAt": "2026-10-13"
     }
   },
@@ -6183,65 +3502,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0169",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-8bedffed9b",
-    "name": "소금 버터 스콘",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 122,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 475,
-      "protein": 8,
-      "sugar": 20,
-      "sodium": 1085,
-      "satFat": 11,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-099000000-0046",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-8bf26a846c",
-    "name": "더블 토피넛 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 468,
-      "protein": 6,
-      "sugar": 44,
-      "sodium": 244,
-      "satFat": 24,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0094",
       "checkedAt": "2026-10-13"
     }
   },
@@ -6368,64 +3628,6 @@
     }
   },
   {
-    "id": "ediya-8ef273ac4c",
-    "name": "이디야 티라미수 케이크",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 150,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 195,
-      "protein": 3,
-      "sugar": 18,
-      "sodium": 95,
-      "satFat": 3.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0300",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-8f4b5b7e8f",
-    "name": "디카페인 니트로 커피",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0063",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-8f849147e9",
     "name": "초코 생크림 케이크",
     "category": "간식",
@@ -6517,65 +3719,6 @@
     }
   },
   {
-    "id": "ediya-91378ca20b",
-    "name": "디카페인 아샷추",
-    "variant": "EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 333,
-      "protein": 0,
-      "sugar": 78,
-      "sodium": 27,
-      "satFat": 1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-740000000-0063",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-91848a71ff",
-    "name": "딸기치즈 눈꽃빙수",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 540,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 859,
-      "protein": 11,
-      "sugar": 104,
-      "sodium": 281,
-      "satFat": 27,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-709000000-0032",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-91d273f586",
     "name": "고구마 라떼",
     "variant": "ICED",
@@ -6607,65 +3750,6 @@
     }
   },
   {
-    "id": "ediya-924fd6f50d",
-    "name": "바닐라 마카롱",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 27,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 140,
-      "protein": 2,
-      "sugar": 14,
-      "sodium": 20,
-      "satFat": 2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-086000000-0031",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-956d9ffafd",
-    "name": "12곡 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 240,
-      "protein": 9,
-      "sugar": 22,
-      "sodium": 95,
-      "satFat": 4.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0588",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-958d51ebc7",
     "name": "플레인 와플",
     "category": "간식",
@@ -6692,36 +3776,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-103000000-0219",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-959fcceb8e",
-    "name": "12곡 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 292,
-      "protein": 11,
-      "sugar": 26,
-      "sodium": 134,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0589",
       "checkedAt": "2026-10-13"
     }
   },
@@ -6788,35 +3842,6 @@
     }
   },
   {
-    "id": "ediya-9651fd393f",
-    "name": "핫 치즈번",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 60,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 235,
-      "protein": 4,
-      "sugar": 10,
-      "sodium": 140,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-094000000-0025",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-97483d6316",
     "name": "바닐라 라떼",
     "variant": "ICED · EX",
@@ -6844,35 +3869,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1406",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-97a5944ae3",
-    "name": "유자 피나콜라다",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 230,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 104,
-      "protein": 0,
-      "sugar": 25,
-      "sodium": 5,
-      "satFat": 0,
-      "carbs": 26,
-      "fat": 0,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-745000000-0021",
       "checkedAt": "2026-10-13"
     }
   },
@@ -6969,35 +3965,6 @@
     }
   },
   {
-    "id": "ediya-9a7b35b12d",
-    "name": "플레인 치즈 스틱케이크",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 45,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 166,
-      "protein": 3,
-      "sugar": 9,
-      "sodium": 75,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0608",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-9a7d34ad85",
     "name": "카페 라떼",
     "variant": "ICED",
@@ -7059,35 +4026,6 @@
     }
   },
   {
-    "id": "ediya-9d09a55f3c",
-    "name": "민트초코 크로플",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 115,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 436,
-      "protein": 6,
-      "sugar": 21,
-      "sodium": 266,
-      "satFat": 15,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-103000000-0039",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-9df5277282",
     "name": "꿀 인절미 아이스크림",
     "category": "간식",
@@ -7145,35 +4083,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-742000000-0219",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-9f8b3c0f50",
-    "name": "콜드브루 화이트 비엔나",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 265,
-      "protein": 6,
-      "sugar": 32,
-      "sodium": 120,
-      "satFat": 8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1632",
       "checkedAt": "2026-10-13"
     }
   },
@@ -7271,126 +4180,6 @@
     }
   },
   {
-    "id": "ediya-a271fad947",
-    "name": "디카페인 콜드브루 아메리카노",
-    "variant": "EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 14,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748080000-0017",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-a286208918",
-    "name": "피치 얼그레이",
-    "variant": "ICED · R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 8,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 0,
-      "fat": 0,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-752000000-0181",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-a2a8c986bb",
-    "name": "원터 화이트 뱅쇼",
-    "variant": "ICED · R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 224,
-      "protein": 1,
-      "sugar": 42,
-      "sodium": 17,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-733000000-0023",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-a2c729b655",
-    "name": "녹차 라떼",
-    "variant": "HOT · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 469,
-      "protein": 16,
-      "sugar": 57,
-      "sodium": 273,
-      "satFat": 11,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723010000-0033",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-a2de4f8555",
     "name": "잉글리쉬 머핀",
     "category": "식사",
@@ -7417,125 +4206,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-096000000-0214",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-a306248034",
-    "name": "프레시그린티",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 4,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-721000000-0019",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-a35a61fb3c",
-    "name": "디카페인 민트 모히또 라떼",
-    "variant": "HOT · L",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 532,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 543,
-      "protein": 6,
-      "sugar": 34,
-      "sodium": 197,
-      "satFat": 30,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0681",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-a3837aca97",
-    "name": "피치얼그레이",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 8,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-734000000-0003",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-a403b6bc25",
-    "name": "생과일 토마토 주스",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 128,
-      "protein": 2,
-      "sugar": 21,
-      "sodium": 37,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0066",
       "checkedAt": "2026-10-13"
     }
   },
@@ -7567,65 +4237,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0336",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-a4705b26b2",
-    "name": "얼그레이 쇼콜라 마카롱",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 30,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 150,
-      "protein": 2,
-      "sugar": 9,
-      "sodium": 13,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-086000000-0052",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-a697d034a8",
-    "name": "화이트 초콜렛 모카",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 348,
-      "protein": 7.7,
-      "sugar": 32.4,
-      "sodium": 161,
-      "satFat": 15.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0673",
       "checkedAt": "2026-10-13"
     }
   },
@@ -7688,36 +4299,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-752000000-0128",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-aa0301ac57",
-    "name": "화이트 초콜렛 모카",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 311,
-      "protein": 5,
-      "sugar": 29.3,
-      "sodium": 120,
-      "satFat": 14.9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0671",
       "checkedAt": "2026-10-13"
     }
   },
@@ -7907,36 +4488,6 @@
     }
   },
   {
-    "id": "ediya-af6aff1dc0",
-    "name": "스프링 캐모마일",
-    "variant": "HOT · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 13,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 7,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-752000000-0143",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-af95c50af5",
     "name": "아메리카노",
     "variant": "ICED",
@@ -7964,66 +4515,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-0284",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-b1c2effe83",
-    "name": "이곡 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 277,
-      "protein": 10.8,
-      "sugar": 27.6,
-      "sodium": 128,
-      "satFat": 5.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0224",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-b1dfd265f1",
-    "name": "민트모히또 라떼",
-    "variant": "HOT · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 684,
-      "protein": 9,
-      "sugar": 44,
-      "sodium": 234,
-      "satFat": 37,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0755",
       "checkedAt": "2026-10-13"
     }
   },
@@ -8059,35 +4550,6 @@
     }
   },
   {
-    "id": "ediya-b2c024df75",
-    "name": "골드키위주스",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 265,
-      "protein": 2,
-      "sugar": 59,
-      "sodium": 46,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0191",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-b33cbc72c8",
     "name": "감귤 레몬 에이드",
     "variant": "L",
@@ -8119,35 +4581,6 @@
     }
   },
   {
-    "id": "ediya-b33fccd450",
-    "name": "망고 눈꽃빙수",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 595,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 589,
-      "protein": 3,
-      "sugar": 128,
-      "sodium": 65,
-      "satFat": 1.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-709000000-0036",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-b3665f25c9",
     "name": "초콜릿",
     "variant": "HOT · EX",
@@ -8175,35 +4608,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0948",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-b4b19dbb01",
-    "name": "팥인절미 눈꽃빙수",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 509,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 769,
-      "protein": 17,
-      "sugar": 65,
-      "sodium": 366,
-      "satFat": 5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-709000000-0112",
       "checkedAt": "2026-10-13"
     }
   },
@@ -8301,65 +4705,6 @@
     }
   },
   {
-    "id": "ediya-b6d608d4d2",
-    "name": "블루베리 크림치즈 케이크",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 86,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 242,
-      "protein": 4,
-      "sugar": 21,
-      "sodium": 146,
-      "satFat": 7.9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0183",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-b6eb5b532c",
-    "name": "아인슈페너",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 104,
-      "protein": 1,
-      "sugar": 13,
-      "sodium": 4,
-      "satFat": 2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0318",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-b7ea87f536",
     "name": "에스프레소",
     "variant": "HOT",
@@ -8451,95 +4796,6 @@
     }
   },
   {
-    "id": "ediya-b9651d2f25",
-    "name": "피치 얼그레이",
-    "variant": "HOT · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 20,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-752000000-0182",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-b9c2448996",
-    "name": "스프링 캐모마일",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 8,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 4,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-752000000-0142",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-b9c796af2e",
-    "name": "콘치즈 계란빵",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 80,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 192,
-      "protein": 8,
-      "sugar": 11,
-      "sodium": 180,
-      "satFat": 3.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-077000000-0003",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-b9dc0ab2a8",
     "name": "허니 카라멜 브레드",
     "category": "간식",
@@ -8596,64 +4852,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1346",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-ba1f8bb314",
-    "name": "딸기피치 요거놀라 1인빙수",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 335,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 452,
-      "protein": 6,
-      "sugar": 70,
-      "sodium": 101,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-709000000-0034",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-ba63ee98eb",
-    "name": "어니언 베이글",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 100,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 280,
-      "protein": 7,
-      "sugar": 9,
-      "sodium": 420,
-      "satFat": 1.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-095000000-0024",
       "checkedAt": "2026-10-13"
     }
   },
@@ -8750,36 +4948,6 @@
     }
   },
   {
-    "id": "ediya-bd86743a35",
-    "name": "아인슈페너",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 104,
-      "protein": 1,
-      "sugar": 13,
-      "sodium": 4,
-      "satFat": 2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0316",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-bde34c32d3",
     "name": "디카페인 아포가토 오리지널",
     "category": "음료",
@@ -8806,35 +4974,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1302",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-be38a1da15",
-    "name": "햄앤치즈 샌드위치",
-    "category": "식사",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 80,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 215,
-      "protein": 6,
-      "sugar": 9,
-      "sodium": 278,
-      "satFat": 2.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0111",
       "checkedAt": "2026-10-13"
     }
   },
@@ -8866,65 +5005,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748080000-0099",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-bed4185e7e",
-    "name": "프레즐",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 99,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 250,
-      "protein": 7,
-      "sugar": 5,
-      "sodium": 310,
-      "satFat": 3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-119000000-0064",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-bedded7124",
-    "name": "홀리데이 레드뱅쇼",
-    "variant": "HOT · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 312,
-      "protein": 1,
-      "sugar": 62,
-      "sodium": 85,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-733000000-0029",
       "checkedAt": "2026-10-13"
     }
   },
@@ -9051,35 +5131,6 @@
     }
   },
   {
-    "id": "ediya-c4fb94fff5",
-    "name": "초콜릿 마카롱",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 27,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 122,
-      "protein": 1,
-      "sugar": 16,
-      "sodium": 15,
-      "satFat": 2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-086000000-0070",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-c528036a5d",
     "name": "디카페인 시그니처 라떼",
     "variant": "ICED · L",
@@ -9141,36 +5192,6 @@
     }
   },
   {
-    "id": "ediya-c5d042122d",
-    "name": "제주청귤 블라썸",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 203,
-      "protein": 0.6,
-      "sugar": 45.6,
-      "sodium": 4,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-717000000-0004",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-c65f86a331",
     "name": "자몽 포멜로 에이드",
     "variant": "L",
@@ -9198,65 +5219,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-742000000-0263",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-c683cfcc36",
-    "name": "레몬 에이드",
-    "variant": "EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 189,
-      "protein": 0.4,
-      "sugar": 44.1,
-      "sodium": 7,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0019",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-c7b336d497",
-    "name": "콜드브루 크림넛",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 253,
-      "protein": 7,
-      "sugar": 31,
-      "sodium": 87,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0613",
       "checkedAt": "2026-10-13"
     }
   },
@@ -9353,66 +5315,6 @@
     }
   },
   {
-    "id": "ediya-c9a31fd6a1",
-    "name": "아망추",
-    "variant": "EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 381,
-      "protein": 1,
-      "sugar": 88.1,
-      "sodium": 27,
-      "satFat": 2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-740000000-0087",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-cc04af0105",
-    "name": "레몬 스윗플럼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 228,
-      "protein": 0.6,
-      "sugar": 44.5,
-      "sodium": 8,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-724000000-0001",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-ccbee5a05b",
     "name": "샤인 히비스커스",
     "variant": "ICED",
@@ -9444,65 +5346,6 @@
     }
   },
   {
-    "id": "ediya-cdf3711355",
-    "name": "아샷추",
-    "variant": "EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 340,
-      "protein": 0,
-      "sugar": 78,
-      "sodium": 27,
-      "satFat": 1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-740000000-0097",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-ce4276c0c1",
-    "name": "페퍼로니 샌드위치",
-    "category": "식사",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 150,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 398,
-      "protein": 20,
-      "sugar": 3,
-      "sodium": 578,
-      "satFat": 9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0230",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-ce847ceff0",
     "name": "민트 모카",
     "variant": "ICED",
@@ -9530,36 +5373,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1372",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-cecf6b3277",
-    "name": "버블 크림 밀크티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 319,
-      "protein": 5,
-      "sugar": 27,
-      "sodium": 120,
-      "satFat": 7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-732000000-0252",
       "checkedAt": "2026-10-13"
     }
   },
@@ -9626,94 +5439,6 @@
     }
   },
   {
-    "id": "ediya-d05227115b",
-    "name": "망고패션 요거놀라 1인빙수",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 335,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 456,
-      "protein": 6,
-      "sugar": 64,
-      "sodium": 97,
-      "satFat": 5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-709000000-0049",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-d0909e39c6",
-    "name": "베이컨 포테이토 스퀘어",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 135,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 317,
-      "protein": 16,
-      "sugar": 3,
-      "sodium": 589,
-      "satFat": 3.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-120420000-0142",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-d20b479ef8",
-    "name": "더블 토피넛 위드샷",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 497,
-      "protein": 8,
-      "sugar": 45,
-      "sodium": 261,
-      "satFat": 20.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0053",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-d26e01d365",
     "name": "페퍼로니 피자 샌드위치",
     "category": "식사",
@@ -9771,93 +5496,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-742000000-0262",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-d36b8a751c",
-    "name": "석류 애플라임",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 230,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 136,
-      "protein": 0,
-      "sugar": 32,
-      "sodium": 9,
-      "satFat": 0,
-      "carbs": 34,
-      "fat": 0,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-735000000-0002",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-d51471a4a0",
-    "name": "크리미치즈 그레인 쿠키",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 100,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 557,
-      "protein": 9,
-      "sugar": 24,
-      "sodium": 240,
-      "satFat": 17,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-131000000-0052",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-d516093efc",
-    "name": "마스카포네 티라미수 케이크",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 101,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 226,
-      "protein": 5,
-      "sugar": 22,
-      "sodium": 52,
-      "satFat": 2.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0113",
       "checkedAt": "2026-10-13"
     }
   },
@@ -10139,36 +5777,6 @@
     }
   },
   {
-    "id": "ediya-d9146d257f",
-    "name": "원터 화이트 뱅쇼",
-    "variant": "ICED · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 347,
-      "protein": 1,
-      "sugar": 68,
-      "sodium": 27,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-733000000-0022",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-d9ef71b678",
     "name": "디카페인 콜드브루 라떼",
     "variant": "EX",
@@ -10196,35 +5804,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1313",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-da6803aaa1",
-    "name": "베이컨 포테이토 스퀘어 피자",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 135,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 317,
-      "protein": 16,
-      "sugar": 3,
-      "sodium": 589,
-      "satFat": 3.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-120000000-0666",
       "checkedAt": "2026-10-13"
     }
   },
@@ -10381,65 +5960,6 @@
     }
   },
   {
-    "id": "ediya-dc95249e80",
-    "name": "유자피나콜라다",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 292,
-      "protein": 0,
-      "sugar": 67,
-      "sodium": 0,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-745000000-0065",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-dcf6f609c6",
-    "name": "쿠키 앤 크림 마카롱",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 30,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 145,
-      "protein": 2,
-      "sugar": 8,
-      "sodium": 18,
-      "satFat": 5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-086000000-0080",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-dd638495f9",
     "name": "연유 콜드브루",
     "category": "음료",
@@ -10466,65 +5986,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1528",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-de2cde6678",
-    "name": "플레인 꽈루아상",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 61,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 242,
-      "protein": 5,
-      "sugar": 7,
-      "sodium": 220,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-111000000-0061",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-de7f332e53",
-    "name": "디카페인 아샷추",
-    "variant": "R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 170,
-      "protein": 0,
-      "sugar": 39,
-      "sodium": 12,
-      "satFat": 1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-740000000-0064",
       "checkedAt": "2026-10-13"
     }
   },
@@ -10556,36 +6017,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1310",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-deb62b333d",
-    "name": "피치 얼그레이",
-    "variant": "HOT · R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 384,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 8,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-752000000-0183",
       "checkedAt": "2026-10-13"
     }
   },
@@ -10676,35 +6107,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-117000000-0052",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-e02146508a",
-    "name": "청포도 에이드",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 132,
-      "protein": 0.2,
-      "sugar": 30,
-      "sodium": 4,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0092",
       "checkedAt": "2026-10-13"
     }
   },
@@ -10862,36 +6264,6 @@
     }
   },
   {
-    "id": "ediya-e27180136a",
-    "name": "홍시 동동 수정과",
-    "variant": "HOT · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 332,
-      "protein": 1,
-      "sugar": 67,
-      "sodium": 33,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-736000000-0019",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-e2d1528fcd",
     "name": "블루베리 요거트 플랫치노",
     "category": "음료",
@@ -10983,64 +6355,6 @@
     }
   },
   {
-    "id": "ediya-e341f8219d",
-    "name": "민트초코 아이스크림 와플",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 210,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 529,
-      "protein": 7,
-      "sugar": 41,
-      "sodium": 357,
-      "satFat": 15,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-103000000-0038",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-e351769367",
-    "name": "레몬 에이드",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 116,
-      "protein": 0.2,
-      "sugar": 27.3,
-      "sodium": 4,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0021",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-e53ad03a98",
     "name": "우유 생크림 케이크",
     "category": "간식",
@@ -11067,35 +6381,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-110210000-0035",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-e55ce1a672",
-    "name": "이디야초콜릿디핑소스",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 40,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 112,
-      "protein": 1,
-      "sugar": 19,
-      "sodium": 0,
-      "satFat": 1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D218-705000000-0001",
       "checkedAt": "2026-10-13"
     }
   },
@@ -11219,36 +6504,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748120000-0022",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-e87ba26692",
-    "name": "민트모히또 라떼",
-    "variant": "HOT · L",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 532,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 548,
-      "protein": 7,
-      "sugar": 34,
-      "sodium": 197,
-      "satFat": 30,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0756",
       "checkedAt": "2026-10-13"
     }
   },
@@ -11377,126 +6632,6 @@
     }
   },
   {
-    "id": "ediya-ee3f4d6da7",
-    "name": "아망추",
-    "variant": "R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 219,
-      "protein": 1,
-      "sugar": 49,
-      "sodium": 12,
-      "satFat": 1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-740000000-0090",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-ee804912dd",
-    "name": "피치 얼그레이",
-    "variant": "ICED · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 20,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-752000000-0180",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-ef1d4bbc68",
-    "name": "화이트 초콜렛 모카",
-    "variant": "HOT · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 651,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 514,
-      "protein": 13.3,
-      "sugar": 50.1,
-      "sodium": 228,
-      "satFat": 18.9,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0672",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-ef2ece840c",
-    "name": "에스프레소 마끼아또",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 40,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 14,
-      "protein": 1,
-      "sugar": 1,
-      "sodium": 5,
-      "satFat": 0.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1511",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-f1bfcd3998",
     "name": "펄 슈가 카스테라",
     "category": "간식",
@@ -11554,35 +6689,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1282",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-f1f148c6f1",
-    "name": "크랜베리 월넛 베이글",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 110,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 295,
-      "protein": 10,
-      "sugar": 8,
-      "sodium": 470,
-      "satFat": 0.7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-095000000-0145",
       "checkedAt": "2026-10-13"
     }
   },
@@ -11680,35 +6786,6 @@
     }
   },
   {
-    "id": "ediya-f3e9c1b064",
-    "name": "모카 플랫치노",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 219,
-      "protein": 2.3,
-      "sugar": 32.5,
-      "sodium": 120,
-      "satFat": 3.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0169",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "ediya-f4573c1547",
     "name": "배 모과차",
     "variant": "ICED · EX",
@@ -11736,36 +6813,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-719000000-0133",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-f4d9bbc2d3",
-    "name": "녹차 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 190,
-      "protein": 6,
-      "sugar": 25,
-      "sodium": 104,
-      "satFat": 4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723010000-0026",
       "checkedAt": "2026-10-13"
     }
   },
@@ -11920,184 +6967,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748120000-0007",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-f9005b2d9d",
-    "name": "필라델피아 치즈 케이크",
-    "category": "간식",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 106,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 360,
-      "protein": 7,
-      "sugar": 24,
-      "sodium": 270,
-      "satFat": 15,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0397",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-fab81ff018",
-    "name": "석류 애플라임",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 680,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 347,
-      "protein": 0,
-      "sugar": 74.1,
-      "sodium": 14,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0144",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-fb5c0a779a",
-    "name": "디카페인 에스프레소 마끼아또",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 40,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 0,
-      "sugar": 1,
-      "sodium": 5,
-      "satFat": 0.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1303",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-fbe43de516",
-    "name": "핫치킨 브리또",
-    "category": "식사",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 160,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 397,
-      "protein": 18,
-      "sugar": 6,
-      "sodium": 570,
-      "satFat": 3.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-083000000-0029",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-fc6fde2d5d",
-    "name": "디카페인 제로슈가 아샷추",
-    "variant": "R",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-740000000-0065",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "ediya-fcd848abf8",
-    "name": "밀크티",
-    "variant": "HOT · EX",
-    "category": "음료",
-    "stores": [
-      "ediya"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 236,
-      "protein": 8,
-      "sugar": 27,
-      "sodium": 137,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-732000000-0023",
       "checkedAt": "2026-10-13"
     }
   },

@@ -31,36 +31,6 @@
     }
   },
   {
-    "id": "compose-06cd65a3be",
-    "name": "카라멜마끼아또",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 325,
-      "protein": 7.9,
-      "sugar": 36,
-      "sodium": 171,
-      "satFat": 7,
-      "carbs": 48.4,
-      "fat": 10.4,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748100000-0002",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "compose-0a658e4f62",
     "name": "아메리카노",
     "variant": "HOT",
@@ -612,65 +582,6 @@
     }
   },
   {
-    "id": "compose-420ca4c198",
-    "name": "디카페인커피",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 0.7,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 2.4,
-      "fat": 0,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1186",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "compose-43b8faaa9f",
-    "name": "레몬티",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 242,
-      "protein": 0,
-      "sugar": 50.3,
-      "sodium": 89,
-      "satFat": 0,
-      "carbs": 59.9,
-      "fat": 0,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-724000000-0044",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "compose-4614c53851",
     "name": "딸기라떼",
     "variant": "ICED",
@@ -702,36 +613,6 @@
     }
   },
   {
-    "id": "compose-4666fcde2a",
-    "name": "더치라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 112,
-      "protein": 4.5,
-      "sugar": 7.5,
-      "sodium": 77,
-      "satFat": 4.1,
-      "carbs": 8.5,
-      "fat": 6,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1181",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "compose-469d869142",
     "name": "블루베리스무디",
     "category": "음료",
@@ -758,36 +639,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0778",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "compose-4d74304239",
-    "name": "민트초코오레오라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 520,
-      "protein": 9.3,
-      "sugar": 47.2,
-      "sodium": 355,
-      "satFat": 17.4,
-      "carbs": 56.5,
-      "fat": 22.8,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0584",
       "checkedAt": "2026-10-13"
     }
   },
@@ -823,65 +674,6 @@
     }
   },
   {
-    "id": "compose-4f61c99811",
-    "name": "유자스무디",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 266,
-      "protein": 0,
-      "sugar": 57.1,
-      "sodium": 171,
-      "satFat": 0,
-      "carbs": 66.6,
-      "fat": 0,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0780",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "compose-5184ca6291",
-    "name": "디카페인커피",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 0.7,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 2.4,
-      "fat": 0,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1187",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "compose-541e2bac6d",
     "name": "캔디소다 밀크쉐이크",
     "category": "음료",
@@ -908,36 +700,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0781",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "compose-5ed30ec5bd",
-    "name": "카라멜마끼아또",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 254,
-      "protein": 5.4,
-      "sugar": 30.6,
-      "sodium": 124,
-      "satFat": 4.7,
-      "carbs": 40.4,
-      "fat": 7,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748100000-0001",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1003,36 +765,6 @@
     }
   },
   {
-    "id": "compose-6c2c93af23",
-    "name": "흑당밀크",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 372,
-      "protein": 7.5,
-      "sugar": 44.9,
-      "sodium": 142,
-      "satFat": 6.7,
-      "carbs": 48.5,
-      "fat": 10,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-731190000-0001",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "compose-72e8f62b86",
     "name": "그린티라떼",
     "variant": "ICED",
@@ -1060,36 +792,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723010000-0001",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "compose-735691aab4",
-    "name": "아인슈페너 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 301,
-      "protein": 6,
-      "sugar": 24.4,
-      "sodium": 142,
-      "satFat": 11.5,
-      "carbs": 34.3,
-      "fat": 15,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1188",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1340,35 +1042,6 @@
     }
   },
   {
-    "id": "compose-a9d3e866ad",
-    "name": "민트초코오레오프라페",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 550,
-      "protein": 6.8,
-      "sugar": 59.1,
-      "sodium": 372,
-      "satFat": 15.6,
-      "carbs": 66.7,
-      "fat": 20,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0777",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "compose-af95c50af5",
     "name": "아메리카노",
     "variant": "ICED",
@@ -1426,36 +1099,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0776",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "compose-bd86743a35",
-    "name": "아인슈페너",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 189,
-      "protein": 1.5,
-      "sugar": 16.9,
-      "sodium": 59,
-      "satFat": 7.5,
-      "carbs": 24.8,
-      "fat": 8.9,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1189",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1642,35 +1285,6 @@
     }
   },
   {
-    "id": "compose-db76fe8a16",
-    "name": "자몽티",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 242,
-      "protein": 0,
-      "sugar": 49.1,
-      "sodium": 89,
-      "satFat": 0,
-      "carbs": 59.3,
-      "fat": 0,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-746000000-0053",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "compose-db83df67e9",
     "name": "고구마라떼",
     "variant": "HOT",
@@ -1728,35 +1342,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0783",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "compose-e2e235285d",
-    "name": "샤인머스켓케일주스",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 236,
-      "protein": 0,
-      "sugar": 50,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 58,
-      "fat": 0,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0186",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1819,36 +1404,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748110000-0002",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "compose-fc273a8bf9",
-    "name": "더치커피",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 6,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 1,
-      "fat": 0,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1182",
       "checkedAt": "2026-10-13"
     }
   },

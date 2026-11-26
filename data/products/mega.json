@@ -92,64 +92,6 @@
     }
   },
   {
-    "id": "mega-03b781dacb",
-    "name": "쿠키프라페 마카롱",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 50,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 240,
-      "protein": 3,
-      "sugar": 21,
-      "sodium": 65,
-      "satFat": 5,
-      "carbs": 29,
-      "fat": 12,
-      "transFat": 0,
-      "cholesterol": 44
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-086000000-0190",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-03d7796ba3",
-    "name": "티라미수 케이크",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 86,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 264,
-      "protein": 4.3,
-      "sugar": 15,
-      "sodium": 160,
-      "satFat": 12.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0379",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-06cd65a3be",
     "name": "카라멜마끼아또",
     "variant": "HOT",
@@ -212,35 +154,6 @@
     }
   },
   {
-    "id": "mega-083ebaa7c9",
-    "name": "오곡바나나 주스",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 402,
-      "protein": 11.3,
-      "sugar": 22.4,
-      "sodium": 53,
-      "satFat": 3.5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0080",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-0a658e4f62",
     "name": "아메리카노",
     "variant": "HOT",
@@ -298,35 +211,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0790",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-0d246d346f",
-    "name": "핫도그",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 131,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 360,
-      "protein": 11.2,
-      "sugar": 10.5,
-      "sodium": 782,
-      "satFat": 8.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-122000000-0026",
       "checkedAt": "2026-10-13"
     }
   },
@@ -547,35 +431,6 @@
     }
   },
   {
-    "id": "mega-13db258888",
-    "name": "떠먹는 커피쿠키 케이크",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 101,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 343,
-      "protein": 4,
-      "sugar": 11,
-      "sodium": 136,
-      "satFat": 17,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0075",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-13fdf44aca",
     "name": "사과유자차",
     "variant": "HOT",
@@ -638,35 +493,6 @@
     }
   },
   {
-    "id": "mega-16008722ab",
-    "name": "블루베리 베이글",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 110,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 358,
-      "protein": 12,
-      "sugar": 15,
-      "sodium": 492,
-      "satFat": 0.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-095000000-0010",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-19f740aa13",
     "name": "콜드브루오리지널",
     "variant": "HOT",
@@ -694,35 +520,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-0634",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-1a0bcecca4",
-    "name": "퐁크러쉬 마카롱",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 47,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 231,
-      "protein": 3.8,
-      "sugar": 19.4,
-      "sodium": 32,
-      "satFat": 5.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-086000000-0086",
       "checkedAt": "2026-10-13"
     }
   },
@@ -846,36 +643,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-0621",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-203ec16b18",
-    "name": "티라미수 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 414,
-      "protein": 7.9,
-      "sugar": 26.3,
-      "sodium": 112,
-      "satFat": 16.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0644",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1034,95 +801,6 @@
     }
   },
   {
-    "id": "mega-2b0e26ddad",
-    "name": "피스타치오 포레스트 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 431,
-      "protein": 11.9,
-      "sugar": 60.1,
-      "sodium": 213,
-      "satFat": 9.1,
-      "carbs": 71.5,
-      "fat": 10.6,
-      "transFat": 0.3,
-      "cholesterol": 30
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0979",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-2ba43b2db1",
-    "name": "멜팅 치즈 바질 치폴레치킨 치아바타",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 167,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 434,
-      "protein": 18,
-      "sugar": 4,
-      "sodium": 1216,
-      "satFat": 7,
-      "carbs": 39,
-      "fat": 23,
-      "transFat": 0.4,
-      "cholesterol": 73
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-107000000-0011",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-2bb157b8e1",
-    "name": "제주당근오렌지티플레저",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 225,
-      "protein": 0.6,
-      "sugar": 28.5,
-      "sodium": 160,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0025",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-2c1a02fcf6",
     "name": "복숭아아이스티",
     "category": "음료",
@@ -1153,64 +831,6 @@
     }
   },
   {
-    "id": "mega-2f2b0fc3e0",
-    "name": "제주 레몬 망고 스무디",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 183,
-      "protein": 0.7,
-      "sugar": 27.2,
-      "sodium": 18,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0305",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-2f6113ed5d",
-    "name": "우도땅콩 바나나 쉐이크",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 455,
-      "protein": 9.9,
-      "sugar": 40.4,
-      "sodium": 236,
-      "satFat": 5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0276",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-310957b227",
     "name": "초코젤라또 크로플",
     "category": "간식",
@@ -1237,36 +857,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-142000000-0167",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-33eaca1e10",
-    "name": "흑당버블그린티 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 414,
-      "protein": 7.3,
-      "sugar": 44.5,
-      "sodium": 89,
-      "satFat": 4.3,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0350",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1333,35 +923,6 @@
     }
   },
   {
-    "id": "mega-36d336685d",
-    "name": "말차 스모어 쿠키",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 113,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 584,
-      "protein": 10,
-      "sugar": 35,
-      "sodium": 590,
-      "satFat": 15,
-      "carbs": 77,
-      "fat": 26,
-      "transFat": 0.6,
-      "cholesterol": 125
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-131000000-0102",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-376fbbd0e6",
     "name": "레몬차",
     "variant": "ICED",
@@ -1389,65 +950,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-724000000-0046",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-37d130fd2e",
-    "name": "초코",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 384,
-      "protein": 10.9,
-      "sugar": 53.2,
-      "sodium": 177,
-      "satFat": 5.3,
-      "carbs": 67.8,
-      "fat": 7.6,
-      "transFat": 0,
-      "cholesterol": 24
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0933",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-380255203e",
-    "name": "노티드 메가 스마일 우유 케이크",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 440,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 1355,
-      "protein": 22,
-      "sugar": 110,
-      "sodium": 559,
-      "satFat": 51,
-      "carbs": 151,
-      "fat": 74,
-      "transFat": 1.3,
-      "cholesterol": 395
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0552",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1483,64 +985,6 @@
     }
   },
   {
-    "id": "mega-38bf04d318",
-    "name": "플레인 베이글",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 110,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 348,
-      "protein": 12,
-      "sugar": 11,
-      "sodium": 491,
-      "satFat": 0.5,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-095000000-0041",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-391c9604d4",
-    "name": "유니콘매직 에이드 핑크",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 220,
-      "protein": 0.3,
-      "sugar": 41,
-      "sodium": 135,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0069",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-40162027d8",
     "name": "자몽차",
     "variant": "ICED",
@@ -1568,64 +1012,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-746000000-0061",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-43318bcad7",
-    "name": "떠먹는 티라미수 케이크",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 101,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 317,
-      "protein": 4.3,
-      "sugar": 9,
-      "sodium": 124,
-      "satFat": 18.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0077",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-43d3c6f0ba",
-    "name": "수박 주스",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 148,
-      "protein": 1.4,
-      "sugar": 27.6,
-      "sodium": 18,
-      "satFat": 0.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0070",
       "checkedAt": "2026-10-13"
     }
   },
@@ -1721,64 +1107,6 @@
     }
   },
   {
-    "id": "mega-47841a14a9",
-    "name": "초코무스 케이크",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 101,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 377,
-      "protein": 6.3,
-      "sugar": 20,
-      "sodium": 31,
-      "satFat": 15.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0316",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-47f6125099",
-    "name": "저당 초코 생크림 케이크",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 67,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 176,
-      "protein": 4,
-      "sugar": 1,
-      "sodium": 60,
-      "satFat": 5,
-      "carbs": 22,
-      "fat": 8,
-      "transFat": 0.1,
-      "cholesterol": 57
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110210000-0036",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-49f1525df3",
     "name": "디카페인 콜드브루",
     "variant": "HOT",
@@ -1868,94 +1196,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-747000000-0032",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-4b69d206de",
-    "name": "유니콘매직 에이드 블루",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 277,
-      "protein": 0.1,
-      "sugar": 48.6,
-      "sodium": 14,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0068",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-4c8f45c8c3",
-    "name": "티라미수 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 402,
-      "protein": 10.6,
-      "sugar": 24.2,
-      "sodium": 136,
-      "satFat": 13.1,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0645",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-4dad81e96a",
-    "name": "버터버터 에그베이컨 샌드위치",
-    "category": "식사",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 115,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 323,
-      "protein": 9,
-      "sugar": 7,
-      "sodium": 803,
-      "satFat": 6,
-      "carbs": 20,
-      "fat": 23,
-      "transFat": 0.3,
-      "cholesterol": 74
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0198",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2084,64 +1324,6 @@
     }
   },
   {
-    "id": "mega-53fb39fea6",
-    "name": "와앙 바닐라 슈크림빵",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 115,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 382,
-      "protein": 7,
-      "sugar": 15,
-      "sodium": 199,
-      "satFat": 12,
-      "carbs": 48,
-      "fat": 18,
-      "transFat": 0,
-      "cholesterol": 92
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-113000000-0121",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-556314127d",
-    "name": "와앙 보름달빵",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 195,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 429,
-      "protein": 16,
-      "sugar": 8,
-      "sodium": 969,
-      "satFat": 7,
-      "carbs": 48,
-      "fat": 19,
-      "transFat": 0.2,
-      "cholesterol": 30
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-121000000-0018",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-57d58762f8",
     "name": "페퍼민트",
     "variant": "ICED",
@@ -2200,64 +1382,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-721000000-0033",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-5a9478db75",
-    "name": "그릭요거 망고놀라",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 414,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 385,
-      "protein": 14.2,
-      "sugar": 32.8,
-      "sodium": 62,
-      "satFat": 2.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D219-713000000-0001",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-5d2edf25d3",
-    "name": "아이스크림 크로플",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 99,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 312,
-      "protein": 5.8,
-      "sugar": 16.4,
-      "sodium": 302,
-      "satFat": 9.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-103000000-0088",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2354,35 +1478,6 @@
     }
   },
   {
-    "id": "mega-67508b1b4c",
-    "name": "빤짝핑 망고 밀크 쉐이크",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 325,
-      "protein": 4.7,
-      "sugar": 37.8,
-      "sodium": 89,
-      "satFat": 12.6,
-      "carbs": 44.8,
-      "fat": 14,
-      "transFat": 0.2,
-      "cholesterol": 13
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1064",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-680eec09cb",
     "name": "연유 라떼",
     "variant": "ICED",
@@ -2410,64 +1505,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1524",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-6ade008d84",
-    "name": "버터버터 마늘 크로크무슈",
-    "category": "식사",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 150,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 441,
-      "protein": 19,
-      "sugar": 8,
-      "sodium": 962,
-      "satFat": 7,
-      "carbs": 52,
-      "fat": 17,
-      "transFat": 0,
-      "cholesterol": 31
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0197",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-6ee1eda180",
-    "name": "체다치즈 크로플",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 81,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 323,
-      "protein": 9,
-      "sugar": 6.1,
-      "sodium": 482,
-      "satFat": 12.4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-103000000-0100",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2655,65 +1692,6 @@
     }
   },
   {
-    "id": "mega-776ae8ee8c",
-    "name": "자몽 모히또",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 270,
-      "protein": 0.8,
-      "sugar": 43.2,
-      "sodium": 7,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-718000000-0005",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-77b7f2e5ba",
-    "name": "콜드브루",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 1.3,
-      "fat": 0.2,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1631",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-7c412f3c9c",
     "name": "라임 모히또",
     "category": "음료",
@@ -2801,65 +1779,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1316",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-7d2afd705a",
-    "name": "민트카페모카",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 361,
-      "protein": 5.9,
-      "sugar": 31.4,
-      "sodium": 65,
-      "satFat": 11.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0120",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-7ff77c2649",
-    "name": "떠먹는 쿠키앤크림 케이크",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 101,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 274,
-      "protein": 3,
-      "sugar": 15,
-      "sodium": 200,
-      "satFat": 11,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0076",
       "checkedAt": "2026-10-13"
     }
   },
@@ -2982,94 +1901,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748120000-0030",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-857052c4c3",
-    "name": "제주당근에그마요 샌드위치",
-    "category": "식사",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 139,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 363,
-      "protein": 13.9,
-      "sugar": 2.8,
-      "sodium": 487,
-      "satFat": 3.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0065",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-86afad64ea",
-    "name": "빨간 코 루돌프의 상큼 리치티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 263,
-      "protein": 0.7,
-      "sugar": 61.9,
-      "sodium": 7,
-      "satFat": 0,
-      "carbs": 63.7,
-      "fat": 0.3,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0139",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-86be3b48d1",
-    "name": "레드오렌지 자몽주스",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 207,
-      "protein": 0.9,
-      "sugar": 43.7,
-      "sodium": 6,
-      "satFat": 0,
-      "carbs": 50.3,
-      "fat": 0.1,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0208",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3227,35 +2058,6 @@
     }
   },
   {
-    "id": "mega-924fd6f50d",
-    "name": "바닐라 마카롱",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 50,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 249,
-      "protein": 4,
-      "sugar": 17,
-      "sodium": 49,
-      "satFat": 7,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-086000000-0029",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-9280c06c7b",
     "name": "딸기 퐁크러쉬",
     "category": "음료",
@@ -3312,35 +2114,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-131000000-0123",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-9566945075",
-    "name": "춘천 감자빵",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 120,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 294,
-      "protein": 6,
-      "sugar": 3,
-      "sodium": 234,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-078000000-0003",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3438,35 +2211,6 @@
     }
   },
   {
-    "id": "mega-992dc9049a",
-    "name": "샤인머스캣 티플레저",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 171,
-      "protein": 0.4,
-      "sugar": 31.5,
-      "sodium": 100,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0015",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-9a7d34ad85",
     "name": "카페 라떼",
     "variant": "ICED",
@@ -3494,36 +2238,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748110000-0070",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-9b958c89f9",
-    "name": "로얄 밀크티",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 254,
-      "protein": 6.6,
-      "sugar": 20.2,
-      "sodium": 71,
-      "satFat": 4.2,
-      "carbs": 41.7,
-      "fat": 6.8,
-      "transFat": 0.3,
-      "cholesterol": 22
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0722",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3620,35 +2334,6 @@
     }
   },
   {
-    "id": "mega-a2de4f8555",
-    "name": "잉글리쉬 머핀",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 120,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 283,
-      "protein": 14,
-      "sugar": 3,
-      "sodium": 484,
-      "satFat": 3.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-087000000-0014",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-a36879fe86",
     "name": "오레오 초코 라떼",
     "variant": "ICED",
@@ -3740,35 +2425,6 @@
     }
   },
   {
-    "id": "mega-a8bb3ceb58",
-    "name": "장수 오미자 스무디",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 225,
-      "protein": 0.2,
-      "sugar": 44.4,
-      "sodium": 12,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0296",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-aa09340c35",
     "name": "녹차 프라페",
     "category": "음료",
@@ -3830,35 +2486,6 @@
     }
   },
   {
-    "id": "mega-adb01a0f68",
-    "name": "치즈가 펑펑 눈꽃 떡볶이",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 377,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 667,
-      "protein": 19,
-      "sugar": 39,
-      "sodium": 3566,
-      "satFat": 2,
-      "carbs": 133,
-      "fat": 7,
-      "transFat": 0.1,
-      "cholesterol": 6
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D210-467330000-0005",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-ae14fddeb4",
     "name": "바닐라 아메리카노",
     "variant": "ICED",
@@ -3886,36 +2513,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748080000-0021",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-af3a5e1a30",
-    "name": "산타 코코넛 애플티 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 307,
-      "protein": 6.8,
-      "sugar": 42.8,
-      "sodium": 106,
-      "satFat": 4.6,
-      "carbs": 53.4,
-      "fat": 7.2,
-      "transFat": 0.2,
-      "cholesterol": 19
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0810",
       "checkedAt": "2026-10-13"
     }
   },
@@ -3951,36 +2548,6 @@
     }
   },
   {
-    "id": "mega-b1844f0b06",
-    "name": "민트크림초코 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 355,
-      "protein": 7,
-      "sugar": 29.8,
-      "sodium": 106,
-      "satFat": 10,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0147",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-b451661186",
     "name": "연유 라떼",
     "variant": "HOT",
@@ -4008,35 +2575,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1526",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-b51c8a3029",
-    "name": "체리콕",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 327,
-      "protein": 0.2,
-      "sugar": 55.6,
-      "sodium": 7,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-742000000-0098",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4103,35 +2641,6 @@
     }
   },
   {
-    "id": "mega-bb87f102a3",
-    "name": "치즈 케이크",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 100,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 334,
-      "protein": 6,
-      "sugar": 14,
-      "sodium": 22,
-      "satFat": 15,
-      "carbs": 25,
-      "fat": 23,
-      "transFat": 0.7,
-      "cholesterol": 96
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0594",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-bd8bce551f",
     "name": "곡물 라떼",
     "variant": "ICED",
@@ -4159,66 +2668,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0628",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-befcdcb794",
-    "name": "민트크림초코 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 396,
-      "protein": 9.3,
-      "sugar": 29.2,
-      "sodium": 130,
-      "satFat": 10.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0148",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-bf0f743655",
-    "name": "민트카페모카",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 408,
-      "protein": 10.2,
-      "sugar": 33.9,
-      "sodium": 124,
-      "satFat": 10.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0121",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4253,35 +2702,6 @@
     }
   },
   {
-    "id": "mega-c36837f2f6",
-    "name": "샤인머스켓 그린주스",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 219,
-      "protein": 0.8,
-      "sugar": 46.7,
-      "sodium": 12,
-      "satFat": 0,
-      "carbs": 53.6,
-      "fat": 0.1,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0234",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-c504030b88",
     "name": "바나나 퐁크러쉬",
     "category": "음료",
@@ -4308,35 +2728,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1022",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-c546333b35",
-    "name": "플레인허니퐁 크러쉬",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 485,
-      "protein": 11.3,
-      "sugar": 36.1,
-      "sodium": 136,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0418",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4463,65 +2854,6 @@
     }
   },
   {
-    "id": "mega-d17b3b7a09",
-    "name": "콜드브루",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 6,
-      "protein": 0.8,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 0.5,
-      "fat": 0.2,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1616",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-d18992bdd9",
-    "name": "몽쉘 케이크",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 101,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 384,
-      "protein": 5,
-      "sugar": 26,
-      "sodium": 210,
-      "satFat": 14,
-      "carbs": 45,
-      "fat": 20,
-      "transFat": 0,
-      "cholesterol": 60
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0569",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-d5e7decb07",
     "name": "크로크무슈",
     "category": "식사",
@@ -4579,35 +2911,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0970",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-d75cc0aa0f",
-    "name": "버터버터 소보로 스콘",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 95,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 361,
-      "protein": 7,
-      "sugar": 14,
-      "sodium": 376,
-      "satFat": 8,
-      "carbs": 59,
-      "fat": 11,
-      "transFat": 0,
-      "cholesterol": 48
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-099000000-0045",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4703,35 +3006,6 @@
     }
   },
   {
-    "id": "mega-da1c03caf1",
-    "name": "유니콘 프라페",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 479,
-      "protein": 6.3,
-      "sugar": 50.4,
-      "sodium": 195,
-      "satFat": 11.3,
-      "carbs": 82,
-      "fat": 14.1,
-      "transFat": 0.2,
-      "cholesterol": 20
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1136",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-db83df67e9",
     "name": "고구마 라떼",
     "variant": "HOT",
@@ -4759,124 +3033,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0617",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-dbc6155c66",
-    "name": "빨간 코 루돌프의 상큼 리치티",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 272,
-      "protein": 0.7,
-      "sugar": 64.1,
-      "sodium": 12,
-      "satFat": 0.1,
-      "carbs": 67.4,
-      "fat": 0.3,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-719000000-0140",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-dc7c257db7",
-    "name": "로얄 밀크티",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 230,
-      "protein": 8.3,
-      "sugar": 14.7,
-      "sodium": 83,
-      "satFat": 4.5,
-      "carbs": 33.4,
-      "fat": 7.2,
-      "transFat": 0.3,
-      "cholesterol": 27
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0723",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-dc8d8516f8",
-    "name": "아이스 허니 와앙 슈",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 75,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 200,
-      "protein": 4,
-      "sugar": 10,
-      "sodium": 110,
-      "satFat": 5,
-      "carbs": 26,
-      "fat": 9,
-      "transFat": 0,
-      "cholesterol": 40
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-113000000-0119",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-dd31ade86a",
-    "name": "떠먹는 유자 티라미수 케이크",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 100,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 274,
-      "protein": 3.5,
-      "sugar": 12.3,
-      "sodium": 132,
-      "satFat": 10.6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-110000000-0074",
       "checkedAt": "2026-10-13"
     }
   },
@@ -4941,35 +3097,6 @@
     }
   },
   {
-    "id": "mega-e005525d85",
-    "name": "스트로베리 치즈홀릭",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 567,
-      "protein": 7.7,
-      "sugar": 69.4,
-      "sodium": 148,
-      "satFat": 12.3,
-      "carbs": 93.3,
-      "fat": 18,
-      "transFat": 0.3,
-      "cholesterol": 47
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1083",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-e02146508a",
     "name": "청포도 에이드",
     "category": "음료",
@@ -4996,35 +3123,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-742000000-0094",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-e09ea3db14",
-    "name": "초코 눈송이 피스타치오 프라페",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 520,
-      "protein": 11.2,
-      "sugar": 74.3,
-      "sodium": 207,
-      "satFat": 9.2,
-      "carbs": 85.2,
-      "fat": 14.7,
-      "transFat": 0.2,
-      "cholesterol": 24
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1183",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5086,64 +3184,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-742000000-0024",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-e978f47cdb",
-    "name": "아이스 딸기라떼 와앙슈",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 75,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 215,
-      "protein": 3,
-      "sugar": 12,
-      "sodium": 105,
-      "satFat": 5,
-      "carbs": 28,
-      "fat": 10,
-      "transFat": 0,
-      "cholesterol": 50
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-113000000-0118",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-e9a146c147",
-    "name": "현무암돌빵",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 96,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 404,
-      "protein": 6.3,
-      "sugar": 13,
-      "sodium": 377,
-      "satFat": 11.2,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-118000000-0044",
       "checkedAt": "2026-10-13"
     }
   },
@@ -5210,122 +3250,6 @@
     }
   },
   {
-    "id": "mega-ed040689b1",
-    "name": "초코바나나 주스",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 366,
-      "protein": 8.1,
-      "sugar": 35.5,
-      "sodium": 130,
-      "satFat": 2.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0109",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-ed689e3eb9",
-    "name": "슈크림허니퐁 크러쉬",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 567,
-      "protein": 11.7,
-      "sugar": 49.5,
-      "sodium": 201,
-      "satFat": 7.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0238",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-edc2e3248d",
-    "name": "하츄핑 딸기 밀크 쉐이크",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 514,
-      "protein": 5.9,
-      "sugar": 69.7,
-      "sodium": 189,
-      "satFat": 15.3,
-      "carbs": 83.8,
-      "fat": 17.1,
-      "transFat": 0.2,
-      "cholesterol": 13
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-1354",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-f1037f2932",
-    "name": "콘참치샌드",
-    "category": "식사",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 80,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 161,
-      "protein": 4,
-      "sugar": 9,
-      "sodium": 259,
-      "satFat": 0.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-096000000-0072",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-f4d9bbc2d3",
     "name": "녹차 라떼",
     "variant": "ICED",
@@ -5384,94 +3308,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748110000-0096",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-f8a86ae6eb",
-    "name": "초코",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 366,
-      "protein": 9,
-      "sugar": 33.5,
-      "sodium": 165,
-      "satFat": 4.4,
-      "carbs": 69,
-      "fat": 6.3,
-      "transFat": 0,
-      "cholesterol": 19
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0930",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-fbd2ccd013",
-    "name": "생크림 카스테라",
-    "category": "간식",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1개",
-      "amount": 121,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 426,
-      "protein": 8,
-      "sugar": 41,
-      "sodium": 159,
-      "satFat": 6,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D202-109000000-0005",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-fc7ba51f86",
-    "name": "청포도 모히또",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 710,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 277,
-      "protein": 0.5,
-      "sugar": 51.7,
-      "sodium": 7,
-      "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-718000000-0006",
       "checkedAt": "2026-10-13"
     }
   },
