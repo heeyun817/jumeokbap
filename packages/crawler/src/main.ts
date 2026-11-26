@@ -2,7 +2,7 @@
 // review report to data/raw/crawl-report.md (used as the PR description).
 // Usage: npm run crawl [-- brand ...]   (no brands = all)
 
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import {
   EndorsementFileSchema,
   EndorserFileSchema,
@@ -14,8 +14,9 @@ import {
 } from '@jumeokbap/core';
 import { ROOT, serviceKey } from './env';
 import { buildReport, type BrandResult } from './report';
+import { fetchCuProducts } from './sources/cu';
 import { MFDS_BRANDS, fetchBrand } from './sources/mfds';
-import { diffProducts, looksBroken, readProducts, serializeProducts, writeProducts } from './store';
+import { PRODUCTS_DIR, diffProducts, looksBroken, readProducts, serializeProducts, writeProducts } from './store';
 
 interface Job {
   brand: string;
@@ -23,7 +24,10 @@ interface Job {
 }
 
 function jobs(key: string): Job[] {
-  return MFDS_BRANDS.map(({ maker, brand }) => ({ brand, collect: () => fetchBrand(key, maker, brand) }));
+  return [
+    ...MFDS_BRANDS.map(({ maker, brand }) => ({ brand, collect: () => fetchBrand(key, maker, brand) })),
+    { brand: 'cu', collect: () => fetchCuProducts(key) },
+  ];
 }
 
 async function runJob({ brand, collect }: Job): Promise<BrandResult> {
@@ -63,7 +67,11 @@ async function main() {
     results.push(result);
   }
 
-  const allProducts = MFDS_BRANDS.flatMap(({ brand }) => readProducts(brand));
+  const allProducts = existsSync(PRODUCTS_DIR)
+    ? readdirSync(PRODUCTS_DIR)
+        .filter((f) => f.endsWith('.json'))
+        .flatMap((f) => readProducts(f.slice(0, -'.json'.length)))
+    : [];
   const endorsementIssues = checkEndorsements(
     EndorsementFileSchema.parse(readJson('data/endorsements.json')),
     EndorserFileSchema.parse(readJson('data/endorsers.json')),
