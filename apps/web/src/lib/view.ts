@@ -47,25 +47,6 @@ export function scopeLabel(selection: Selection): string {
   return '전체 매장';
 }
 
-/** Illustration used when a product has no photo. */
-export function artFor(product: Product): string {
-  const name = product.name;
-  const store = getBrand(product.stores[0]!).storeType;
-  if (product.category === '음료') {
-    if (/티|차|tea/i.test(name)) return '/art/tea.png';
-    if (/오트/.test(name)) return '/art/oat.png';
-    if (/라떼|우유|밀크|초코|코코아/.test(name)) return '/art/milk.png';
-    if (/주스|에이드|스무디|레몬|자몽|유자/.test(name)) return '/art/citrus.png';
-    return '/art/coffee.png';
-  }
-  if (product.category === '식사') {
-    if (store === 'burger' || /버거/.test(name)) return '/art/burger.png';
-    if (/김밥|삼각|주먹밥/.test(name)) return '/art/riceball.png';
-    return '/art/bento.png';
-  }
-  return /달걀|계란/.test(name) ? '/art/eggs.png' : '/art/oat.png';
-}
-
 export const SOURCE_LABELS: Record<Product['source']['type'], string> = {
   'mfds-nutrition-db': '식약처 식품영양성분DB',
   foodqr: '식약처 푸드QR (제품 포장 영양표시)',

@@ -11,8 +11,6 @@ export function SiteHeader({ current, query = '' }: { current: Section; query?: 
   return (
     <header>
       <Link className="logo" href="/">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/art/riceball.png" alt="" />
         주먹밥
       </Link>
       <nav aria-label="주 메뉴">

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { GoalId, ProductEndorsement, RankedProduct } from '@jumeokbap/core';
 import { EndorsementBadge } from './EndorsementBadge';
 import { ProductImage } from './ProductImage';
-import { GOAL_METRIC, artFor, brandName, nutrientText } from '@/lib/view';
+import { GOAL_METRIC, brandName, nutrientText } from '@/lib/view';
 
 /** A product card for the home page grid. */
 export function ProductCard({
@@ -20,7 +20,7 @@ export function ProductCard({
   return (
     <Link className="product" href={`/product/${product.id}?goal=${goal}`}>
       <div className={`picture tint-${index % 4}`}>
-        <ProductImage src={product.image} fallback={artFor(product)} />
+        <ProductImage src={product.image} />
       </div>
       <small>
         {brandName(product.stores[0]!)}

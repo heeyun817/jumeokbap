@@ -6,7 +6,7 @@ import { ProductImage } from '@/components/ProductImage';
 import { SiteHeader } from '@/components/SiteHeader';
 import { catalog } from '@/lib/data';
 import type { SearchParams } from '@/lib/selection';
-import { NUTRIENT_ROWS, SOURCE_LABELS, artFor, bestReason, brandName, conversionNote, worstReason } from '@/lib/view';
+import { NUTRIENT_ROWS, SOURCE_LABELS, bestReason, brandName, conversionNote, worstReason } from '@/lib/view';
 
 type Props = { params: Promise<{ id: string }>; searchParams: Promise<SearchParams> };
 
@@ -54,7 +54,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
             </p>
           </div>
           <div className="band-stage" aria-hidden="true">
-            <ProductImage src={product.image} fallback={artFor(product)} />
+            <ProductImage src={product.image} />
           </div>
         </div>
 

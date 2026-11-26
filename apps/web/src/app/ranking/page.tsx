@@ -6,7 +6,7 @@ import { ProductImage } from '@/components/ProductImage';
 import { SiteHeader } from '@/components/SiteHeader';
 import { catalog, ranking } from '@/lib/data';
 import { parseSelection, toQuery, type SearchParams } from '@/lib/selection';
-import { GOAL_METRIC, artFor, brandName, nutrientText, scopeLabel } from '@/lib/view';
+import { GOAL_METRIC, brandName, nutrientText, scopeLabel } from '@/lib/view';
 
 export const metadata: Metadata = { title: '영양 랭킹' };
 
@@ -35,7 +35,7 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
           </div>
           {top && (
             <div className="band-stage" aria-hidden="true">
-              <ProductImage src={top.image} fallback={artFor(top)} />
+              <ProductImage src={top.image} />
             </div>
           )}
         </div>
@@ -80,7 +80,7 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
                   {rank ?? '–'}
                   <em>{rank === null ? '' : tied ? '공동 위' : '위'}</em>
                 </span>
-                <ProductImage className="thumb" src={product.image} fallback={artFor(product)} />
+                <ProductImage className="thumb" src={product.image} />
                 <span>
                   <small>{brandName(product.stores[0]!)}</small>
                   <strong>{product.name}</strong>
