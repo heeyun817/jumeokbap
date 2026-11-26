@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "momstouch-12fe479bd4",
+    "name": "새우불고기버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 252,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 600,
+      "protein": 19.1,
+      "sugar": 19.6,
+      "sodium": 1053,
+      "satFat": 6.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0019",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-16c9ef5425",
+    "name": "불싸이버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 230,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 543,
+      "protein": 28.1,
+      "sugar": 14.8,
+      "sodium": 1152,
+      "satFat": 6.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0259",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-175a001728",
+    "name": "싸이플렉스버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 406,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 991,
+      "protein": 43.8,
+      "sugar": 13.9,
+      "sodium": 2022,
+      "satFat": 15.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0266",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-181ae6bff4",
+    "name": "치즈베이컨 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 320,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 643,
+      "protein": 44,
+      "sugar": 8,
+      "sodium": 1536,
+      "satFat": 9.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0098",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-1edf1f7488",
+    "name": "칠리새우 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 200,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 490,
+      "protein": 14,
+      "sugar": 14,
+      "sodium": 1140,
+      "satFat": 5.3,
+      "carbs": 55,
+      "fat": 23.8,
+      "transFat": 0.2,
+      "cholesterol": 34
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0221",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-207430f31e",
+    "name": "내슈빌핫치킨 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 267,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 670,
+      "protein": 30,
+      "sugar": 15,
+      "sodium": 1597,
+      "satFat": 11.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0010",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-20f712592b",
+    "name": "통새우버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 178,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 449,
+      "protein": 12.4,
+      "sugar": 9.4,
+      "sodium": 707,
+      "satFat": 12.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0304",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-2271c462ed",
+    "name": "햄치즈휠렛 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 321,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 674,
+      "protein": 47,
+      "sugar": 12,
+      "sodium": 1008,
+      "satFat": 8.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0139",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-246225a860",
+    "name": "시그니처불고기버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 241,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 569,
+      "protein": 18.7,
+      "sugar": 17.8,
+      "sodium": 1157,
+      "satFat": 13.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0021",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-249d731dcd",
+    "name": "화이트갈릭버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 280,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 638,
+      "protein": 40.5,
+      "sugar": 13.5,
+      "sodium": 1268,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0312",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-25d62ba627",
+    "name": "골든맥앤치즈비프 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 236,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 590,
+      "protein": 29,
+      "sugar": 12,
+      "sodium": 1121,
+      "satFat": 17.9,
+      "carbs": 46,
+      "fat": 32.5,
+      "transFat": 1.2,
+      "cholesterol": 56
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0154",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-271a8ca8fa",
+    "name": "그릴드더블비프버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 329,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 826,
+      "protein": 50.1,
+      "sugar": 8.9,
+      "sodium": 1260,
+      "satFat": 24,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-2f469c51ac",
+    "name": "오리지널미트볼 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 303,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 815,
+      "protein": 34,
+      "sugar": 19,
+      "sodium": 1418,
+      "satFat": 18.2,
+      "carbs": 61,
+      "fat": 48,
+      "transFat": 0.4,
+      "cholesterol": 106
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0205",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-2f9781db41",
+    "name": "그릴드비프버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 233,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 564,
+      "protein": 28.4,
+      "sugar": 7.7,
+      "sodium": 895,
+      "satFat": 14.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0004",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-31686380ca",
+    "name": "할라피뇨통살 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 267,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 630,
+      "protein": 27,
+      "sugar": 8,
+      "sodium": 1103,
+      "satFat": 8.1,
+      "carbs": 50,
+      "fat": 35.9,
+      "transFat": 0.2,
+      "cholesterol": 80
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0132",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-3443a7aa05",
+    "name": "불불불불싸이버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 264,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 639,
+      "protein": 32,
+      "sugar": 17.1,
+      "sodium": 1381,
+      "satFat": 9.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0258",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-38924d0187",
+    "name": "디럭스불고기버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 236,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 614,
+      "protein": 24,
+      "sugar": 16.2,
+      "sodium": 1197,
+      "satFat": 9.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0008",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-3f1b04e343",
+    "name": "골든맥앤치즈치킨 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 289,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 627,
+      "protein": 29,
+      "sugar": 11,
+      "sodium": 1170,
+      "satFat": 10.5,
+      "carbs": 68,
+      "fat": 26.3,
+      "transFat": 0.3,
+      "cholesterol": 73
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0155",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-454839855a",
+    "name": "화이트갈릭싸이버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 263,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 760,
+      "protein": 37,
+      "sugar": 10.4,
+      "sodium": 1344,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0313",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-472009eae7",
+    "name": "불고기버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 164,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 403,
+      "protein": 14.2,
+      "sugar": 13.5,
+      "sodium": 615,
+      "satFat": 5.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0012",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-62b805c93d",
+    "name": "쉬림프싸이플렉스버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 301,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 858,
+      "protein": 28.5,
+      "sugar": 11.9,
+      "sodium": 1394,
+      "satFat": 11.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0262",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-6c7d701772",
+    "name": "아라비아따치즈버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 309,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 791,
+      "protein": 41.1,
+      "sugar": 10.1,
+      "sodium": 1622,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0267",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-6e3d993629",
+    "name": "인크레더블버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 312,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 749,
+      "protein": 38.5,
+      "sugar": 15.9,
+      "sodium": 1454,
+      "satFat": 8.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0280",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-7f3004a67a",
+    "name": "양념치킨싸이 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 260,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 658,
+      "protein": 29,
+      "sugar": 20,
+      "sodium": 1277,
+      "satFat": 8.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0078",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-84c60b6d0b",
+    "name": "와우스모크디럭스버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 267,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 579,
+      "protein": 33.7,
+      "sugar": 13.6,
+      "sodium": 849,
+      "satFat": 5.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0278",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-8ed482bff5",
+    "name": "탄두리싸이 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 262,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 655,
+      "protein": 32,
+      "sugar": 11,
+      "sodium": 1242,
+      "satFat": 10.6,
+      "carbs": 48,
+      "fat": 37.2,
+      "transFat": 0.3,
+      "cholesterol": 82
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0227",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-93952d299e",
+    "name": "갈릭바베큐치킨 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 287,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 666,
+      "protein": 32,
+      "sugar": 12,
+      "sodium": 1240,
+      "satFat": 10,
+      "carbs": 53,
+      "fat": 36.4,
+      "transFat": 0.2,
+      "cholesterol": 117
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0149",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-93b451f74c",
+    "name": "마라싸이 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 224,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 647,
+      "protein": 28,
+      "sugar": 11,
+      "sodium": 1169,
+      "satFat": 9.8,
+      "carbs": 55,
+      "fat": 35.4,
+      "transFat": 0.3,
+      "cholesterol": 70
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0176",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-981606606d",
+    "name": "트리플딥치즈싸이버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 272,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 658,
+      "protein": 31.5,
+      "sugar": 10.2,
+      "sodium": 1515,
+      "satFat": 14,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0309",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-a0313e855b",
+    "name": "텍사스바비큐치킨 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 285,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 601,
+      "protein": 33,
+      "sugar": 9,
+      "sodium": 1419,
+      "satFat": 9.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0115",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-b2205efb75",
+    "name": "비프스테이크버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 270,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 740,
+      "protein": 35.9,
+      "sugar": 14.3,
+      "sodium": 1150,
+      "satFat": 13.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0017",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-b5aac0a82c",
+    "name": "딥치즈버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 259,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 544,
+      "protein": 33.2,
+      "sugar": 9.2,
+      "sodium": 1088,
+      "satFat": 7.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0251",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-b731f419dc",
+    "name": "언빌리버블버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 327,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 703,
+      "protein": 40,
+      "sugar": 12.9,
+      "sodium": 1422,
+      "satFat": 6.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0268",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-ba3bb1e6e7",
+    "name": "딥치즈싸이버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 246,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 654,
+      "protein": 29.5,
+      "sugar": 10.3,
+      "sodium": 1196,
+      "satFat": 12.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0252",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-ba669a5867",
+    "name": "청양마요미트볼 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 301,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 798,
+      "protein": 36,
+      "sugar": 18,
+      "sodium": 1433,
+      "satFat": 15.7,
+      "carbs": 65,
+      "fat": 43.8,
+      "transFat": 0.3,
+      "cholesterol": 116
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0213",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-bee0ac1670",
+    "name": "간장마늘싸이 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 238,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 590,
+      "protein": 27,
+      "sugar": 16,
+      "sodium": 1335,
+      "satFat": 7.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0005",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-c6a79c4a1d",
+    "name": "치즈홀릭 버거 체다",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 354,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 800,
+      "protein": 52,
+      "sugar": 12,
+      "sodium": 1420,
+      "satFat": 8.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0101",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-c9e5090684",
+    "name": "에드워드리 비프버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 247,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 637,
+      "protein": 30.6,
+      "sugar": 14.2,
+      "sodium": 921,
+      "satFat": 13.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0028",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-ccec17d98e",
+    "name": "싸이버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 230,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 593,
+      "protein": 27.7,
+      "sugar": 13.9,
+      "sodium": 1010,
+      "satFat": 8.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0265",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-d2f2efac30",
+    "name": "에그불고기 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 211,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 498,
+      "protein": 20,
+      "sugar": 15,
+      "sodium": 952,
+      "satFat": 6.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0080",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-d4ada8a7e8",
+    "name": "살사리코 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 279,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 656,
+      "protein": 31,
+      "sugar": 12,
+      "sodium": 1356,
+      "satFat": 11.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0060",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-dbab52f7d9",
+    "name": "트리플딥치즈비프 버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 251,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 630,
+      "protein": 34,
+      "sugar": 10,
+      "sodium": 1032,
+      "satFat": 20.8,
+      "carbs": 39,
+      "fat": 38,
+      "transFat": 1.4,
+      "cholesterol": 84
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0231",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-efa43a0e94",
+    "name": "휠렛버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 248,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 546,
+      "protein": 32.3,
+      "sugar": 12.6,
+      "sodium": 940,
+      "satFat": 4.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0314",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-f8a29ea395",
+    "name": "에드워드리 싸이버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 274,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 617,
+      "protein": 36.6,
+      "sugar": 14.5,
+      "sodium": 1154,
+      "satFat": 7.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0272",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "momstouch-f9020d6aa5",
+    "name": "텍사스바베큐버거",
+    "category": "식사",
+    "stores": [
+      "momstouch"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 279,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 678,
+      "protein": 35.7,
+      "sugar": 9.3,
+      "sodium": 1498,
+      "satFat": 10.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0303",
+      "checkedAt": "2026-10-13"
+    }
+  }
+]
