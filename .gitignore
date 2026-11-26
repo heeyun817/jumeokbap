@@ -1,0 +1,12 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# deps / build
+node_modules/
+.next/
+dist/
+
+# data spike outputs
+data/raw/
