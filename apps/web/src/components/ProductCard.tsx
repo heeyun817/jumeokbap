@@ -8,10 +8,12 @@ type Props = {
   ranked: RankedProduct;
   goal: GoalId;
   tied: boolean;
+  /** False inside a tie group whose heading already shows the rank. */
+  showRank: boolean;
   endorsements?: ProductEndorsement[];
 };
 
-export function ProductCard({ ranked, goal, tied, endorsements }: Props) {
+export function ProductCard({ ranked, goal, tied, showRank, endorsements }: Props) {
   const { rank, product, result } = ranked;
   const position = rank === null ? '점수 산정 전' : `${tied ? '공동 ' : ''}${rank}위`;
   return (
@@ -19,7 +21,7 @@ export function ProductCard({ ranked, goal, tied, endorsements }: Props) {
       <div className="picture" data-brand={product.stores[0]}><ProductImage src={product.image} fallbackBrand={product.stores[0]} /></div>
       <div className="product-copy">
         <div className="identity">
-          {!tied && rank !== null ? <span className="position">{position}</span> : <span className="sr-only">{position}</span>}
+          {showRank && rank !== null ? <span className="position">{position}</span> : <span className="sr-only">{position}</span>}
           <span>{brandName(product.stores[0]!)}</span>
         </div>
         <h3>{product.name}</h3>
