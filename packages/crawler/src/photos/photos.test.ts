@@ -4,6 +4,7 @@ import { attachPhotos, keepPreviousPhotos, photoKey } from './match';
 import { parseEdiyaMenu } from './ediya';
 import { parseHollysMenu } from './hollys';
 import { parseLotteriaMenu } from './lotteria';
+import { parseMcdonaldsList } from './mcdonalds';
 import { parseMegaMenu } from './mega';
 import { parsePaikMenu } from './paik';
 import { parseStarbucksMenu } from './starbucks';
@@ -57,12 +58,13 @@ describe('attachPhotos', () => {
       { name: '디카페인 콜드브루 라떼', image: 'https://img/decaf-coldbrew.jpg' },
       { name: '청도홍시주스', image: 'https://img/hongsi.jpg' },
       { name: '쿠키프라페', image: 'https://img/frappe.jpg' },
+      { name: '불고기 버거', image: 'https://img/bulgogi.jpg' },
     ];
     const { products } = attachPhotos(
-      [product('피치 얼그레이'), product('디카페인 카페 라떼'), product('홍시주스'), product('쿠키프라페 마카롱')],
+      [product('피치 얼그레이'), product('디카페인 카페 라떼'), product('홍시주스'), product('쿠키프라페 마카롱'), product('더블불고기 버거')],
       more,
     );
-    expect(products.map((p) => p.image)).toEqual([undefined, undefined, 'https://img/hongsi.jpg', undefined]);
+    expect(products.map((p) => p.image)).toEqual([undefined, undefined, 'https://img/hongsi.jpg', undefined, undefined]);
   });
 
   it('uses the regular drink photo for a decaf drink, and handles spelling differences', () => {
@@ -147,6 +149,24 @@ describe('parseMegaMenu', () => {
           <b>딥 초코 체리 프라페</b>`;
     expect(parseMegaMenu(html)).toEqual([
       { name: '딥 초코 체리 프라페', image: 'https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021_TSL3J4XMIy.png' },
+    ]);
+  });
+});
+
+describe('parseMcdonaldsList', () => {
+  it('cleans trademark tags and leaves out set and combo photos', () => {
+    const json = {
+      resultObject: {
+        list: [
+          { korName: '빅맥<sub class=reg>®</sub> 세트', pcImageUrl: '/upload/2025/08/빅맥®_세트.png' },
+          { korName: '소시지 에그 맥머핀 콤보', pcImageUrl: '/upload/a.png' },
+          { korName: '불고기 버거', pcImageUrl: '/upload/2026/01/불고기.png' },
+          { korName: '맥너겟<sub>®</sub> 4조각', pcImageUrl: '' },
+        ],
+      },
+    };
+    expect(parseMcdonaldsList(json)).toEqual([
+      { name: '불고기 버거', image: 'https://www.mcdonalds.co.kr/upload/2026/01/%EB%B6%88%EA%B3%A0%EA%B8%B0.png' },
     ]);
   });
 });
