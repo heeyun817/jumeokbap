@@ -37,7 +37,10 @@ export const SourceSchema = z.object({
   type: z.enum(SOURCE_TYPES),
   /** Identifier in the source: food code, barcode, or a note for manual entries. */
   ref: z.string().min(1),
-  /** The date we last confirmed the values, YYYY-MM-DD. */
+  /**
+   * When the values were last updated, YYYY-MM-DD: the source's own update date for
+   * crawled data (so daily runs do not churn), or the entry date for manual data.
+   */
   checkedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
 });
 export type Source = z.infer<typeof SourceSchema>;
@@ -55,6 +58,8 @@ export const ProductSchema = z.object({
   nutrition: NutritionSchema,
   /** Reference price in won, when known. */
   price: z.number().int().positive().optional(),
+  /** Product photo URL on the seller's site, when known. Shown instead of the illustration. */
+  image: z.url().optional(),
   source: SourceSchema,
 });
 export type Product = z.infer<typeof ProductSchema>;
