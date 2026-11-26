@@ -1,0 +1,126 @@
+import { describe, expect, it } from 'vitest';
+import { GOAL_COMPONENTS, evaluateCurve, rankProducts, scoreProduct, type GoalId } from './scoring';
+import { makeProduct } from './testing';
+
+const bigMac = makeProduct();
+
+// 저당고단백서울도시락 from FoodQR (355 g pack).
+const lowSugarLunchBox = makeProduct({
+  id: 'foodqr-08800336399005',
+  name: '저당고단백서울도시락',
+  stores: ['cu'],
+  serving: { label: '1팩', amount: 355, unit: 'g' },
+  nutrition: { kcal: 514, protein: 37, sugar: 1, sodium: 840, satFat: 3.8, carbs: 60, fat: 14 },
+});
+
+const blackCoffee = makeProduct({
+  id: 'test-americano',
+  name: '아메리카노',
+  category: '음료',
+  stores: ['starbucks'],
+  serving: { label: '1잔', amount: 355, unit: 'mL' },
+  nutrition: { kcal: 10, protein: 1, sugar: 0, sodium: 10, satFat: 0, carbs: null, fat: null },
+});
+
+const score = (product = bigMac, goal: GoalId) => {
+  const r = scoreProduct(product, goal);
+  if (!r.scored) throw new Error(`not scored: ${r.missing.join(',')}`);
+  return r;
+};
+
+describe('GOAL_COMPONENTS', () => {
+  it('gives every goal weights that add up to 100', () => {
+    for (const [goal, parts] of Object.entries(GOAL_COMPONENTS)) {
+      expect(parts.reduce((s, p) => s + p.weight, 0), goal).toBe(100);
+    }
+  });
+});
+
+describe('evaluateCurve', () => {
+  const lowerIsBetter = [[350, 1], [900, 0]] as const;
+  const band = [[250, 0], [500, 1], [900, 1], [1300, 0]] as const;
+
+  it('holds the end values outside the curve', () => {
+    expect(evaluateCurve(lowerIsBetter, 100)).toBe(1);
+    expect(evaluateCurve(lowerIsBetter, 2000)).toBe(0);
+  });
+
+  it('interpolates between points', () => {
+    expect(evaluateCurve(lowerIsBetter, 625)).toBeCloseTo(0.5);
+    expect(evaluateCurve(band, 375)).toBeCloseTo(0.5);
+    expect(evaluateCurve(band, 700)).toBe(1);
+    expect(evaluateCurve(band, 1100)).toBeCloseTo(0.5);
+  });
+});
+
+describe('scoreProduct', () => {
+  it('makes the breakdown add up to the total', () => {
+    for (const goal of Object.keys(GOAL_COMPONENTS) as GoalId[]) {
+      const r = score(bigMac, goal);
+      expect(r.components.reduce((s, c) => s + c.points, 0)).toBe(r.score);
+      expect(r.score).toBeGreaterThanOrEqual(0);
+      expect(r.score).toBeLessThanOrEqual(100);
+    }
+  });
+
+  it('scores the Big Mac for weight loss from kcal, protein density, and sugar', () => {
+    const r = score(bigMac, 'weight-loss');
+    // 582 kcal -> 29/50, 4.6 g/100kcal -> 10/30, 8 g sugar -> 15/20
+    expect(r.components.map((c) => c.points)).toEqual([29, 10, 15]);
+    expect(r.score).toBe(54);
+  });
+
+  it('ranks a high-protein lunch box above a Big Mac for weight loss and high protein', () => {
+    expect(score(lowSugarLunchBox, 'weight-loss').score).toBeGreaterThan(score(bigMac, 'weight-loss').score);
+    expect(score(lowSugarLunchBox, 'high-protein').score).toBeGreaterThan(score(bigMac, 'high-protein').score);
+  });
+
+  it('gives black coffee full marks for low sugar but nothing for protein', () => {
+    expect(score(blackCoffee, 'low-sugar').score).toBe(100);
+    expect(score(blackCoffee, 'high-protein').score).toBeLessThan(10);
+  });
+
+  it('still gives a low-calorie protein drink full protein density', () => {
+    const proteinWater = makeProduct({
+      id: 'test-protein-water',
+      category: '음료',
+      serving: { label: '1병', amount: 350, unit: 'mL' },
+      nutrition: { kcal: 50, protein: 10, sugar: 0, sodium: 50, satFat: 0, carbs: null, fat: null },
+    });
+    const density = score(proteinWater, 'high-protein').components.find((c) => c.metric === 'proteinDensity')!;
+    expect(density.points).toBe(density.maxPoints);
+  });
+
+  it('uses per-category curves', () => {
+    const asDrink = makeProduct({ category: '음료', nutrition: { kcal: 300 } });
+    const asMeal = makeProduct({ category: '식사', nutrition: { kcal: 300 } });
+    const kcalPoints = (p: typeof asDrink) => score(p, 'low-sugar').components.find((c) => c.metric === 'kcal')!.points;
+    expect(kcalPoints(asMeal)).toBe(20);
+    expect(kcalPoints(asDrink)).toBeLessThan(20);
+  });
+
+  it('cannot score a product missing a needed nutrient', () => {
+    const r = scoreProduct(makeProduct({ nutrition: { sugar: null } }), 'low-sugar');
+    expect(r).toEqual({ scored: false, missing: ['sugar'] });
+  });
+
+  it('does not need nutrients the goal does not use', () => {
+    // Franchise data often lacks carbs and fat; no goal depends on them.
+    const r = scoreProduct(makeProduct({ nutrition: { carbs: null, fat: null } }), 'weight-loss');
+    expect(r.scored).toBe(true);
+  });
+});
+
+describe('rankProducts', () => {
+  it('orders by score, shares ranks on ties, and puts unscored products last', () => {
+    const twin = makeProduct({ id: 'twin' });
+    const unknown = makeProduct({ id: 'unknown', nutrition: { kcal: null } });
+    const ranked = rankProducts([unknown, bigMac, lowSugarLunchBox, twin], 'weight-loss');
+    expect(ranked.map((r) => [r.product.id, r.rank])).toEqual([
+      ['foodqr-08800336399005', 1],
+      ['mfds-test-bigmac', 2],
+      ['twin', 2],
+      ['unknown', null],
+    ]);
+  });
+});
