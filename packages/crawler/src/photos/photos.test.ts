@@ -4,6 +4,7 @@ import { attachPhotos, keepPreviousPhotos, photoKey } from './match';
 import { parseEdiyaMenu } from './ediya';
 import { parseHollysMenu } from './hollys';
 import { parseLotteriaMenu } from './lotteria';
+import { parseMegaMenu } from './mega';
 import { parsePaikMenu } from './paik';
 import { parseStarbucksMenu } from './starbucks';
 
@@ -55,9 +56,13 @@ describe('attachPhotos', () => {
       { name: '얼그레이', image: 'https://img/earlgrey.jpg' },
       { name: '디카페인 콜드브루 라떼', image: 'https://img/decaf-coldbrew.jpg' },
       { name: '청도홍시주스', image: 'https://img/hongsi.jpg' },
+      { name: '쿠키프라페', image: 'https://img/frappe.jpg' },
     ];
-    const { products } = attachPhotos([product('피치 얼그레이'), product('디카페인 카페 라떼'), product('홍시주스')], more);
-    expect(products.map((p) => p.image)).toEqual([undefined, undefined, 'https://img/hongsi.jpg']);
+    const { products } = attachPhotos(
+      [product('피치 얼그레이'), product('디카페인 카페 라떼'), product('홍시주스'), product('쿠키프라페 마카롱')],
+      more,
+    );
+    expect(products.map((p) => p.image)).toEqual([undefined, undefined, 'https://img/hongsi.jpg', undefined]);
   });
 
   it('uses the regular drink photo for a decaf drink, and handles spelling differences', () => {
@@ -130,6 +135,18 @@ describe('parseLotteriaMenu', () => {
       alt="리아 불고기" class="mn-card-img">`;
     expect(parseLotteriaMenu(html)).toEqual([
       { name: '리아 불고기', image: 'https://img.lotteeatz.com/upload/product/2026/11/17/1_0.png/dims/resize/x400/optimize' },
+    ]);
+  });
+});
+
+describe('parseMegaMenu', () => {
+  it('pairs each name with the photo just before it', () => {
+    const html = `<img src="https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021_TSL3J4XMIy.png">
+      <div class="cont_text_inner text_wrap cont_text_title">
+        <div class="text text1">
+          <b>딥 초코 체리 프라페</b>`;
+    expect(parseMegaMenu(html)).toEqual([
+      { name: '딥 초코 체리 프라페', image: 'https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021_TSL3J4XMIy.png' },
     ]);
   });
 });

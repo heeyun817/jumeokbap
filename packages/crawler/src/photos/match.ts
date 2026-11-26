@@ -82,9 +82,17 @@ function findPhotoByName(product: Product, name: string, entries: readonly Index
   return undefined;
 }
 
-/** Words that make a longer name a different product, not the same one described more fully. */
-const DIFFERENT_PRODUCT =
-  /피치|복숭아|자몽|레몬|감귤|딸기|초코|바닐라|민트|망고|녹차|말차|흑당|카라멜|헤이즐넛|콘파냐|치즈|베이컨|새우|치킨|불고기|디카페인/;
+/**
+ * Words that make a longer name a different product, not the same one described more fully:
+ * flavors ("피치 얼그레이" ≠ "얼그레이") and kinds of product ("쿠키프라페 마카롱" ≠ "쿠키프라페").
+ */
+const DIFFERENT_PRODUCT = new RegExp(
+  [
+    '피치|복숭아|백년초|자몽|레몬|감귤|오렌지|딸기|체리|초코|바닐라|민트|망고|바나나|당근|땅콩|피스타치오|녹차|말차',
+    '흑당|카라멜|헤이즐넛|모카|요거트|치즈|베이컨|새우|치킨|불고기|디카페인|콘파냐',
+    '라떼|프라페|프라푸치노|스무디|에이드|주스|마카롱|케이크|쿠키|베이글|크로플|샌드위치|빵',
+  ].join('|'),
+);
 
 /** The key is made of exactly these words, in any order. */
 function isSameWords(key: string, words: readonly string[]): boolean {

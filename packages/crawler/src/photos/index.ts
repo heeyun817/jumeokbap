@@ -3,6 +3,7 @@ import { fetchEdiyaPhotos } from './ediya';
 import { fetchHollysPhotos } from './hollys';
 import { fetchLotteriaPhotos } from './lotteria';
 import type { PhotoEntry } from './match';
+import { fetchMegaPhotos } from './mega';
 import { fetchPaikPhotos } from './paik';
 import { fetchStarbucksPhotos } from './starbucks';
 
@@ -13,4 +14,5 @@ export const PHOTO_SOURCES: Partial<Record<BrandId, () => Promise<PhotoEntry[]>>
   ediya: fetchEdiyaPhotos,
   hollys: fetchHollysPhotos,
   lotteria: fetchLotteriaPhotos,
+  mega: fetchMegaPhotos,
 };
