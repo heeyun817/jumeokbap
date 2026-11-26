@@ -8,23 +8,21 @@ import { GOAL_METRIC, brandName, nutrientText } from '@/lib/view';
 export function ProductCard({
   ranked,
   goal,
-  index,
   endorsements,
 }: {
   ranked: RankedProduct;
   goal: GoalId;
-  index: number;
   endorsements?: ProductEndorsement[];
 }) {
   const { product, result } = ranked;
   return (
     <Link className="product" href={`/product/${product.id}?goal=${goal}`}>
-      <div className={`picture tint-${index % 4}`}>
-        <ProductImage src={product.image} />
+      <div className="picture">
+        <ProductImage src={product.image} /><span className="position">{ranked.rank}위</span>
       </div>
-      <small>
+      <small className="identity">
         {brandName(product.stores[0]!)}
-        {product.variant ? ` · ${product.variant}` : ''}
+        {product.variant && <span>{product.variant}</span>}
       </small>
       <h3>{product.name}</h3>
       <div className="card-foot">

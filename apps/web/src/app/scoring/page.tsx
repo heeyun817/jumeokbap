@@ -42,7 +42,7 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
     <>
       <SiteHeader current="scoring" query={`?goal=${goal}&category=${category}`} />
       <h1 className="page-title">점수 기준</h1>
-      <p>한 개·한 잔·한 팩의 영양성분을 같은 카테고리 안에서 비교해요.</p>
+      <p>구매 단위에 맞춰 환산한 영양값으로 같은 카테고리의 상품을 비교합니다.</p>
 
       <nav className="guide-tabs" aria-label="목적 선택">
         {GOALS.map((g) => (
@@ -105,7 +105,7 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
 
           <section>
             <h2>
-              {category} · {goalName} 상위 상품
+              {category}의 {goalName} 상위 상품
             </h2>
             <table>
               <tbody>
@@ -116,7 +116,7 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
                       <small className="bio">
                         {[brandName(product.stores[0]!), product.variant, `${product.serving.label} ${formatNumber(product.serving.amount)}${product.serving.unit}`]
                           .filter(Boolean)
-                          .join(' · ')}
+                          .join('  ')}
                       </small>
                     </th>
                     <td>{result.scored ? `${result.score}점` : '산정 전'}</td>

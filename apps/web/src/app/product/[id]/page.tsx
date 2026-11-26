@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { GOALS, describeProduct, formatNumber, getBrand, scoreProduct, type BrandId, type GoalId } from '@jumeokbap/core';
+import { DAILY_VALUES, GOALS, describeProduct, formatNumber, getBrand, scoreProduct, type BrandId, type GoalId } from '@jumeokbap/core';
 import { ProductImage } from '@/components/ProductImage';
 import { SiteHeader } from '@/components/SiteHeader';
 import { catalog } from '@/lib/data';
@@ -37,20 +37,20 @@ export default async function ProductPage({ params, searchParams }: Props) {
     <>
       <SiteHeader current="product" query={`?goal=${goal}`} />
       <Link className="nav" href={`/ranking${backQuery}`}>
-        ← {brand.name} {product.category} 랭킹
+        {brand.name} {product.category} 랭킹
       </Link>
 
-      <div className="content-grid">
+      <div className="product-layout">
         <div className="band">
           <div className="band-copy">
             <small>
               {brandName(brand.id)} / {product.category}
-              {product.maker ? ` · ${product.maker}` : ''}
+              {product.maker ? ` / ${product.maker}` : ''}
             </small>
             <h1>{product.name}</h1>
             <p>
-              {[product.variant, `${product.serving.label} ${formatNumber(product.serving.amount)}${product.serving.unit}`].filter(Boolean).join(' · ')}
-              {product.price ? ` · ${formatNumber(product.price)}원` : ''}
+              {[product.variant, `${product.serving.label} ${formatNumber(product.serving.amount)}${product.serving.unit}`].filter(Boolean).join('  ')}
+              {product.price ? `  참고가 ${formatNumber(product.price)}원` : ''}
             </p>
           </div>
           <div className="band-stage" aria-hidden="true">
@@ -85,18 +85,45 @@ export default async function ProductPage({ params, searchParams }: Props) {
                 {worstReason(result.components) && <p className="meta">{worstReason(result.components)}</p>}
                 <details>
                   <summary>점수 계산 보기</summary>
-                  <p>
-                    {result.components.map((c) => `${c.name} ${formatNumber(c.value)}${c.unit} → ${c.points}/${c.maxPoints}점`).join(' + ')} ={' '}
-                    {result.score}점
-                  </p>
+                  <table aria-label="항목별 점수">
+                    <thead><tr><th>항목</th><th>영양값</th><th>점수 / 배점</th></tr></thead>
+                    <tbody>{result.components.map(c => (
+                      <tr key={c.metric}><th scope="row">{c.name}</th><td>{formatNumber(c.value)}{c.unit}</td><td>{c.points} / {c.maxPoints}</td></tr>
+                    ))}</tbody>
+                  </table>
                 </details>
               </>
             ) : (
               <p>점수에 필요한 성분({result.missing.map((k) => NUTRIENT_ROWS.find((r) => r.key === k)?.label).join(', ')})이 원자료에 없어요.</p>
             )}
             <Link className="guide-link" href={`/scoring?goal=${goal}&category=${product.category}`}>
-              목적별 점수 기준 →
+              목적별 점수 기준
             </Link>
+          </section>
+
+          <section className="nutrition-label">
+            <div className="between">
+              <h2>영양정보</h2>
+              <small>{product.serving.label} {formatNumber(product.serving.amount)}{product.serving.unit} 기준</small>
+            </div>
+            <table aria-label={`${product.serving.label} 기준 영양성분`}>
+              <thead><tr><th scope="col">성분</th><th scope="col">함량</th><th scope="col">1일 기준치 대비</th></tr></thead>
+              <tbody>
+                {NUTRIENT_ROWS.map(({ key, label, unit }) => {
+                  const value = product.nutrition[key];
+                  const daily = key === 'transFat' || key === 'kcal' ? undefined : DAILY_VALUES[key];
+                  return (
+                    <tr key={key}>
+                      <th scope="row">{label}</th>
+                      {value === null ? <td className="missing">정보 없음</td> : <td>{`${formatNumber(value)} ${unit}`}</td>}
+                      <td>{value !== null && daily ? `${Math.round(value / daily * 100)}%` : '—'}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+            <p className="meta">1일 영양성분 기준치는 2,000kcal 기준이며 개인에 따라 다를 수 있습니다.</p>
+            {missing.length > 0 && <p className="meta">{missing.join(', ')}은(는) 원자료에서 제공하지 않아요.</p>}
           </section>
 
           {(notes.strengths.length > 0 || notes.cautions.length > 0) && (
@@ -117,47 +144,23 @@ export default async function ProductPage({ params, searchParams }: Props) {
             </section>
           )}
 
-          <section>
-            <div className="between">
-              <h2>영양성분</h2>
-              <small>{product.serving.label} 기준</small>
-            </div>
-            <table aria-label={`${product.serving.label} 기준 영양성분`}>
-              <tbody>
-                {NUTRIENT_ROWS.map(({ key, label, unit }) => {
-                  const value = product.nutrition[key];
-                  return (
-                    <tr key={key}>
-                      <th scope="row">{label}</th>
-                      {value === null ? <td className="missing">정보 없음</td> : <td>{`${formatNumber(value)} ${unit}`}</td>}
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-            {missing.length > 0 && <p className="meta">{missing.join('·')}은(는) 원자료에서 제공하지 않아요.</p>}
-          </section>
-
           {endorsements.length > 0 && (
             <section>
               <h2>추천 기록</h2>
               {endorsements.map(({ endorser, url, date, note }) => (
                 <article key={`${endorser.id}-${url}`} className="record">
-                  <span aria-hidden="true" className="initial">
-                    {endorser.name[0]}
-                  </span>
                   <div>
                     <a target="_blank" rel="noopener noreferrer" href={endorser.url}>
                       {endorser.name}
                     </a>{' '}
                     <small>
                       {PLATFORM_LABELS[endorser.platform]}
-                      {date ? ` · ${date}` : ''}
+                      {date ? `  ${date}` : ''}
                     </small>
                     {endorser.description && <small className="bio">{endorser.description}</small>}
                     {note && <p>{note}</p>}
                     <a className="source-link" target="_blank" rel="noopener noreferrer" href={url}>
-                      원본 보기 ↗
+                      원본 보기 (새 탭)
                     </a>
                   </div>
                 </article>
@@ -169,7 +172,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
             <h2>자료 기준</h2>
             <p>{conversionNote(product)}</p>
             <p className="meta">
-              출처 · {SOURCE_LABELS[product.source.type]} ({product.source.ref}) · 갱신 {product.source.checkedAt}
+              {SOURCE_LABELS[product.source.type]} ({product.source.ref})<br />갱신일 {product.source.checkedAt}
             </p>
           </section>
         </div>

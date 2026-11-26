@@ -19,27 +19,18 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
   const data = catalog();
   const ranked = ranking(selection, data);
   const shown = ranked.slice(0, limit);
-  const top = ranked[0]?.product;
+  const photoLeaders = shown.slice(0, 4).every(({ product }) => product.image);
   const goalName = GOALS.find((g) => g.id === selection.goal)!.name;
   const query = toQuery(selection);
 
   return (
     <>
       <SiteHeader current="ranking" query={query} />
-      <div className="content-grid">
-        <div className="band">
-          <div className="band-copy">
-            <small>{scopeLabel(selection)}</small>
-            <h1>{selection.category} 랭킹</h1>
-            <span className="pill">{goalName}</span>
-          </div>
-          {top && (
-            <div className="band-stage" aria-hidden="true">
-              <ProductImage src={top.image} />
-            </div>
-          )}
+      <div className="ranking-sheet">
+        <div className="heading-line">
+          <h1>{scopeLabel(selection)} {selection.category} 랭킹</h1>
+          <Link className="text-link" href={`/${query}`}>조건 바꾸기</Link>
         </div>
-
         <section>
           <nav className="guide-tabs" aria-label="목적">
             {GOALS.map((goal) => (
@@ -49,9 +40,6 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
             ))}
           </nav>
           <div className="toolbar">
-            <Link className="nav" href={`/${query}`}>
-              ← 조건 바꾸기
-            </Link>
             <Link
               className="recommend-switch"
               role="switch"
@@ -61,7 +49,7 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
               <span className="track" aria-hidden="true" />
               추천 상품만 보기
             </Link>
-            <span className="meta">상품 {formatNumber(ranked.length)}개</span>
+            <span className="meta">{goalName} 점수순 / 상품 {formatNumber(ranked.length)}개</span>
           </div>
 
           {shown.length === 0 && (
@@ -72,34 +60,37 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
             </p>
           )}
 
-          {shown.map(({ product, result, rank }, i) => {
-            const tied = rank !== null && (shown[i - 1]?.rank === rank || shown[i + 1]?.rank === rank);
-            return (
-              <Link key={product.id} className="row" href={`/product/${product.id}?goal=${selection.goal}`}>
-                <span className="rank">
-                  {rank ?? '–'}
-                  <em>{rank === null ? '' : tied ? '공동 위' : '위'}</em>
-                </span>
-                <ProductImage className="thumb" src={product.image} />
-                <span>
-                  <small>{brandName(product.stores[0]!)}</small>
-                  <strong>{product.name}</strong>
-                  <small>
-                    {[product.variant, product.serving.label, nutrientText(product, GOAL_METRIC[selection.goal])].filter(Boolean).join(' · ')}
-                  </small>
-                  <EndorsementBadge endorsements={data.endorsements.get(product.id)} />
-                </span>
-                {result.scored ? (
-                  <b>
-                    {result.score}
-                    <span className="unit">점</span>
-                  </b>
-                ) : (
-                  <b className="unscored">산정 전</b>
-                )}
-              </Link>
-            );
-          })}
+          <div className="rank-list">
+            {shown.map(({ product, result, rank }, i) => {
+              const tied = rank !== null && (ranked[i - 1]?.rank === rank || ranked[i + 1]?.rank === rank);
+              return (
+                <Link key={product.id} className={i < 4 && photoLeaders ? 'row featured' : 'row'} href={`/product/${product.id}?goal=${selection.goal}`}>
+                  <span className="rank">
+                    {rank === null ? '—' : rank}
+                    <em>{rank === null ? '' : tied ? '위 (공동)' : '위'}</em>
+                  </span>
+                  <ProductImage className="thumb" src={product.image} />
+                  <span className="row-copy">
+                    <small>{brandName(product.stores[0]!)}</small>
+                    <strong>{product.name}</strong>
+                    <small>
+                      {product.variant && <span>{product.variant} </span>}{product.serving.label} 기준
+                    </small>
+                    <EndorsementBadge endorsements={data.endorsements.get(product.id)} />
+                  </span>
+                  <span className="metric">{nutrientText(product, GOAL_METRIC[selection.goal])}</span>
+                  {result.scored ? (
+                    <b>
+                      {result.score}
+                      <span className="unit">점</span>
+                    </b>
+                  ) : (
+                    <b className="unscored">산정 전</b>
+                  )}
+                </Link>
+              );
+            })}
+          </div>
 
           {ranked.length > shown.length && (
             <Link className="more" href={`/ranking${toQuery(selection, {}, { limit: String(limit + PAGE) })}`} scroll={false}>
@@ -108,7 +99,7 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
           )}
 
           <Link className="guide-link" href={`/scoring?goal=${selection.goal}&category=${selection.category}`}>
-            점수 기준 보기 →
+            점수 기준 보기
           </Link>
         </section>
       </div>

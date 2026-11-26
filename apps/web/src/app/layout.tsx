@@ -16,8 +16,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>
           {children}
           <footer>
-            점수는 영양성분표의 숫자를 비교하기 위한 참고용이며 의료나 영양 상담을 대신하지 않습니다. 영양정보 출처: 식품의약품안전처
-            식품영양성분DB·푸드QR.
+            <p>영양정보 출처　식품의약품안전처 식품영양성분DB, 푸드QR</p>
+            <p>점수는 영양성분 비교를 위한 참고용이며 의료나 영양 상담을 대신하지 않습니다.</p>
           </footer>
         </main>
       </body>

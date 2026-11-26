@@ -20,7 +20,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
   return (
     <>
       <SiteHeader current="home" query={toQuery(selection)} />
-      <h1 className="page-title">어느 매장에서 고를까요?</h1>
+      <h1 className="page-title">매장별 상품</h1>
 
       <nav className="store-tabs" aria-label="매장 종류">
         {STORE_TABS.map((store) => (
@@ -33,7 +33,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
       {brands.length > 0 && (
         <nav className="brand-list" aria-label="브랜드">
           <Link className="all" href={`/${toQuery(selection, { brand: 'all' })}`} aria-current={selection.brand === 'all' ? 'true' : undefined}>
-            <i aria-hidden="true">✳</i>
+
             <span>전체</span>
           </Link>
           {brands.map((brand) => {
@@ -83,21 +83,21 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
             </div>
           </div>
           <Link className="primary" href={`/ranking${toQuery(selection)}`}>
-            전체 랭킹 보기&nbsp; →
+            전체 랭킹 보기
           </Link>
         </aside>
 
         <section aria-labelledby="picks-title">
           <div className="between">
             <h2 id="picks-title">
-              {scopeLabel(selection)} {selection.category} · {goalName}
+              {selection.category} 상위 상품
             </h2>
-            <small>상품 {ranked.length.toLocaleString('ko-KR')}개</small>
+            <small>{scopeLabel(selection)} / {goalName} 기준</small>
           </div>
           {picks.length > 0 ? (
             <div className="product-grid">
-              {picks.map((r, i) => (
-                <ProductCard key={r.product.id} ranked={r} goal={selection.goal} index={i} endorsements={data.endorsements.get(r.product.id)} />
+              {picks.map((r) => (
+                <ProductCard key={r.product.id} ranked={r} goal={selection.goal} endorsements={data.endorsements.get(r.product.id)} />
               ))}
             </div>
           ) : (
