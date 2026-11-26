@@ -1,6 +1,9 @@
 import type { Product } from '@jumeokbap/core';
 import { describe, expect, it } from 'vitest';
 import { attachPhotos, keepPreviousPhotos, photoKey } from './match';
+import { parseEdiyaMenu } from './ediya';
+import { parseHollysMenu } from './hollys';
+import { parseLotteriaMenu } from './lotteria';
 import { parsePaikMenu } from './paik';
 import { parseStarbucksMenu } from './starbucks';
 
@@ -47,6 +50,27 @@ describe('attachPhotos', () => {
     expect(products.map((p) => p.image)).toEqual(['https://img/bigmac.jpg', 'https://img/choco.jpg', 'https://img/ashot.jpg']);
   });
 
+  it('does not match a longer name that is a different flavor or a word hidden inside another', () => {
+    const more = [
+      { name: '얼그레이', image: 'https://img/earlgrey.jpg' },
+      { name: '디카페인 콜드브루 라떼', image: 'https://img/decaf-coldbrew.jpg' },
+      { name: '청도홍시주스', image: 'https://img/hongsi.jpg' },
+    ];
+    const { products } = attachPhotos([product('피치 얼그레이'), product('디카페인 카페 라떼'), product('홍시주스')], more);
+    expect(products.map((p) => p.image)).toEqual([undefined, undefined, 'https://img/hongsi.jpg']);
+  });
+
+  it('uses the regular drink photo for a decaf drink, and handles spelling differences', () => {
+    const more = [{ name: '(L) HOT 카라멜 마끼아또', image: 'https://img/caramel.jpg' }];
+    const { products } = attachPhotos([product('디카페인 카라멜 마끼야또', 'HOT · L')], more);
+    expect(products[0]!.image).toBe('https://img/caramel.jpg');
+  });
+
+  it('matches names with the brand in front', () => {
+    const { products } = attachPhotos([product('새우 버거')], [{ name: '리아 새우', image: 'https://img/shrimp.jpg' }]);
+    expect(products[0]!.image).toBe('https://img/shrimp.jpg');
+  });
+
   it('leaves products alone when nothing is close, and reports them', () => {
     const { products, unmatched } = attachPhotos([product('단호박 크림 수프'), product('빅')], entries);
     expect(products.every((p) => !p.image)).toBe(true);
@@ -76,6 +100,36 @@ describe('parseStarbucksMenu', () => {
     };
     expect(parseStarbucksMenu(json)).toEqual([
       { name: '나이트로 바닐라 크림', image: 'https://www.istarbucks.co.kr/upload/store/skuimg/2025/06/%5B9200000002487%5D_1.jpg' },
+    ]);
+  });
+});
+
+describe('parseEdiyaMenu', () => {
+  it('reads the name from <h2> and the photo from /files/menu/', () => {
+    const html = `<li><div class="pro_detail"><h2>(L) ICED 바닐라빈 딥라떼<span>(L) ICED Vanilla Bean Deep Latte</span></h2></div>
+      <a href="#c"><img src="/files/menu/IMG_1795573053656.png" alt=""/></a></li><li><h2>사진 없음<span>x</span></h2></li>`;
+    expect(parseEdiyaMenu(html)).toEqual([
+      { name: '(L) ICED 바닐라빈 딥라떼', image: 'https://www.ediya.com/files/menu/IMG_1795573053656.png' },
+    ]);
+  });
+});
+
+describe('parseHollysMenu', () => {
+  it('reads the alt text and drops line breaks inside it', () => {
+    const html = `<img src="//admin.hollys.co.kr/upload/menu/etc/menuEtc_1.png" alt="트리플 초코</br>케이크" class="fl_l" />
+      <img src="https://www.hollys.co.kr/websrc/images/common/ico_linked04.gif" alt="facebook">`;
+    expect(parseHollysMenu(html)).toEqual([
+      { name: '트리플 초코 케이크', image: 'https://admin.hollys.co.kr/upload/menu/etc/menuEtc_1.png' },
+    ]);
+  });
+});
+
+describe('parseLotteriaMenu', () => {
+  it('reads the alt text and asks the image server for a larger size', () => {
+    const html = `<img src="https://img.lotteeatz.com/upload/product/2026/11/17/1_0.png/dims/resize/x214/optimize"
+      alt="리아 불고기" class="mn-card-img">`;
+    expect(parseLotteriaMenu(html)).toEqual([
+      { name: '리아 불고기', image: 'https://img.lotteeatz.com/upload/product/2026/11/17/1_0.png/dims/resize/x400/optimize' },
     ]);
   });
 });

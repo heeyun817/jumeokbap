@@ -17,11 +17,17 @@ export function photoKey(name: string): string {
     .replace(/\b(iced|ice|hot)\b/g, '')
     // Only a standalone word: "아이스티" (iced tea) is part of the name.
     .replace(/^\s*(아이스|핫)\s+/, '')
-    .replace(/[^0-9a-z가-힣]/g, '');
+    .replace(/[^0-9a-z가-힣]/g, '')
+    // Same word, different spelling between the DB and brand sites.
+    .replace(/마끼야또/g, '마끼아또');
 }
 
+/** A decaf drink looks the same as the regular one, so it can share the photo. */
+const DECAF = /^디카페인/;
+
 const isIcedName = (name: string) => /^\s*아이스\s|\bice[d]?\b|\(ice[d]?\)/i.test(name);
-const looseKey = (key: string) => key.replace(/(버거|세트|단품)$/, '');
+// Brand sites sometimes put the brand in front ("리아 새우" for the DB's "새우 버거").
+const looseKey = (key: string) => key.replace(/^(리아|할리스|이디야)/, '').replace(/(버거|세트|단품)$/, '');
 
 interface Indexed {
   key: string;
@@ -32,7 +38,13 @@ interface Indexed {
 
 /** Picks the photo for one product, or undefined when nothing is a confident match. */
 function findPhoto(product: Product, entries: readonly Indexed[]): string | undefined {
-  const key = photoKey(product.name);
+  const found = findPhotoByName(product, product.name, entries);
+  if (found || !DECAF.test(photoKey(product.name))) return found;
+  return findPhotoByName(product, product.name.replace(/^\s*디카페인\s*/, ''), entries);
+}
+
+function findPhotoByName(product: Product, name: string, entries: readonly Indexed[]): string | undefined {
+  const key = photoKey(name);
   if (key.length < 2) return undefined;
   const wantIced = /ICED/.test(product.variant ?? '');
   const prefer = (list: Indexed[]) => list.find((e) => e.iced === wantIced) ?? list[0];
@@ -46,26 +58,43 @@ function findPhoto(product: Product, entries: readonly Indexed[]): string | unde
     if (sameLoose.length) return prefer(sameLoose)!.image;
   }
 
-  // One name contains the other and they are mostly the same length.
+  // One name contains the other and they are mostly the same length ("청도홍시주스" vs
+  // "홍시주스"), unless the extra part names a different flavor ("피치얼그레이" vs "얼그레이").
   const contained = entries
     .filter((e) => {
       const [short, long] = e.key.length < key.length ? [e.key, key] : [key, e.key];
-      return short.length >= 4 && long.includes(short) && short.length / long.length >= 0.6;
+      if (short.length < 4 || !long.includes(short) || short.length / long.length < 0.6) return false;
+      return !DIFFERENT_PRODUCT.test(long.replace(short, ''));
     })
     .sort((a, b) => b.key.length - a.key.length);
   if (contained.length) return prefer(contained)!.image;
 
   // Same words in a different order ("초코 라떼 빽사이즈" vs "빽사이즈 초코라떼").
-  const words = product.name
+  const words = name
     .replace(/\([^)]*\)/g, ' ')
     .split(/\s+/)
     .map(photoKey)
     .filter((w) => w.length >= 2);
   if (words.length >= 2) {
-    const reordered = entries.filter((e) => e.key.length <= key.length * 1.3 && words.every((w) => e.key.includes(w)));
+    const reordered = entries.filter((e) => isSameWords(e.key, words));
     if (reordered.length) return prefer(reordered)!.image;
   }
   return undefined;
+}
+
+/** Words that make a longer name a different product, not the same one described more fully. */
+const DIFFERENT_PRODUCT =
+  /피치|복숭아|자몽|레몬|감귤|딸기|초코|바닐라|민트|망고|녹차|말차|흑당|카라멜|헤이즐넛|콘파냐|치즈|베이컨|새우|치킨|불고기|디카페인/;
+
+/** The key is made of exactly these words, in any order. */
+function isSameWords(key: string, words: readonly string[]): boolean {
+  let rest = key;
+  // Longest first, so "카페" is not taken out of "디카페인".
+  for (const word of [...words].sort((a, b) => b.length - a.length)) {
+    if (!rest.includes(word)) return false;
+    rest = rest.replace(word, '');
+  }
+  return rest.length === 0;
 }
 
 export interface PhotoResult {
