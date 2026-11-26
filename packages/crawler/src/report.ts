@@ -3,6 +3,13 @@
 import type { EndorsementIssue, Issue, Product } from '@jumeokbap/core';
 import type { ProductDiff } from './store';
 
+export interface PhotoStatus {
+  matched: number;
+  total: number;
+  /** Set when the photo source failed and last run's photos were kept. */
+  error?: string;
+}
+
 export interface BrandResult {
   brand: string;
   status: 'written' | 'unchanged' | 'skipped' | 'failed';
@@ -10,6 +17,7 @@ export interface BrandResult {
   total: number;
   diff?: ProductDiff;
   issues: Issue[];
+  photos?: PhotoStatus;
 }
 
 const label = (p: Product) => `${p.name}${p.variant ? ` (${p.variant})` : ''}`;
@@ -22,17 +30,22 @@ function list<T>(items: readonly T[], render: (item: T) => string): string[] {
 }
 
 export function buildReport(results: readonly BrandResult[], endorsementIssues: readonly EndorsementIssue[]): string {
-  const lines = ['# 상품 데이터 갱신', '', '| 브랜드 | 상태 | 상품 수 | 추가 | 삭제 | 변경 | 확인 필요 |', '|---|---|---|---|---|---|---|'];
+  const lines = ['# 상품 데이터 갱신', '', '| 브랜드 | 상태 | 상품 수 | 추가 | 삭제 | 변경 | 확인 필요 | 사진 |', '|---|---|---|---|---|---|---|---|'];
   const statusText = { written: '갱신', unchanged: '변경 없음', skipped: '⚠️ 건너뜀', failed: '❌ 실패' };
+  const photoText = (p?: PhotoStatus) => (p ? `${p.matched}/${p.total}${p.error ? ' ⚠️' : ''}` : '-');
   for (const r of results) {
     lines.push(
-      `| ${r.brand} | ${statusText[r.status]} | ${r.total} | ${r.diff?.added.length ?? '-'} | ${r.diff?.removed.length ?? '-'} | ${r.diff?.changed.length ?? '-'} | ${r.issues.length} |`,
+      `| ${r.brand} | ${statusText[r.status]} | ${r.total} | ${r.diff?.added.length ?? '-'} | ${r.diff?.removed.length ?? '-'} | ${r.diff?.changed.length ?? '-'} | ${r.issues.length} | ${photoText(r.photos)} |`,
     );
   }
 
   const problems = results.filter((r) => r.reason);
   if (problems.length) {
     lines.push('', '## 실패·건너뜀', '', ...problems.map((r) => `- **${r.brand}**: ${r.reason}`));
+  }
+  const photoProblems = results.filter((r) => r.photos?.error);
+  if (photoProblems.length) {
+    lines.push('', '## 사진 수집 실패 (지난 사진 유지)', '', ...photoProblems.map((r) => `- **${r.brand}**: ${r.photos!.error}`));
   }
 
   for (const r of results) {

@@ -1,0 +1,95 @@
+import type { Product } from '@jumeokbap/core';
+import { describe, expect, it } from 'vitest';
+import { attachPhotos, keepPreviousPhotos, photoKey } from './match';
+import { parsePaikMenu } from './paik';
+import { parseStarbucksMenu } from './starbucks';
+
+const product = (name: string, variant?: string, image?: string): Product => ({
+  id: `test-${name}-${variant ?? ''}`.replace(/[^a-z0-9-]/gi, 'x').toLowerCase(),
+  name,
+  ...(variant ? { variant } : {}),
+  category: '음료',
+  stores: ['starbucks'],
+  serving: { label: '1잔', amount: 355, unit: 'mL' },
+  nutrition: { kcal: 10, protein: 1, sugar: 0, sodium: 10, satFat: 0, carbs: null, fat: null, transFat: null, cholesterol: null },
+  ...(image ? { image } : {}),
+  source: { type: 'mfds-nutrition-db', ref: 'x', checkedAt: '2026-11-26' },
+});
+
+describe('photoKey', () => {
+  it('ignores spacing, brackets, and temperature words', () => {
+    expect(photoKey('씨앗호떡라떼 (HOT)')).toBe('씨앗호떡라떼');
+    expect(photoKey('아이스 카페 아메리카노')).toBe('카페아메리카노');
+    expect(photoKey('Cafe Latte ICED')).toBe('cafelatte');
+  });
+});
+
+describe('attachPhotos', () => {
+  const entries = [
+    { name: '카페 아메리카노', image: 'https://img/hot.jpg' },
+    { name: '아이스 카페 아메리카노', image: 'https://img/iced.jpg' },
+    { name: '빅맥', image: 'https://img/bigmac.jpg' },
+    { name: '빽사이즈 초코라떼', image: 'https://img/choco.jpg' },
+    { name: '아이스티샷추가(아샷추)', image: 'https://img/ashot.jpg' },
+  ];
+
+  it('matches exact names and prefers the iced photo for ICED variants', () => {
+    const { products } = attachPhotos([product('카페 아메리카노', 'HOT · Tall'), product('카페 아메리카노', 'ICED · Tall')], entries);
+    expect(products.map((p) => p.image)).toEqual(['https://img/hot.jpg', 'https://img/iced.jpg']);
+  });
+
+  it('matches when one side adds 버거, reorders words, or adds a nickname', () => {
+    const { products, matched } = attachPhotos(
+      [product('빅맥 버거'), product('초코 라떼 빽사이즈'), product('아이스티샷추가 아샷추')],
+      entries,
+    );
+    expect(matched).toBe(3);
+    expect(products.map((p) => p.image)).toEqual(['https://img/bigmac.jpg', 'https://img/choco.jpg', 'https://img/ashot.jpg']);
+  });
+
+  it('leaves products alone when nothing is close, and reports them', () => {
+    const { products, unmatched } = attachPhotos([product('단호박 크림 수프'), product('빅')], entries);
+    expect(products.every((p) => !p.image)).toBe(true);
+    expect(unmatched).toEqual(['단호박 크림 수프', '빅']);
+  });
+
+  it('keeps a photo a product already has', () => {
+    const { products } = attachPhotos([product('빅맥 버거', undefined, 'https://img/own.jpg')], entries);
+    expect(products[0]!.image).toBe('https://img/own.jpg');
+  });
+});
+
+describe('keepPreviousPhotos', () => {
+  it('copies photos from the last run by product id', () => {
+    const previous = [product('빅맥 버거', undefined, 'https://img/old.jpg')];
+    expect(keepPreviousPhotos([product('빅맥 버거')], previous)[0]!.image).toBe('https://img/old.jpg');
+  });
+});
+
+describe('parseStarbucksMenu', () => {
+  it('joins the upload host and path, and escapes brackets', () => {
+    const json = {
+      list: [
+        { product_NM: '나이트로 바닐라 크림', img_UPLOAD_PATH: 'https://www.istarbucks.co.kr', file_PATH: '/upload/store/skuimg/2025/06/[9200000002487]_1.jpg' },
+        { product_NM: '이미지 없음' },
+      ],
+    };
+    expect(parseStarbucksMenu(json)).toEqual([
+      { name: '나이트로 바닐라 크림', image: 'https://www.istarbucks.co.kr/upload/store/skuimg/2025/06/%5B9200000002487%5D_1.jpg' },
+    ]);
+  });
+});
+
+describe('parsePaikMenu', () => {
+  it('pairs each name with the photo just before it', () => {
+    const html = `
+      <img src="https://paikdabang.com/wp-content/uploads/2018/05/ICED-원조커피-450x588.png" alt="">
+      <p class="best_tit">원조커피(ICED)</p>
+      <h3 class="font-bl">원조커피(ICED)</h3>
+      <img src="https://paikdabang.com/wp-content/themes/logo.png">
+      <h3 class="font-bl">사진 없는 메뉴</h3>`;
+    expect(parsePaikMenu(html)).toEqual([
+      { name: '원조커피(ICED)', image: 'https://paikdabang.com/wp-content/uploads/2018/05/ICED-%EC%9B%90%EC%A1%B0%EC%BB%A4%ED%94%BC-450x588.png' },
+    ]);
+  });
+});

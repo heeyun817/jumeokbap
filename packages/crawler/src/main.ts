@@ -13,7 +13,9 @@ import {
   type Product,
 } from '@jumeokbap/core';
 import { ROOT, serviceKey } from './env';
-import { buildReport, type BrandResult } from './report';
+import { PHOTO_SOURCES } from './photos/index';
+import { attachPhotos, keepPreviousPhotos, type PhotoEntry } from './photos/match';
+import { buildReport, type BrandResult, type PhotoStatus } from './report';
 import { fetchCuProducts } from './sources/cu';
 import { MFDS_BRANDS, fetchBrand } from './sources/mfds';
 import { PRODUCTS_DIR, diffProducts, looksBroken, readProducts, serializeProducts, writeProducts } from './store';
@@ -21,22 +23,47 @@ import { PRODUCTS_DIR, diffProducts, looksBroken, readProducts, serializeProduct
 interface Job {
   brand: string;
   collect: () => Promise<Product[]>;
+  /** Photos from the brand's own site, matched to products by name. */
+  photos?: () => Promise<PhotoEntry[]>;
 }
 
 function jobs(key: string): Job[] {
   return [
-    ...MFDS_BRANDS.map(({ maker, brand }) => ({ brand, collect: () => fetchBrand(key, maker, brand) })),
+    ...MFDS_BRANDS.map(({ maker, brand }) => ({
+      brand,
+      collect: () => fetchBrand(key, maker, brand),
+      ...(PHOTO_SOURCES[brand] ? { photos: PHOTO_SOURCES[brand] } : {}),
+    })),
     { brand: 'cu', collect: () => fetchCuProducts(key) },
   ];
 }
 
-async function runJob({ brand, collect }: Job): Promise<BrandResult> {
+const message = (error: unknown) => (error instanceof Error ? error.message : String(error));
+
+/** Adds photos; if the photo source fails, keeps the photos from the last run. */
+async function addPhotos(job: Job, products: Product[], before: Product[]): Promise<{ products: Product[]; photos: PhotoStatus }> {
+  if (!job.photos) return { products, photos: { matched: products.filter((p) => p.image).length, total: products.length } };
+  try {
+    const entries = await job.photos();
+    if (entries.length === 0) throw new Error('사진 목록이 비어 있음 (사이트 구조 변경 가능성)');
+    const result = attachPhotos(products, entries);
+    return { products: result.products, photos: { matched: result.matched, total: products.length } };
+  } catch (error) {
+    const kept = keepPreviousPhotos(products, before);
+    return { products: kept, photos: { matched: kept.filter((p) => p.image).length, total: kept.length, error: message(error) } };
+  }
+}
+
+async function runJob(job: Job): Promise<BrandResult> {
+  const { brand } = job;
   const before = readProducts(brand);
   let after: Product[];
+  let photos: PhotoStatus;
   try {
-    after = ProductFileSchema.parse(await collect());
+    ({ products: after, photos } = await addPhotos(job, await job.collect(), before));
+    after = ProductFileSchema.parse(after);
   } catch (error) {
-    return { brand, status: 'failed', reason: error instanceof Error ? error.message : String(error), total: before.length, issues: [] };
+    return { brand, status: 'failed', reason: message(error), total: before.length, issues: [] };
   }
   const duplicates = findDuplicateIds(after);
   if (duplicates.length) {
@@ -46,11 +73,11 @@ async function runJob({ brand, collect }: Job): Promise<BrandResult> {
   const diff = diffProducts(before, after);
   if (looksBroken(before, after)) {
     const reason = `상품 수가 ${before.length} → ${after.length}로 급감. 출처 문제일 수 있어 저장하지 않음`;
-    return { brand, status: 'skipped', reason, total: before.length, diff, issues };
+    return { brand, status: 'skipped', reason, total: before.length, diff, issues, photos };
   }
   const unchanged = before.length > 0 && serializeProducts(before) === serializeProducts(after);
   if (!unchanged) writeProducts(brand, after);
-  return { brand, status: unchanged ? 'unchanged' : 'written', total: after.length, diff, issues };
+  return { brand, status: unchanged ? 'unchanged' : 'written', total: after.length, diff, issues, photos };
 }
 
 function readJson(path: string): unknown {
