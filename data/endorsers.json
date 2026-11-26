@@ -5,5 +5,11 @@
     "platform": "instagram",
     "url": "https://www.instagram.com/kimdead__/",
     "description": "다이어트 제품 큐레이션"
+  },
+  {
+    "id": "good-doctor",
+    "name": "굿닥터",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@%EA%B5%BF%EB%8B%A5%ED%84%B0"
   }
 ]
