@@ -7,6 +7,8 @@ import type { Product } from '@jumeokbap/core';
 export interface PhotoEntry {
   name: string;
   image: string;
+  /** Used only when no regular photo matches, e.g. a 맥도날드 set photo for a burger sold alone. */
+  fallback?: boolean;
 }
 
 /** Lowercase, no brackets or punctuation, no temperature words. */
@@ -27,13 +29,27 @@ const DECAF = /^디카페인/;
 
 const isIcedName = (name: string) => /^\s*아이스\s|\bice[d]?\b|\(ice[d]?\)/i.test(name);
 // Brand sites sometimes put the brand in front ("리아 새우" for the DB's "새우 버거").
-const looseKey = (key: string) => key.replace(/^(리아|할리스|이디야)/, '').replace(/(버거|세트|단품)$/, '');
+const looseKey = (key: string) => key.replace(/^(리아|할리스|이디야)/, '').replace(/(버거|세트|콤보|단품)$/, '');
 
 interface Indexed {
   key: string;
   loose: string;
   iced: boolean;
   image: string;
+  /** A nickname from the brackets ("빅불" in "리아 불고기 더블(빅불)"), matched only exactly. */
+  alias: boolean;
+}
+
+function index(entry: PhotoEntry): Indexed[] {
+  const iced = isIcedName(entry.name);
+  const key = photoKey(entry.name);
+  const items: Indexed[] = [{ key, loose: looseKey(key), iced, image: entry.image, alias: false }];
+  for (const [, inner] of entry.name.matchAll(/\(([^)]*)\)/g)) {
+    const alias = photoKey(inner!);
+    // Only Korean nicknames; "(ICED)", "(L)", "(BASIC)" are sizes and options.
+    if (alias.length >= 2 && /[가-힣]/.test(alias)) items.push({ key: alias, loose: looseKey(alias), iced, image: entry.image, alias: true });
+  }
+  return items;
 }
 
 /** Picks the photo for one product, or undefined when nothing is a confident match. */
@@ -62,6 +78,7 @@ function findPhotoByName(product: Product, name: string, entries: readonly Index
   // "홍시주스"), unless the extra part names a different flavor ("피치얼그레이" vs "얼그레이").
   const contained = entries
     .filter((e) => {
+      if (e.alias) return false;
       const [short, long] = e.key.length < key.length ? [e.key, key] : [key, e.key];
       if (short.length < 4 || !long.includes(short) || short.length / long.length < 0.6) return false;
       return !DIFFERENT_PRODUCT.test(long.replace(short, ''));
@@ -76,7 +93,7 @@ function findPhotoByName(product: Product, name: string, entries: readonly Index
     .map(photoKey)
     .filter((w) => w.length >= 2);
   if (words.length >= 2) {
-    const reordered = entries.filter((e) => isSameWords(e.key, words));
+    const reordered = entries.filter((e) => !e.alias && isSameWords(e.key, words));
     if (reordered.length) return prefer(reordered)!.image;
   }
   return undefined;
@@ -113,15 +130,13 @@ export interface PhotoResult {
 
 /** Adds photos to products that do not have one yet. */
 export function attachPhotos(products: readonly Product[], entries: readonly PhotoEntry[]): PhotoResult {
-  const indexed: Indexed[] = entries.map((e) => {
-    const key = photoKey(e.name);
-    return { key, loose: looseKey(key), iced: isIcedName(e.name), image: e.image };
-  });
+  const primary = entries.filter((e) => !e.fallback).flatMap(index);
+  const fallback = entries.filter((e) => e.fallback).flatMap(index);
   let matched = 0;
   const unmatched: string[] = [];
   const result = products.map((p) => {
     if (p.image) return p;
-    const image = findPhoto(p, indexed);
+    const image = findPhoto(p, primary) ?? findPhoto(p, fallback);
     if (!image) {
       unmatched.push(p.name);
       return p;

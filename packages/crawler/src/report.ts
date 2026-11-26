@@ -30,7 +30,15 @@ function list<T>(items: readonly T[], render: (item: T) => string): string[] {
 }
 
 export function buildReport(results: readonly BrandResult[], endorsementIssues: readonly EndorsementIssue[]): string {
-  const lines = ['# 상품 데이터 갱신', '', '| 브랜드 | 상태 | 상품 수 | 추가 | 삭제 | 변경 | 확인 필요 | 사진 |', '|---|---|---|---|---|---|---|---|'];
+  const lines = [
+    '# 상품 데이터 갱신',
+    '',
+    '사진 열은 공식 홈페이지 메뉴에서 사진을 찾은 상품 수 / 영양 DB의 상품 수. 홈페이지 메뉴를 읽는 브랜드는',
+    '사진을 찾은 상품만 저장한다 (메뉴에 없는 상품은 판매 종료로 보고 제외, 삭제 목록에 표시).',
+    '',
+    '| 브랜드 | 상태 | 상품 수 | 추가 | 삭제 | 변경 | 확인 필요 | 사진 |',
+    '|---|---|---|---|---|---|---|---|',
+  ];
   const statusText = { written: '갱신', unchanged: '변경 없음', skipped: '⚠️ 건너뜀', failed: '❌ 실패' };
   const photoText = (p?: PhotoStatus) => (p ? `${p.matched}/${p.total}${p.error ? ' ⚠️' : ''}` : '-');
   for (const r of results) {

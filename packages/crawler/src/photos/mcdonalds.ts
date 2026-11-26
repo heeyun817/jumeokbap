@@ -1,6 +1,6 @@
 // 맥도날드 menu comes from the site's JSON API, one list per menu category.
 // Burgers are shown only as sets (burger + fries + drink). Our nutrition is for the
-// burger alone, so set and combo photos are left out rather than shown as the burger.
+// burger alone, so a set photo is used only when there is no photo of the item itself.
 
 import { fetchWithRetry } from '../http';
 import type { PhotoEntry } from './match';
@@ -20,8 +20,12 @@ export function parseMcdonaldsList(json: unknown): PhotoEntry[] {
   return list.flatMap((item) => {
     // "빅맥<sub class=reg>®</sub> 세트" -> "빅맥 세트"
     const name = (item.korName ?? '').replace(/<[^>]*>[^<]*<\/[^>]*>|<[^>]*>/g, '').replace(/[®™]/g, '').replace(/\s+/g, ' ').trim();
-    if (!name || !item.pcImageUrl || /(세트|콤보)$/.test(name)) return [];
-    return [{ name, image: `${ORIGIN}${encodeURI(decodeURI(item.pcImageUrl))}` }];
+    if (!name || !item.pcImageUrl) return [];
+    const image = `${ORIGIN}${encodeURI(decodeURI(item.pcImageUrl))}`;
+    const fallback = /(세트|콤보)$/.test(name);
+    // The site says "맥크리스피 치킨 디럭스", the nutrition DB "맥크리스피디럭스 버거".
+    const names = /^맥크리스피 치킨 /.test(name) ? [name, name.replace('치킨 ', '')] : [name];
+    return names.map((n) => (fallback ? { name: n, image, fallback } : { name: n, image }));
   });
 }
 

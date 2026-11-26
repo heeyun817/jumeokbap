@@ -54,14 +54,21 @@ async function addPhotos(job: Job, products: Product[], before: Product[]): Prom
   }
 }
 
+/**
+ * For a brand whose own menu we read, a product the menu does not show (no photo matched)
+ * is no longer sold: the nutrition DB keeps old menu items for years. Those are left out.
+ */
+const onMenu = (job: Job, products: readonly Product[]) => (job.photos ? products.filter((p) => p.image) : [...products]);
+
 async function runJob(job: Job): Promise<BrandResult> {
   const { brand } = job;
   const before = readProducts(brand);
+  let collected: Product[];
   let after: Product[];
   let photos: PhotoStatus;
   try {
-    ({ products: after, photos } = await addPhotos(job, await job.collect(), before));
-    after = ProductFileSchema.parse(after);
+    ({ products: collected, photos } = await addPhotos(job, await job.collect(), before));
+    after = ProductFileSchema.parse(onMenu(job, collected));
   } catch (error) {
     return { brand, status: 'failed', reason: message(error), total: before.length, issues: [] };
   }
@@ -71,8 +78,10 @@ async function runJob(job: Job): Promise<BrandResult> {
   }
   const issues = after.flatMap(checkProduct);
   const diff = diffProducts(before, after);
-  if (looksBroken(before, after)) {
-    const reason = `상품 수가 ${before.length} → ${after.length}로 급감. 출처 문제일 수 있어 저장하지 않음`;
+  // Compare menu to menu, so the first run that leaves out discontinued items is not a "drop".
+  const beforeOnMenu = onMenu(job, before);
+  if (looksBroken(before, collected) || looksBroken(beforeOnMenu, after)) {
+    const reason = `상품 수가 ${beforeOnMenu.length} → ${after.length}로 급감. 출처 문제일 수 있어 저장하지 않음`;
     return { brand, status: 'skipped', reason, total: before.length, diff, issues, photos };
   }
   const unchanged = before.length > 0 && serializeProducts(before) === serializeProducts(after);

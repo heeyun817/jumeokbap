@@ -155,20 +155,45 @@ describe('parseMegaMenu', () => {
 });
 
 describe('parseMcdonaldsList', () => {
-  it('cleans trademark tags and leaves out set and combo photos', () => {
+  it('cleans trademark tags and marks set and combo photos as fallbacks', () => {
     const json = {
       resultObject: {
         list: [
-          { korName: '빅맥<sub class=reg>®</sub> 세트', pcImageUrl: '/upload/2025/08/빅맥®_세트.png' },
-          { korName: '소시지 에그 맥머핀 콤보', pcImageUrl: '/upload/a.png' },
+          { korName: '빅맥<sub class=reg>®</sub> 세트', pcImageUrl: '/upload/big.png' },
+          { korName: '소시지 에그 맥머핀 콤보', pcImageUrl: '/upload/combo.png' },
           { korName: '불고기 버거', pcImageUrl: '/upload/2026/01/불고기.png' },
           { korName: '맥너겟<sub>®</sub> 4조각', pcImageUrl: '' },
         ],
       },
     };
     expect(parseMcdonaldsList(json)).toEqual([
+      { name: '빅맥 세트', image: 'https://www.mcdonalds.co.kr/upload/big.png', fallback: true },
+      { name: '소시지 에그 맥머핀 콤보', image: 'https://www.mcdonalds.co.kr/upload/combo.png', fallback: true },
       { name: '불고기 버거', image: 'https://www.mcdonalds.co.kr/upload/2026/01/%EB%B6%88%EA%B3%A0%EA%B8%B0.png' },
     ]);
+  });
+
+  it('also lists 맥크리스피 without 치킨, as the nutrition DB names it', () => {
+    const json = { resultObject: { list: [{ korName: '맥크리스피™ 치킨 디럭스 세트', pcImageUrl: '/upload/m.png' }] } };
+    expect(parseMcdonaldsList(json).map((e) => e.name)).toEqual(['맥크리스피 치킨 디럭스 세트', '맥크리스피 디럭스 세트']);
+  });
+});
+
+describe('fallback photos and bracket nicknames', () => {
+  it('uses a set photo only when the item itself has no photo', () => {
+    const entries = [
+      { name: '불고기 버거 세트', image: 'https://img/bulgogi-set.jpg', fallback: true },
+      { name: '불고기 버거', image: 'https://img/bulgogi.jpg' },
+      { name: '빅맥 세트', image: 'https://img/bigmac-set.jpg', fallback: true },
+    ];
+    const { products } = attachPhotos([product('불고기 버거'), product('빅맥 버거')], entries);
+    expect(products.map((p) => p.image)).toEqual(['https://img/bulgogi.jpg', 'https://img/bigmac-set.jpg']);
+  });
+
+  it('matches a nickname in brackets exactly, but not as part of a longer name', () => {
+    const entries = [{ name: '리아 불고기 더블(빅불)', image: 'https://img/bigbul.jpg' }];
+    const { products } = attachPhotos([product('빅불 버거'), product('빅불고기 샌드')], entries);
+    expect(products.map((p) => p.image)).toEqual(['https://img/bigbul.jpg', undefined]);
   });
 });
 
