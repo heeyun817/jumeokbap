@@ -138,6 +138,7 @@
       "transFat": 0,
       "cholesterol": 18
     },
+    "image": "https://www.mcdonalds.co.kr/upload/2026/08/Corp_PC_View_%EB%B6%88%EA%B3%A0%EA%B8%B0%EB%B2%84%EA%B1%B0_772x530_26%ED%95%B4%ED%94%BC%EC%8A%A4%EB%82%B52Q_ver2_1.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0047",
@@ -167,6 +168,7 @@
       "transFat": 0,
       "cholesterol": 22
     },
+    "image": "https://www.mcdonalds.co.kr/upload/2025/08/%ED%96%84%EB%B2%84%EA%B1%B0.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D202-091000000-0240",

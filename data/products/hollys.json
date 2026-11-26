@@ -1580,7 +1580,6 @@
       "transFat": null,
       "cholesterol": null
     },
-    "image": "https://admin.hollys.co.kr/upload/menu/etc/menuEtc_202504220352085560.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-0031",
@@ -3713,7 +3712,6 @@
       "transFat": null,
       "cholesterol": null
     },
-    "image": "https://admin.hollys.co.kr/upload/menu/etc/menuEtc_202504220352085560.png",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-0030",
