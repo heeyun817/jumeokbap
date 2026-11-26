@@ -11,7 +11,8 @@
   },
   "scripts": {
     "test": "npm run test --workspaces --if-present",
-    "typecheck": "npm run typecheck --workspaces --if-present"
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "crawl": "npm run crawl -w @jumeokbap/crawler"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
