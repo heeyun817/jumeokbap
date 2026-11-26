@@ -136,9 +136,10 @@ export const GOAL_COMPONENTS: Record<GoalId, readonly { metric: MetricId; weight
     { metric: 'sugar', weight: 20 },
   ],
   'muscle-gain': [
-    { metric: 'protein', weight: 50 },
-    { metric: 'kcalForGain', weight: 30 },
-    { metric: 'satFat', weight: 20 },
+    { metric: 'protein', weight: 45 },
+    { metric: 'kcalForGain', weight: 20 },
+    { metric: 'sugar', weight: 20 },
+    { metric: 'satFat', weight: 15 },
   ],
   'low-sugar': [
     { metric: 'sugar', weight: 80 },
