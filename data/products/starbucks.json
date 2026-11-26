@@ -1,0 +1,6290 @@
+[
+  {
+    "id": "starbucks-00cb1fb0b6",
+    "name": "초콜릿 크림 칩 프라푸치노",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 302,
+      "protein": 6,
+      "sugar": 40,
+      "sodium": 160,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0344",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-00f0e477c1",
+    "name": "캐모마일 블렌드티",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-752000000-0034",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-013ce81fca",
+    "name": "카라멜 마키아또",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 192,
+      "protein": 6,
+      "sugar": 22,
+      "sodium": 110,
+      "satFat": 4.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0402",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-0219a18bc9",
+    "name": "미니 클래식 스콘",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 96,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 456,
+      "protein": 7,
+      "sugar": 12,
+      "sodium": 383,
+      "satFat": 15,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-099000000-0009",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-023f15767a",
+    "name": "유스베리티",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-753000000-0040",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-02502ef9dc",
+    "name": "리저브 초콜릿 세트",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 36,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 181,
+      "protein": 2,
+      "sugar": 19,
+      "sodium": 18,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-138000000-0007",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-03f95c79cc",
+    "name": "자바 칩 유기농 아이스크림 초콜릿",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 96,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 278,
+      "protein": 5,
+      "sugar": 27,
+      "sodium": 49,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0153",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-052d405713",
+    "name": "레드벨벳 크림치즈 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 125,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 510,
+      "protein": 4,
+      "sugar": 36,
+      "sodium": 425,
+      "satFat": 15,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0090",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-0af069fa9a",
+    "name": "유스베리 로즈티 브리즈",
+    "variant": "ICED · Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 118,
+      "protein": 0,
+      "sugar": 27,
+      "sodium": 14,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-719000000-0019",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-0b3c590d9d",
+    "name": "단호박 크림 수프",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 180,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 236,
+      "protein": 3,
+      "sugar": 18,
+      "sodium": 290,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D204-185000000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-0dc2096e03",
+    "name": "토마토 로제 수프",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 180,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 245,
+      "protein": 5,
+      "sugar": 14,
+      "sodium": 610,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D204-185000000-0004",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-0ffad5aff0",
+    "name": "제주 녹차 생크림 롤케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 165,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 548,
+      "protein": 9,
+      "sugar": 57,
+      "sodium": 200,
+      "satFat": 15,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0303",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-11c1ba4b7c",
+    "name": "망고 주스 병음료",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 118,
+      "protein": 1,
+      "sugar": 23,
+      "sodium": 15,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-716000000-0048",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-12474fcb07",
+    "name": "블론드 바닐라 더블 샷 마키아또",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 316,
+      "protein": 8,
+      "sugar": 31,
+      "sodium": 131,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0193",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-13175a2e6e",
+    "name": "쿨 라임 피지오",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 107,
+      "protein": 0,
+      "sugar": 25,
+      "sodium": 21,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-751000000-0005",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-137b8ef4c2",
+    "name": "무화과 햄 바게트 샌드위치",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 140,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 410,
+      "protein": 11,
+      "sugar": 13,
+      "sodium": 840,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-096000000-0026",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-13dc0d5086",
+    "name": "새코롬 돌코롬 한라봉 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 120,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 380,
+      "protein": 6,
+      "sugar": 43,
+      "sodium": 106,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0194",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-142879850b",
+    "name": "트러플 머쉬룸 수프",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 180,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 167,
+      "protein": 3,
+      "sugar": 3,
+      "sodium": 419,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D204-185000000-0006",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-14b2682642",
+    "name": "토마토 주스 병음료",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 70,
+      "protein": 1,
+      "sugar": 16,
+      "sodium": 120,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-716000000-0123",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-18cb976ff3",
+    "name": "햇사과 주스 병음료",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 112,
+      "protein": 0.2,
+      "sugar": 27,
+      "sodium": 10,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-716000000-0131",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-19220b4bb8",
+    "name": "리얼 치즈 베이글",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 110,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 300,
+      "protein": 12,
+      "sugar": 6,
+      "sodium": 525,
+      "satFat": 2.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-095000000-0004",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-19b063bd88",
+    "name": "에스프레소 프라푸치노",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 146,
+      "protein": 2,
+      "sugar": 29,
+      "sodium": 114,
+      "satFat": 1.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0258",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-19b3fed965",
+    "name": "에스프레소 콘 파나",
+    "variant": "Solo",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 22,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 30,
+      "protein": 0,
+      "sugar": 1,
+      "sodium": 0,
+      "satFat": 1.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0341",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-1b98a8effd",
+    "name": "번트 치즈 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 200,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 826,
+      "protein": 11,
+      "sugar": 59,
+      "sodium": 640,
+      "satFat": 30,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0152",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-1d84ee2113",
+    "name": "씨프렌즈 캔디",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 50,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 196,
+      "protein": 0,
+      "sugar": 34,
+      "sodium": 5,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-139000000-0002",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-1dc6464e79",
+    "name": "카페 라떼",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 181,
+      "protein": 10,
+      "sugar": 13,
+      "sodium": 114,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0440",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-1e16af9768",
+    "name": "플랜트 햄&루꼴라 샌드위치",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 180,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 320,
+      "protein": 10,
+      "sugar": 8,
+      "sodium": 981,
+      "satFat": 1.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-096000000-0103",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-1f04059a3f",
+    "name": "로고 코인 밀크 초콜릿 실버",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 50,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 256,
+      "protein": 4,
+      "sugar": 30,
+      "sodium": 50,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-138000000-0002",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-1f55f1263b",
+    "name": "플러피 판다 핫 초콜릿",
+    "variant": "HOT · Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 468,
+      "protein": 12,
+      "sugar": 48,
+      "sodium": 161,
+      "satFat": 17,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-749000000-0009",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-218c2c10ef",
+    "name": "콜드 브루 몰트",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 504,
+      "protein": 7,
+      "sugar": 41,
+      "sodium": 149,
+      "satFat": 20,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0567",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-2252de882a",
+    "name": "바닐라 스타벅스 더블 샷",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 207,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 124,
+      "protein": 2,
+      "sugar": 14,
+      "sodium": 29,
+      "satFat": 4.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0137",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-22ae9bf198",
+    "name": "화이트 초콜릿 모카",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 344,
+      "protein": 11,
+      "sugar": 35,
+      "sodium": 149,
+      "satFat": 11,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0675",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-23fd0183e8",
+    "name": "블루베리 요거트 병음료",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 156,
+      "protein": 5,
+      "sugar": 18,
+      "sodium": 70,
+      "satFat": 3.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-712000000-0013",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-2453dee557",
+    "name": "다크 초콜릿 카우보이 쿠키",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 85,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 465,
+      "protein": 5,
+      "sugar": 29,
+      "sodium": 465,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-131000000-0005",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-25da89b591",
+    "name": "호두 당근 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 210,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 943,
+      "protein": 15,
+      "sugar": 46,
+      "sodium": 309,
+      "satFat": 23,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0402",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-2785fa9d58",
+    "name": "제주 쑥떡 크림 프라푸치노",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 459,
+      "protein": 8,
+      "sugar": 57,
+      "sodium": 251,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0300",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-29993c654d",
+    "name": "더블 치즈 베이글 칩",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 60,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 295,
+      "protein": 6,
+      "sugar": 14,
+      "sodium": 240,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-131000000-0007",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-2a82a88296",
+    "name": "헤이즐넛 스타벅스 더블 샷",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 207,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 124,
+      "protein": 3,
+      "sugar": 14,
+      "sodium": 29,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0659",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-2abde00ebc",
+    "name": "제주 비자림 콜드 브루",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 341,
+      "protein": 10,
+      "sugar": 43,
+      "sodium": 142,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0373",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-2be998fec9",
+    "name": "망고 바나나 블렌디드",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 270,
+      "protein": 4,
+      "sugar": 48,
+      "sodium": 109,
+      "satFat": 1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0120",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-2de32ae9a2",
+    "name": "한방에 쭉 감당 병음료",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 101,
+      "protein": 1,
+      "sugar": 23,
+      "sodium": 10,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-716000000-0130",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-309aa40445",
+    "name": "카페 아메리카노",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 11,
+      "protein": 1,
+      "sugar": 0,
+      "sodium": 4,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0448",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-312d71decc",
+    "name": "얼 그레이티",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-753000000-0016",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-31985e7b10",
+    "name": "자바 칩 초콜릿 아포가토",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 117,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 283,
+      "protein": 5,
+      "sugar": 27,
+      "sodium": 49,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0154",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-32fa0c8cc5",
+    "name": "유스베리티",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-753000000-0039",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-3339ab5317",
+    "name": "돌체 콜드 브루",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 266,
+      "protein": 8,
+      "sugar": 29,
+      "sodium": 131,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0049",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-364a7943bc",
+    "name": "에스프레소 마키아또",
+    "variant": "Solo",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 22,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 10,
+      "protein": 1,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0339",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-38204a14e7",
+    "name": "시그니처 초콜릿",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 327,
+      "protein": 10,
+      "sugar": 32,
+      "sodium": 71,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-749000000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-3863909ff9",
+    "name": "5가지 스낵 & 3way 파우치",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 229,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 708,
+      "protein": 7.7,
+      "sugar": 29.2,
+      "sodium": 156,
+      "satFat": 3.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-131000000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-39d1e050ff",
+    "name": "라벤더 카페 브레베",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 401,
+      "protein": 8,
+      "sugar": 30,
+      "sodium": 138,
+      "satFat": 22,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0100",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-3bca47ad33",
+    "name": "제주 유기농 말차로 만든 크림 프라푸치노",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 231,
+      "protein": 5,
+      "sugar": 28,
+      "sodium": 149,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0301",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-3bce256dd1",
+    "name": "민트 블렌드티",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-752000000-0016",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-3ddf6f1432",
+    "name": "패션 탱고티 레모네이드 피지오",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 64,
+      "protein": 0,
+      "sugar": 17,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-751000000-0006",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-3e4c93b4cb",
+    "name": "바닐라 빈 라떼",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 156,
+      "protein": 5,
+      "sugar": 20,
+      "sodium": 75,
+      "satFat": 2.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0135",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-40c58f12df",
+    "name": "허니 얼 그레이 밀크티",
+    "variant": "ICED · Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 222,
+      "protein": 4,
+      "sugar": 31,
+      "sodium": 66,
+      "satFat": 2.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-732000000-0108",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-41329a986a",
+    "name": "자바 칩 프라푸치노",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 341,
+      "protein": 6,
+      "sugar": 42,
+      "sodium": 181,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0287",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-42cbd5a2eb",
+    "name": "제주 땅콩 생크림 롤케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 165,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 569,
+      "protein": 8,
+      "sugar": 51,
+      "sodium": 200,
+      "satFat": 15,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0304",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-4643f8717a",
+    "name": "티라미수 크림 데니쉬",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 110,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 380,
+      "protein": 5,
+      "sugar": 24,
+      "sodium": 240,
+      "satFat": 14,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-113000000-0048",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-4701cac9ad",
+    "name": "제주 키위 오션 그린티",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 194,
+      "protein": 0,
+      "sugar": 37,
+      "sodium": 14,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-719000000-0024",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-47abf908bd",
+    "name": "거문 오름 크루아상",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 82,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 391,
+      "protein": 7,
+      "sugar": 16,
+      "sodium": 367,
+      "satFat": 14,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-111000000-0005",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-47ed125826",
+    "name": "화이트 초콜릿 모카 프라푸치노",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 245,
+      "protein": 4,
+      "sugar": 38,
+      "sodium": 138,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0426",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-4901f97729",
+    "name": "피넛 크림 바나나 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 120,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 475,
+      "protein": 5,
+      "sugar": 38,
+      "sodium": 150,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0396",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-4a1a6f5ba6",
+    "name": "청크 초콜릿 쿠키 틴 세트",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 160,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 213,
+      "protein": 2,
+      "sugar": 22,
+      "sodium": 142,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-131000000-0032",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-4c93e5b33c",
+    "name": "바닐라 플랫 화이트",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 220,
+      "protein": 9,
+      "sugar": 23,
+      "sodium": 131,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0147",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-4d2b6693cf",
+    "name": "콜드 브루 플로트",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 224,
+      "protein": 3,
+      "sugar": 18,
+      "sodium": 71,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0569",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-4e1632cdd6",
+    "name": "망고 패션 프루트 블렌디드",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 121,
+      "protein": 1,
+      "sugar": 25,
+      "sodium": 71,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0133",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-4e52df407e",
+    "name": "로고 코인 다크 초콜릿 골드",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 50,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 255,
+      "protein": 5,
+      "sugar": 13,
+      "sodium": 0,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-138000000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-4ea060d7ad",
+    "name": "크랜베리 치킨 치즈 샌드위치",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 194,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 427,
+      "protein": 17,
+      "sugar": 8,
+      "sodium": 889,
+      "satFat": 4.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-096000000-0076",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-4f0078e01e",
+    "name": "바닐라 크림 프라푸치노",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 199,
+      "protein": 4,
+      "sugar": 28,
+      "sodium": 149,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0195",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-4f170fc97a",
+    "name": "백년초콜릿 크런치 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 180,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 855,
+      "protein": 6,
+      "sugar": 60,
+      "sodium": 281,
+      "satFat": 32,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0150",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-52dafa2bfb",
+    "name": "콜드 브루",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 4,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 11,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0566",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-532b637fe3",
+    "name": "하트 파이",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 96,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 466,
+      "protein": 9,
+      "sugar": 16,
+      "sodium": 501,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-116000000-0009",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-564751984b",
+    "name": "사케라또 아포가토",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 291,
+      "protein": 4,
+      "sugar": 30,
+      "sodium": 71,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0213",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-57c74f370f",
+    "name": "제주 까망 라떼",
+    "variant": "HOT · Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 445,
+      "protein": 13,
+      "sugar": 49,
+      "sodium": 251,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-723000000-0233",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-58890b1c23",
+    "name": "클래식 아포가토",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 241,
+      "protein": 4,
+      "sugar": 18,
+      "sodium": 71,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0641",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-5889462d7d",
+    "name": "크림치즈 브리오슈 보스톡 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 125,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 505,
+      "protein": 7,
+      "sugar": 25,
+      "sodium": 365,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0360",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-5b39aac235",
+    "name": "딸기 딜라이트 요거트 블렌디드",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 369,
+      "protein": 9,
+      "sugar": 57,
+      "sodium": 110,
+      "satFat": 4.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0059",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-5cd0f26439",
+    "name": "제주 유기 녹차",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-721000000-0015",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-5fa0795bf9",
+    "name": "밀당 에그 타르트",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 95,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 380,
+      "protein": 4,
+      "sugar": 16,
+      "sodium": 300,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-114000000-0007",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-62269ab057",
+    "name": "블론드 바닐라 더블 샷 마키아또",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 195,
+      "protein": 5,
+      "sugar": 22,
+      "sodium": 64,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0192",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-62a584cf0f",
+    "name": "잉글리쉬 브렉퍼스트티",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-753000000-0043",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-66453c6f7c",
+    "name": "제주 그린티 브리즈",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 222,
+      "protein": 0,
+      "sugar": 31,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-719000000-0023",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-678e7a5850",
+    "name": "부드러운 생크림 카스텔라",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 170,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 564,
+      "protein": 10,
+      "sugar": 36,
+      "sodium": 194,
+      "satFat": 15,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-109000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-68c44b9150",
+    "name": "커피",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 4,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 11,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0564",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-698924ac3b",
+    "name": "스파클링 시트러스 에스프레소",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 64,
+      "protein": 0,
+      "sugar": 15,
+      "sodium": 4,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0220",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-6b39041040",
+    "name": "스모크드 소시지 브레드",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 170,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 520,
+      "protein": 14,
+      "sugar": 7,
+      "sodium": 984,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-124000000-0021",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-6c86a69719",
+    "name": "콜드 브루 오트 라떼",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 121,
+      "protein": 1,
+      "sugar": 14,
+      "sodium": 96,
+      "satFat": 0.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0568",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-7056e5b0c0",
+    "name": "차이티 라떼",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 192,
+      "protein": 5,
+      "sugar": 31,
+      "sodium": 71,
+      "satFat": 3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-723000000-0251",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-714fa3e45e",
+    "name": "브렉퍼스트 잉글리쉬 머핀",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 150,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 390,
+      "protein": 18,
+      "sugar": 3,
+      "sodium": 821,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-096000000-0036",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-7595a43f8a",
+    "name": "블루베리 쿠키 치즈 케이크",
+    "variant": "조각",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1조각",
+      "amount": 260,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 985,
+      "protein": 13,
+      "sugar": 68,
+      "sodium": 221,
+      "satFat": 32,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0180",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-75a58135b7",
+    "name": "나이트로 콜드 브루",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 4,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 4,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0009",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-784ab8fd01",
+    "name": "화이트 초콜릿 모카",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 259,
+      "protein": 7,
+      "sugar": 27,
+      "sodium": 75,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0674",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-78a83c1abc",
+    "name": "흑임자 크림 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 100,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 385,
+      "protein": 5,
+      "sugar": 26,
+      "sodium": 100,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0415",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-78defd443b",
+    "name": "카푸치노",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 110,
+      "protein": 6,
+      "sugar": 8,
+      "sodium": 71,
+      "satFat": 3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0550",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-7aae4e3cf6",
+    "name": "럼 샷 코르타도",
+    "variant": "Short",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 237,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 71,
+      "protein": 3,
+      "sugar": 8,
+      "sodium": 45,
+      "satFat": 1.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0101",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-7bf812be85",
+    "name": "시그니처 초콜릿",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 501,
+      "protein": 15,
+      "sugar": 52,
+      "sodium": 107,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-749000000-0002",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-7ced007ff5",
+    "name": "제주 쑥쑥 라떼",
+    "variant": "HOT · Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 426,
+      "protein": 16,
+      "sugar": 50,
+      "sodium": 208,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-723000000-0234",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-7d1a554ece",
+    "name": "청담스타 얼 그레이 밀크 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 520,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1612,
+      "protein": 20.8,
+      "sugar": 104,
+      "sodium": 312,
+      "satFat": 67.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0311",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-7de5f82942",
+    "name": "제주 까망 크림 프라푸치노",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 601,
+      "protein": 9,
+      "sugar": 79,
+      "sodium": 331,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0299",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-7f189db138",
+    "name": "제주 유기농 말차로 만든 라떼",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 206,
+      "protein": 9,
+      "sugar": 20,
+      "sodium": 131,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-723000000-0236",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-7f64369a83",
+    "name": "제주 유기농 말차로 만든 라떼",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 156,
+      "protein": 6,
+      "sugar": 16,
+      "sodium": 96,
+      "satFat": 3.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-723000000-0235",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-802d91f919",
+    "name": "큐브 라이스 카스텔라",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 40,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 129,
+      "protein": 3,
+      "sugar": 16,
+      "sodium": 22,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-109000000-0013",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-8041b3efc9",
+    "name": "기운내라임 병음료",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 89,
+      "protein": 1,
+      "sugar": 22,
+      "sodium": 6,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-716000000-0010",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-811c8e6f06",
+    "name": "슈크림 가득 바움쿠헨 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 171,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 564,
+      "protein": 7,
+      "sugar": 43,
+      "sodium": 231,
+      "satFat": 20,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0241",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-82fc8a2444",
+    "name": "초콜릿 월넛 돔 쿠키",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 90,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 441,
+      "protein": 5,
+      "sugar": 34,
+      "sodium": 300,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-131000000-0038",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-850b41ecd0",
+    "name": "The 촉촉 초콜릿 생크 림케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 120,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 463,
+      "protein": 7,
+      "sugar": 26,
+      "sodium": 146,
+      "satFat": 17,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0004",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-854ff09b94",
+    "name": "뺑 오 쇼콜라",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 70,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 295,
+      "protein": 5,
+      "sugar": 8,
+      "sodium": 380,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-118000000-0019",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-8688f7dc24",
+    "name": "피넛 쑥 떡 스콘",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 118,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 490,
+      "protein": 7,
+      "sugar": 27,
+      "sodium": 540,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-099000000-0032",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-86c89a1e9c",
+    "name": "카페 모카",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 291,
+      "protein": 10,
+      "sugar": 25,
+      "sodium": 107,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0447",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-881d5c7c53",
+    "name": "햄&루꼴라 올리브 샌드위치",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 374,
+      "protein": 20,
+      "sugar": 4,
+      "sodium": 817,
+      "satFat": 4.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-096000000-0108",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-88979e103d",
+    "name": "자몽 허니 블랙티",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 124,
+      "protein": 0,
+      "sugar": 30,
+      "sodium": 4,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-747000000-0004",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-8c497e0400",
+    "name": "단호박 에그 샌드위치",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 353,
+      "protein": 12,
+      "sugar": 6,
+      "sodium": 701,
+      "satFat": 4.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-096000000-0012",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-8d7f6a533d",
+    "name": "청담스타 오 허니 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 550,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1914,
+      "protein": 27.5,
+      "sugar": 154,
+      "sodium": 369,
+      "satFat": 77,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0312",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-8f91ba8810",
+    "name": "크런치 쿠키 마스카포네 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 165,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 614,
+      "protein": 9,
+      "sugar": 27,
+      "sodium": 427,
+      "satFat": 19,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0358",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-904928f884",
+    "name": "로스티드 아몬드 앤 초콜릿",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 56,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 295,
+      "protein": 3,
+      "sugar": 28,
+      "sodium": 80,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-138000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-906481f729",
+    "name": "스타벅스 슬래머",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 237,
+      "protein": 0,
+      "sugar": 55,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-718000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-924fd6f50d",
+    "name": "바닐라 마카롱",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 30,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 141,
+      "protein": 3,
+      "sugar": 14,
+      "sodium": 12,
+      "satFat": 1.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-086000000-0030",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-93bc668cf5",
+    "name": "오늘의 커피",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 4,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 11,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0366",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-945068d695",
+    "name": "딸기 아사이 레모네이드 스타벅스 리프레셔",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 107,
+      "protein": 1,
+      "sugar": 24,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-742000000-0007",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-954da2e50a",
+    "name": "잉글리쉬 브렉퍼스트티",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-753000000-0044",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-9811162bf3",
+    "name": "카페 아메리카노",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 11,
+      "protein": 1,
+      "sugar": 0,
+      "sodium": 4,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0450",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-983233ab68",
+    "name": "나이트로 바닐라 크림",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 82,
+      "protein": 1,
+      "sugar": 10,
+      "sodium": 39,
+      "satFat": 2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0008",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-98d5419901",
+    "name": "커피 스타벅스 더블 샷",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 207,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 124,
+      "protein": 3,
+      "sugar": 14,
+      "sodium": 29,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0563",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-9a0f54286c",
+    "name": "히비스커스 블렌드티",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-752000000-0078",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-9ab7af799a",
+    "name": "크레이프 에멘탈 치즈 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 400,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1320,
+      "protein": 20,
+      "sugar": 72,
+      "sodium": 1016,
+      "satFat": 76,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0359",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-9b6b13daa1",
+    "name": "제주 유기 녹차",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-721000000-0014",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-9cb48d5237",
+    "name": "우리 흑米 카스텔라",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 200,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 630,
+      "protein": 16,
+      "sugar": 41,
+      "sodium": 164,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-109000000-0006",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-9f4700adab",
+    "name": "제주 까망 라떼",
+    "variant": "ICED · Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 440,
+      "protein": 10,
+      "sugar": 45,
+      "sodium": 208,
+      "satFat": 11,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-723000000-0232",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-9f6aa83e54",
+    "name": "스트로베리 마카롱",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 30,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 137,
+      "protein": 3,
+      "sugar": 14,
+      "sodium": 11,
+      "satFat": 1.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-086000000-0050",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-a11d2bdc82",
+    "name": "스타벅스 돌체 라떼",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 256,
+      "protein": 12,
+      "sugar": 39,
+      "sodium": 192,
+      "satFat": 2.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0219",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-a3339c0575",
+    "name": "B.E.L.T. 샌드위치",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 235,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 449,
+      "protein": 19,
+      "sugar": 7,
+      "sodium": 924,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-096000000-0002",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-a3ce01a8f6",
+    "name": "하루 한 컵 RED",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 150,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 65,
+      "protein": 0.7,
+      "sugar": 10.6,
+      "sodium": 27,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D222-754000000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-a72fe650fb",
+    "name": "플러피 판다 초콜릿",
+    "variant": "ICED · Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 416,
+      "protein": 11,
+      "sugar": 39,
+      "sodium": 151,
+      "satFat": 16,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-749000000-0008",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-a803dd2a92",
+    "name": "유자 민트티",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 234,
+      "protein": 0,
+      "sugar": 58,
+      "sodium": 11,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-745000000-0013",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-a836d1da18",
+    "name": "당근 현무암 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 105,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 305,
+      "protein": 4,
+      "sugar": 32,
+      "sodium": 309,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0042",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-a9053ecc84",
+    "name": "치아씨드 요거트 병음료",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 144,
+      "protein": 6,
+      "sugar": 14,
+      "sodium": 70,
+      "satFat": 3.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-712000000-0017",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-aa459d8d9d",
+    "name": "트위스트 피치 요거트 블렌디드",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 388,
+      "protein": 3,
+      "sugar": 68,
+      "sodium": 66,
+      "satFat": 1.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0394",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-ac142b2488",
+    "name": "스타벅스 돌체 라떼",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 231,
+      "protein": 10,
+      "sugar": 35,
+      "sodium": 146,
+      "satFat": 2.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0218",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-acee6c2168",
+    "name": "화이트 타이거 프라푸치노",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 412,
+      "protein": 5,
+      "sugar": 57,
+      "sodium": 222,
+      "satFat": 14,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0427",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-ad3ad38606",
+    "name": "라즈베리 쇼콜라 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 125,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 535,
+      "protein": 6,
+      "sugar": 41,
+      "sodium": 95,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0088",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-adda123b3b",
+    "name": "폼폼 유스베리티",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 208,
+      "protein": 0,
+      "sugar": 42,
+      "sodium": 5,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-719000000-0035",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-b10f966783",
+    "name": "유기농 아이스크림 바닐라",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 120,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 203,
+      "protein": 3,
+      "sugar": 17,
+      "sodium": 52,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0147",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-b24b209127",
+    "name": "딸기 주스 병음료",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 110,
+      "protein": 0,
+      "sugar": 25,
+      "sodium": 30,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-716000000-0025",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-b36fd34fc1",
+    "name": "오름 치즈 케이츄리",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 148,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 591,
+      "protein": 10,
+      "sugar": 26,
+      "sodium": 599,
+      "satFat": 20,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-118000000-0030",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-b55ab50e17",
+    "name": "카라멜 마키아또",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 199,
+      "protein": 8,
+      "sugar": 22,
+      "sodium": 131,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0404",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-b6cea1dc70",
+    "name": "블루베리 마카롱",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 35,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 154,
+      "protein": 3,
+      "sugar": 17,
+      "sodium": 30,
+      "satFat": 1.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-086000000-0037",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-b8d849d047",
+    "name": "민트 초콜릿 칩 블렌디드",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 454,
+      "protein": 9,
+      "sugar": 52,
+      "sodium": 192,
+      "satFat": 14,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0176",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-b9786029b7",
+    "name": "폼폼 민트티",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 208,
+      "protein": 0,
+      "sugar": 42,
+      "sodium": 5,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-719000000-0034",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-b9b2482942",
+    "name": "자바 칩 유기농 아이스크림 바닐라",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 96,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 255,
+      "protein": 4,
+      "sugar": 22,
+      "sodium": 58,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0152",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-b9f4650c0d",
+    "name": "사케라또 비안코 오버",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 270,
+      "protein": 3,
+      "sugar": 14,
+      "sodium": 46,
+      "satFat": 18,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0212",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-bafd95ea6f",
+    "name": "차이티 라떼",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 199,
+      "protein": 6,
+      "sugar": 31,
+      "sodium": 71,
+      "satFat": 3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-723000000-0252",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-bb38a2963e",
+    "name": "유자 패션 피지오",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 146,
+      "protein": 0,
+      "sugar": 36,
+      "sodium": 4,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-751000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-bc8da48679",
+    "name": "돌코롬 쫍지롱 와플 샌드",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 210,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 804,
+      "protein": 15,
+      "sugar": 35,
+      "sodium": 481,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-096000000-0017",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-bca51ff3a5",
+    "name": "화이트 초콜릿 카우보이 쿠키",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 85,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 450,
+      "protein": 5,
+      "sugar": 31,
+      "sodium": 480,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-131000000-0059",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-bcf265004b",
+    "name": "블랙티 레모네이드 피지오",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 64,
+      "protein": 0,
+      "sugar": 17,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-751000000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-bd7024a12c",
+    "name": "우유",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 241,
+      "protein": 12,
+      "sugar": 18,
+      "sodium": 199,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-714000000-0002",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-bdead49c49",
+    "name": "유자 민트티",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 146,
+      "protein": 0,
+      "sugar": 37,
+      "sodium": 4,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-745000000-0012",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-bf6e2d7d5f",
+    "name": "돌체 블랙 밀크티",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 249,
+      "protein": 8,
+      "sugar": 34,
+      "sodium": 114,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-732000000-0006",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-c112e75593",
+    "name": "퍼플 사워 블렌디드",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 256,
+      "protein": 0,
+      "sugar": 64,
+      "sodium": 64,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0398",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-c13bd55d84",
+    "name": "클라우드 치즈 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 120,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 532,
+      "protein": 8,
+      "sugar": 24,
+      "sodium": 374,
+      "satFat": 24,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0361",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-c155fe598c",
+    "name": "오가닉 프로틴 그릭 요거트 & 그래놀라",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 120,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 246,
+      "protein": 13,
+      "sugar": 16,
+      "sodium": 84,
+      "satFat": 4.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-713000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-c3070bf5fd",
+    "name": "자몽 허니 블랙티",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 124,
+      "protein": 0,
+      "sugar": 30,
+      "sodium": 4,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-747000000-0005",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-c51d3eff18",
+    "name": "바닐라 크림 콜드 브루",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 124,
+      "protein": 3,
+      "sugar": 11,
+      "sodium": 57,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0146",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-c5561b25e9",
+    "name": "제주 흑돼지 아보카도 샌드위치",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 167,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 361,
+      "protein": 13,
+      "sugar": 6,
+      "sodium": 960,
+      "satFat": 19,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-096000000-0064",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-c5e40a19f1",
+    "name": "바닐라 빈 라떼",
+    "variant": "HOT · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 245,
+      "protein": 9,
+      "sugar": 27,
+      "sodium": 149,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0136",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-c6738c5e32",
+    "name": "유기농 아이스크림 초콜릿",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 120,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 220,
+      "protein": 4,
+      "sugar": 22,
+      "sodium": 58,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0148",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-c73a45051f",
+    "name": "클래식 스콘",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 105,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 468,
+      "protein": 4,
+      "sugar": 17,
+      "sodium": 435,
+      "satFat": 19,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-099000000-0026",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-c7d9a22a2f",
+    "name": "한라봉주스 병음료",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 78,
+      "protein": 0.5,
+      "sugar": 16,
+      "sodium": 10,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-716000000-0129",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-c8341bbeb0",
+    "name": "블루베리 쿠키 치즈 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 1250,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 4875,
+      "protein": 50,
+      "sugar": 337.5,
+      "sodium": 3875,
+      "satFat": 87.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0181",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-cb7d0ce231",
+    "name": "민트 블렌드티",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-752000000-0015",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-cc18fdbdd5",
+    "name": "주상절리 파이",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 95,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 505,
+      "protein": 7,
+      "sugar": 24,
+      "sodium": 480,
+      "satFat": 17,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-116000000-0006",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-ccd43cc8c7",
+    "name": "자바 칩 바닐라 아포가토",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 117,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 260,
+      "protein": 4,
+      "sugar": 22,
+      "sodium": 59,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0151",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-ce861ef9c4",
+    "name": "세븐 레이어 가나슈 케이크",
+    "variant": "조각",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1조각",
+      "amount": 140,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 578,
+      "protein": 7,
+      "sugar": 38,
+      "sodium": 165,
+      "satFat": 21,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0214",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-d038301c44",
+    "name": "파이팅 청귤 병음료",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 95,
+      "protein": 1,
+      "sugar": 22,
+      "sodium": 6,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-716000000-0126",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-d309355be8",
+    "name": "치킨 클럽",
+    "category": "식사",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 240,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 485,
+      "protein": 21,
+      "sugar": 5,
+      "sodium": 1111,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-096000000-0069",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-d34bf49abc",
+    "name": "트리플 미니 스콘",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 103,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 468,
+      "protein": 8,
+      "sugar": 16,
+      "sodium": 487,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-099000000-0027",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-d4001ded26",
+    "name": "얼 그레이티",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-753000000-0015",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-d516093efc",
+    "name": "마스카포네 티라미수 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 170,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 476,
+      "protein": 8,
+      "sugar": 28,
+      "sodium": 100,
+      "satFat": 19,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0111",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-d64fcca525",
+    "name": "라벤더 블론드 스타벅스 더블 샷",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 207,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 149,
+      "protein": 3,
+      "sugar": 14,
+      "sodium": 39,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0098",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-d64fef108c",
+    "name": "스팀 우유",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 217,
+      "protein": 13,
+      "sugar": 18,
+      "sodium": 174,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-714000000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-d8a074fb52",
+    "name": "커피 드로잉 말차 프라푸치노",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 383,
+      "protein": 8,
+      "sugar": 50,
+      "sodium": 192,
+      "satFat": 11,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0358",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-d8b2c8c657",
+    "name": "허니 얼 그레이 밀크티",
+    "variant": "HOT · Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 397,
+      "protein": 12,
+      "sugar": 45,
+      "sodium": 208,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-732000000-0109",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-d8d08c8df3",
+    "name": "돌체 블랙 밀크티",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 209,
+      "protein": 6,
+      "sugar": 31,
+      "sodium": 85,
+      "satFat": 3.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-732000000-0005",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-da65fd6f54",
+    "name": "세븐 레이어 가나슈 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 510,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 2208,
+      "protein": 30.6,
+      "sugar": 137.7,
+      "sodium": 571,
+      "satFat": 81.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0215",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-da949dc0da",
+    "name": "라벤더 카페 브레베",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 334,
+      "protein": 6,
+      "sugar": 27,
+      "sodium": 110,
+      "satFat": 18,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0099",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-da9cc6e1e8",
+    "name": "우리米 카스텔라",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 200,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 610,
+      "protein": 14,
+      "sugar": 50,
+      "sodium": 114,
+      "satFat": 4.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-109000000-0007",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-daa24dd69f",
+    "name": "베어리스타 오가닉 젤리",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 60,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 210,
+      "protein": 0,
+      "sugar": 35,
+      "sodium": 182,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-137000000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-dae93779c4",
+    "name": "시그니처 더 블랙 콜드 브루 보틀",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 500,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 25,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 50,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0232",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-dbbee53ff6",
+    "name": "카라멜 프라푸치노",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 302,
+      "protein": 4,
+      "sugar": 39,
+      "sodium": 192,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0350",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-dc20fa537e",
+    "name": "멘지락 쑥팥 생크림 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 100,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 295,
+      "protein": 5,
+      "sugar": 23,
+      "sodium": 110,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0124",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-de3b081bdb",
+    "name": "히비스커스 블렌드티",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-752000000-0076",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-df092b7190",
+    "name": "녹차 마카다미아 스콘",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 97,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 457,
+      "protein": 7,
+      "sugar": 15,
+      "sodium": 232,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-099000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-e23be8baeb",
+    "name": "카페 라떼",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 110,
+      "protein": 6,
+      "sugar": 8,
+      "sodium": 75,
+      "satFat": 3.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0436",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-e3fc9e05b3",
+    "name": "부드러운 티라미수 롤케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 135,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 443,
+      "protein": 8,
+      "sugar": 35,
+      "sodium": 162,
+      "satFat": 14,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0162",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-e63b655cab",
+    "name": "초콜릿 아포가토",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 107,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 231,
+      "protein": 4,
+      "sugar": 22,
+      "sodium": 42,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0169",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-e6d1fde237",
+    "name": "아몬드 토피넛 캔디",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 60,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 316,
+      "protein": 1,
+      "sugar": 33,
+      "sodium": 75,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-139000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-e7dcdd7ed2",
+    "name": "바닐라 아포가토",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 107,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 208,
+      "protein": 3,
+      "sugar": 17,
+      "sodium": 51,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0077",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-e8566c287b",
+    "name": "유스베리 로즈티 브리즈",
+    "variant": "HOT · Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 166,
+      "protein": 0,
+      "sugar": 38,
+      "sodium": 19,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-719000000-0020",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-e9b607a7db",
+    "name": "모카 프라푸치노",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 280,
+      "protein": 5,
+      "sugar": 36,
+      "sodium": 181,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0162",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-e9c9ea919f",
+    "name": "리치 가나슈 케이크",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 165,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 549,
+      "protein": 10,
+      "sugar": 40,
+      "sodium": 320,
+      "satFat": 11,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-110000000-0109",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-ee9c8f609c",
+    "name": "제주 그린 한라봉 모히또 블렌디드",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 161,
+      "protein": 0,
+      "sugar": 37,
+      "sodium": 5,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0297",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-eea6b41339",
+    "name": "에스프레소",
+    "variant": "Solo",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 22,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 5,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0334",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-eec12c155c",
+    "name": "리얼 블루베리 베이글",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 100,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 261,
+      "protein": 10,
+      "sugar": 7,
+      "sodium": 574,
+      "satFat": 0.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-095000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-ef7f64d161",
+    "name": "캐모마일 블렌드티",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-752000000-0033",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-f07773099e",
+    "name": "카페 모카",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 249,
+      "protein": 7,
+      "sugar": 21,
+      "sodium": 71,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0444",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-f226f446b4",
+    "name": "라이스 칩 블루베리잼",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 35,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 140,
+      "protein": 3,
+      "sugar": null,
+      "sodium": 72,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-131000000-0009",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-f2914197c4",
+    "name": "다크 초콜릿 마카롱",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 35,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 162,
+      "protein": 3,
+      "sugar": 16,
+      "sodium": 16,
+      "satFat": 3.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-086000000-0005",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-f3395c5e6f",
+    "name": "베이크드 헤이즐넛 쇼콜라넛",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 130,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 566,
+      "protein": 9,
+      "sugar": 28,
+      "sodium": 463,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-082000000-0047",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-f5fefdafbb",
+    "name": "밤콩달콩 두유 브레드",
+    "category": "간식",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 155,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 411,
+      "protein": 11,
+      "sugar": 27,
+      "sodium": 485,
+      "satFat": 0.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-100000000-0025",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-f60c9c3aba",
+    "name": "더블 에스프레소 칩 프라푸치노",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 266,
+      "protein": 4,
+      "sugar": 31,
+      "sodium": 138,
+      "satFat": 11,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0051",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-f91b8ffb56",
+    "name": "카푸치노",
+    "variant": "ICED · Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 114,
+      "protein": 6,
+      "sugar": 9,
+      "sodium": 89,
+      "satFat": 3.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0530",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-fdadc0c3a4",
+    "name": "벨벳 다크 모카 나이트로",
+    "variant": "Tall",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 355,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 149,
+      "protein": 2,
+      "sugar": 17,
+      "sodium": 14,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-0183",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "starbucks-ff0a5c93b7",
+    "name": "레드 파워 스매셔",
+    "variant": "Grande",
+    "category": "음료",
+    "stores": [
+      "starbucks"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 473,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 369,
+      "protein": 1,
+      "sugar": 67,
+      "sodium": 38,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-718000000-0002",
+      "checkedAt": "2026-10-13"
+    }
+  }
+]

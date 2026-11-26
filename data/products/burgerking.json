@@ -1,0 +1,2235 @@
+[
+  {
+    "id": "burgerking-0067ed93cf",
+    "name": "몬스터와퍼",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 403,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1092,
+      "protein": 52,
+      "sugar": 8,
+      "sodium": 2144,
+      "satFat": 21,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0013",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-01cf5d159d",
+    "name": "바비큐킹치킨 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 168,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 467,
+      "protein": 19,
+      "sugar": 3.8,
+      "sodium": 781,
+      "satFat": 5.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0034",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-04b7c30d65",
+    "name": "갈릭불고기와퍼",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 293,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 768,
+      "protein": 31,
+      "sugar": 9,
+      "sodium": 1008,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-0526fdc887",
+    "name": "콰트로치즈와퍼주니어 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 173,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 446,
+      "protein": 21,
+      "sugar": 3.1,
+      "sodium": 631,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0110",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-069fda596f",
+    "name": "슈림프버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 178,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 516,
+      "protein": 14,
+      "sugar": 6,
+      "sodium": 1080,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0263",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-077441561d",
+    "name": "직화소불고기버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 178,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 457,
+      "protein": 14,
+      "sugar": 7.2,
+      "sodium": 797,
+      "satFat": 8.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0089",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-0e9e321770",
+    "name": "베이컨치즈와퍼",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 320,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 845,
+      "protein": 37,
+      "sugar": 8,
+      "sodium": 1654,
+      "satFat": 19,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0011",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-10140a74e6",
+    "name": "치킨킹BLT 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 299,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 822,
+      "protein": 28,
+      "sugar": 13,
+      "sodium": 1184,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0219",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-10319bf4ee",
+    "name": "기네스와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 293,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 779,
+      "protein": 36,
+      "sugar": 11.9,
+      "sodium": 1140,
+      "satFat": 14.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0008",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-1109b7f87f",
+    "name": "비프&슈림프버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 247,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 640,
+      "protein": 24,
+      "sugar": 6,
+      "sodium": 1121,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0016",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-209bf8bb40",
+    "name": "더오치 맥시멈 3",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 501,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1498,
+      "protein": 81,
+      "sugar": 11,
+      "sodium": 3096,
+      "satFat": 44,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0008",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-23dba5c904",
+    "name": "치즈와퍼",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 310,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 800,
+      "protein": 35,
+      "sugar": 7,
+      "sodium": 1572,
+      "satFat": 18,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0019",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-2745d3d667",
+    "name": "기네스머쉬룸와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 323,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 766,
+      "protein": 37,
+      "sugar": 13.7,
+      "sodium": 1131,
+      "satFat": 13.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0007",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-2e268678dd",
+    "name": "바비큐치킨 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 168,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 467,
+      "protein": 19,
+      "sugar": 3.8,
+      "sodium": 781,
+      "satFat": 5.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0182",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-2f46b76e5e",
+    "name": "몬스터와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 417,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1055,
+      "protein": 52,
+      "sugar": 16.9,
+      "sodium": 1881,
+      "satFat": 23.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0031",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-32ede13478",
+    "name": "크리스퍼랩",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 133,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 359,
+      "protein": 12,
+      "sugar": 4,
+      "sodium": 650,
+      "satFat": 3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-083000000-0023",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-35c31619c7",
+    "name": "불고기와퍼주니어",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 160,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 413,
+      "protein": 16,
+      "sugar": 5,
+      "sodium": 618,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0014",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-388867cffd",
+    "name": "크리스퍼 마늘치킨",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 255,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 660,
+      "protein": 25,
+      "sugar": 12,
+      "sodium": 1578,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0298",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-38b67cc59c",
+    "name": "와퍼주니어 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 158,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 400,
+      "protein": 17,
+      "sugar": 4.6,
+      "sodium": 570,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0086",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-39849a6ee0",
+    "name": "불고기몬스터 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 245,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 632,
+      "protein": 32,
+      "sugar": 11,
+      "sodium": 1227,
+      "satFat": 9.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0043",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-3fb514c678",
+    "name": "베이컨치즈와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 315,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 781,
+      "protein": 37,
+      "sugar": 7.5,
+      "sodium": 1367,
+      "satFat": 19,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0038",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-43449df98f",
+    "name": "할라피뇨와퍼주니어 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 168,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 402,
+      "protein": 17,
+      "sugar": 5,
+      "sodium": 623,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0131",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-44e38583ec",
+    "name": "더오치 맥시멈 2",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 375,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1020,
+      "protein": 53,
+      "sugar": 9,
+      "sodium": 2044,
+      "satFat": 29,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0007",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-4584aeb63d",
+    "name": "콰트로치즈와퍼",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 331,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 887,
+      "protein": 43,
+      "sugar": 6,
+      "sodium": 1648,
+      "satFat": 21,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0022",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-46c6987c0a",
+    "name": "기네스콰트로치 와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 329,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 888,
+      "protein": 42,
+      "sugar": 13.9,
+      "sodium": 1421,
+      "satFat": 21.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0009",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-472009eae7",
+    "name": "불고기 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 140,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 371,
+      "protein": 17,
+      "sugar": 9.9,
+      "sodium": 433,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0048",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-5211825e30",
+    "name": "블랙바비큐콰트로치즈와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 329,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 888,
+      "protein": 42,
+      "sugar": 13.9,
+      "sodium": 1421,
+      "satFat": 21.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0191",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-530368384a",
+    "name": "스태커2와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 424,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1081,
+      "protein": 58,
+      "sugar": 8.9,
+      "sodium": 1827,
+      "satFat": 29.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0070",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-59cc38efac",
+    "name": "블랙바비큐와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 293,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 779,
+      "protein": 36,
+      "sugar": 11.9,
+      "sodium": 1140,
+      "satFat": 14.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0190",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-5a8e78a75c",
+    "name": "더오치 맥시멈 원파운더",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 606,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1788,
+      "protein": 106,
+      "sugar": 17,
+      "sodium": 3351,
+      "satFat": 58,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0009",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-60a7912a12",
+    "name": "직화버섯소불고기 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 193,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 461,
+      "protein": 15,
+      "sugar": 7.6,
+      "sodium": 820,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0088",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-61cff31098",
+    "name": "비프불고기버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 136,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 384,
+      "protein": 15,
+      "sugar": 5,
+      "sodium": 492,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0015",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-6bd4e951b0",
+    "name": "와퍼주니어",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 156,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 376,
+      "protein": 17,
+      "sugar": 4,
+      "sodium": 555,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0033",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-709beec4ba",
+    "name": "더블비프불고기버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 564,
+      "protein": 26,
+      "sugar": 6,
+      "sodium": 796,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0006",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-7151ac92fe",
+    "name": "치킨버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 179,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 532,
+      "protein": 18,
+      "sugar": 4,
+      "sodium": 840,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0289",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-79b6d62c24",
+    "name": "오믈렛킹모닝",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 180,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 497,
+      "protein": 15,
+      "sugar": 5,
+      "sodium": 952,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0274",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-7af2da7a93",
+    "name": "와퍼",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 286,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 706,
+      "protein": 30,
+      "sugar": 10,
+      "sodium": 1098,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0032",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-809c6f1cd6",
+    "name": "크리스퍼 클래식 BLT",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 246,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 590,
+      "protein": 28,
+      "sugar": 7,
+      "sodium": 1567,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0036",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-8407864660",
+    "name": "치킨치즈마요버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 195,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 640,
+      "protein": 20,
+      "sugar": 4,
+      "sodium": 1121,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0021",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-86405f4567",
+    "name": "핫트러플머쉬룸와퍼",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 285,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 724,
+      "protein": 35,
+      "sugar": 7,
+      "sodium": 1277,
+      "satFat": 14,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0045",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-8864c26827",
+    "name": "오리지널스 메이플갈릭",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 324,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 872,
+      "protein": 42,
+      "sugar": 17,
+      "sodium": 1082,
+      "satFat": 21,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0031",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-8aefa59ff0",
+    "name": "콰트로치즈와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 309,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 769,
+      "protein": 40,
+      "sugar": 6.2,
+      "sodium": 1051,
+      "satFat": 20,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0109",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-95701d8142",
+    "name": "치즈와퍼주니어 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 170,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 439,
+      "protein": 19,
+      "sugar": 4.8,
+      "sodium": 772,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0100",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-9a3bb9bacb",
+    "name": "통새우와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 328,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 741,
+      "protein": 34,
+      "sugar": 4.8,
+      "sodium": 984,
+      "satFat": 15,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0119",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-9a9ccaf344",
+    "name": "킹치킨 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 178,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 532,
+      "protein": 20,
+      "sugar": 2.7,
+      "sodium": 714,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0113",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-9cad433fb2",
+    "name": "트러플 머쉬룸 와퍼",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 325,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 761,
+      "protein": 37,
+      "sugar": 6,
+      "sodium": 1196,
+      "satFat": 16,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0040",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-9e34babdf2",
+    "name": "크리스퍼 클래식",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 221,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 568,
+      "protein": 25,
+      "sugar": 9,
+      "sodium": 1390,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0035",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-a0327899ac",
+    "name": "통새우와퍼주니어 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 162,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 381,
+      "protein": 21,
+      "sugar": 5,
+      "sodium": 522,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0120",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-a868cc27f1",
+    "name": "할라피뇨와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 298,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 626,
+      "protein": 29,
+      "sugar": 11.5,
+      "sodium": 918,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0130",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-aba774be7e",
+    "name": "치즈버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 130,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 380,
+      "protein": 16,
+      "sugar": 6,
+      "sodium": 766,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0018",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-ad23a95177",
+    "name": "오리지널스 뉴욕스테이크",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 307,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 826,
+      "protein": 51,
+      "sugar": 10,
+      "sodium": 1762,
+      "satFat": 22,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0030",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-ad8e5d2def",
+    "name": "통새우와퍼주니어",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 168,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 413,
+      "protein": 17,
+      "sugar": 5,
+      "sodium": 659,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0308",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-adf4d2f227",
+    "name": "오리지널스 페퍼잭 더블",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 368,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1122,
+      "protein": 58,
+      "sugar": 8,
+      "sodium": 1579,
+      "satFat": 29,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0206",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-afbb10d8a3",
+    "name": "스태커4와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 650,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1710,
+      "protein": 105,
+      "sugar": 11.9,
+      "sodium": 3068,
+      "satFat": 51.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0072",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-b687edb280",
+    "name": "통새우와퍼",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 309,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 714,
+      "protein": 34,
+      "sugar": 9,
+      "sodium": 1258,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0307",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-b77d58c6e9",
+    "name": "통새우슈림프버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 511,
+      "protein": 16,
+      "sugar": 8,
+      "sodium": 1077,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0306",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-b9bfecde92",
+    "name": "불고기와퍼주니어 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 164,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 397,
+      "protein": 17,
+      "sugar": 8.5,
+      "sodium": 548,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0051",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-c263cb4fdf",
+    "name": "스태커3와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 544,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1420,
+      "protein": 84,
+      "sugar": 11.4,
+      "sodium": 2557,
+      "satFat": 42.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0071",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-c2fd7992dd",
+    "name": "더블오리지널치즈 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 192,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 499,
+      "protein": 28,
+      "sugar": 5.2,
+      "sodium": 793,
+      "satFat": 10.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0165",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-c8d362bab9",
+    "name": "오리지널스 페퍼잭 싱글",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 291,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 934,
+      "protein": 44,
+      "sugar": 8,
+      "sodium": 1606,
+      "satFat": 25,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0207",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-d1cb8987bc",
+    "name": "롱치킨 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 210,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 571,
+      "protein": 25,
+      "sugar": 5.7,
+      "sodium": 1100,
+      "satFat": 5.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0025",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-d37b388e66",
+    "name": "콰트로치즈와퍼주니어",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 179,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 471,
+      "protein": 21,
+      "sugar": 4,
+      "sodium": 832,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0023",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-d890d9391e",
+    "name": "더블와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 360,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 842,
+      "protein": 45,
+      "sugar": 10.5,
+      "sodium": 1199,
+      "satFat": 20,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0017",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-db2cca3316",
+    "name": "치즈와퍼주니어",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 168,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 422,
+      "protein": 18,
+      "sugar": 4,
+      "sodium": 778,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0020",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-de1fc15a80",
+    "name": "몬스터와퍼주니어",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 243,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 688,
+      "protein": 30,
+      "sugar": 7,
+      "sodium": 1293,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0014",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-e28968b9e9",
+    "name": "크리스퍼 치폴레",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 239,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 528,
+      "protein": 26,
+      "sugar": 6,
+      "sodium": 1611,
+      "satFat": 4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0034",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-e36dbf6033",
+    "name": "치즈와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 303,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 715,
+      "protein": 33,
+      "sugar": 7.1,
+      "sodium": 1288,
+      "satFat": 16,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0099",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-e53e2396c2",
+    "name": "치킨킹",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 224,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 672,
+      "protein": 24,
+      "sugar": 8,
+      "sodium": 1037,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0290",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-e66e123f2c",
+    "name": "불고기롱치킨 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 232,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 603,
+      "protein": 24,
+      "sugar": 10,
+      "sodium": 1271,
+      "satFat": 5.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0042",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-ea5bb03ba0",
+    "name": "치킨킹BLT",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 269,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 740,
+      "protein": 25,
+      "sugar": 12,
+      "sodium": 1065,
+      "satFat": 11,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0291",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-ed6b51b639",
+    "name": "갈릭불고기와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 299,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 694,
+      "protein": 32,
+      "sugar": 13,
+      "sodium": 840,
+      "satFat": 11,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0150",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-efa20a74e4",
+    "name": "딥트러플머쉬룸더블",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 356,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 993,
+      "protein": 51,
+      "sugar": 5,
+      "sodium": 1253,
+      "satFat": 24,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0011",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-fa86e41c10",
+    "name": "BLT오믈렛킹모닝",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 216,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 562,
+      "protein": 17,
+      "sugar": 6,
+      "sodium": 1058,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0242",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-fc1ba66f9e",
+    "name": "와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 278,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 620,
+      "protein": 29,
+      "sugar": 10.5,
+      "sodium": 809,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0085",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-fc8905647b",
+    "name": "불고기와퍼",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 293,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 738,
+      "protein": 31,
+      "sugar": 10,
+      "sodium": 1137,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0013",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-fcb3a02d41",
+    "name": "치킨킹버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 250,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 750,
+      "protein": 27,
+      "sugar": 9,
+      "sodium": 1158,
+      "satFat": 11,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0218",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "burgerking-fefac9e29b",
+    "name": "불고기와퍼 버거",
+    "category": "식사",
+    "stores": [
+      "burgerking"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 301,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 689,
+      "protein": 29,
+      "sugar": 16.8,
+      "sodium": 885,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0050",
+      "checkedAt": "2026-10-13"
+    }
+  }
+]

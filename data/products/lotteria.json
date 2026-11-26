@@ -1,0 +1,2650 @@
+[
+  {
+    "id": "lotteria-0184b66f7e",
+    "name": "더블 리아미라클2 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 245,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 519,
+      "protein": 24,
+      "sugar": 11,
+      "sodium": 880,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0163",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-056c4e89d3",
+    "name": "리아 불고기",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 188,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 476,
+      "protein": 19.9,
+      "sugar": 10,
+      "sodium": 780,
+      "satFat": 7.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0009",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-0b60361196",
+    "name": "새우 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 179,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 492,
+      "protein": 15,
+      "sugar": 7,
+      "sodium": 811,
+      "satFat": 4.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0061",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-0c40c74bed",
+    "name": "밀크쉐이크",
+    "category": "음료",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 290,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 438,
+      "protein": 6.8,
+      "sugar": 54,
+      "sodium": 116,
+      "satFat": 10.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-737000000-0787",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-0ce13266fd",
+    "name": "소프트콘",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 90,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 148,
+      "protein": 2.5,
+      "sugar": 16,
+      "sodium": 45,
+      "satFat": 3.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0361",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-139db3979e",
+    "name": "포테이트",
+    "variant": "R",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 89,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 275,
+      "protein": 3.3,
+      "sugar": 0,
+      "sodium": 310,
+      "satFat": 2.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-537000000-0015",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-14eeb732f9",
+    "name": "지파이 고소한맛",
+    "variant": "S",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 128,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 397,
+      "protein": 18.4,
+      "sugar": 0.9,
+      "sodium": 620,
+      "satFat": 6.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549000000-0163",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-1f6a482b12",
+    "name": "김치불고기버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 215,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 533,
+      "protein": 22,
+      "sugar": 11,
+      "sodium": 1279,
+      "satFat": 8.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-200c63f111",
+    "name": "와규에디션 Ⅱ",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 185,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 498,
+      "protein": 20,
+      "sugar": 14,
+      "sodium": 736,
+      "satFat": 11.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0084",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-20940fba74",
+    "name": "베이컨햄 에그번",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 117,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 473,
+      "protein": 19,
+      "sugar": 5,
+      "sodium": 793,
+      "satFat": 11,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0187",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-2294b3542c",
+    "name": "핫크리스피 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 504,
+      "protein": 22,
+      "sugar": 5,
+      "sodium": 929,
+      "satFat": 7.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0136",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-2d3f76735e",
+    "name": "양념너겟 치즈",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 118,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 286,
+      "protein": 18.9,
+      "sugar": 3,
+      "sodium": 620,
+      "satFat": 3.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549150000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-2df413d19a",
+    "name": "토네이도망고젤리",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 295,
+      "protein": 3.8,
+      "sugar": 42,
+      "sodium": 80,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0429",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-2f066802c8",
+    "name": "티렉스버거 T-REX 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 213,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 462,
+      "protein": 26,
+      "sugar": 7,
+      "sodium": 835,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0234",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-2ff88ac515",
+    "name": "청양칠리 새우 베이컨",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 215,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 477,
+      "protein": 17.6,
+      "sugar": 10,
+      "sodium": 1079,
+      "satFat": 5.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0286",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-3fa3e7d398",
+    "name": "더블X2 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 228,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 730,
+      "protein": 25,
+      "sugar": 7,
+      "sodium": 1110,
+      "satFat": 24.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0013",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-41d71bd04c",
+    "name": "양념감자 칠리",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 120,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 368,
+      "protein": 4.3,
+      "sugar": 0.9,
+      "sodium": 570,
+      "satFat": 3.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-537000000-0011",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-4673091b5c",
+    "name": "치킨다리",
+    "variant": "1조각",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1조각",
+      "amount": 82,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 151,
+      "protein": 11.2,
+      "sugar": 0,
+      "sodium": 330,
+      "satFat": 1.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-547000000-0005",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-472009eae7",
+    "name": "불고기 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 188,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 476,
+      "protein": 20,
+      "sugar": 10,
+      "sodium": 778,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0045",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-49d45ea18a",
+    "name": "불고기 익스트림 오징어 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 254,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 650,
+      "protein": 29,
+      "sugar": 14,
+      "sodium": 1069,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0189",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-4b3210197a",
+    "name": "토네이도요거트맛 스트로베리",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 187,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 290,
+      "protein": 4,
+      "sugar": 38,
+      "sodium": 69,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0432",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-4ca178a771",
+    "name": "한우불고기",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 263,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 571,
+      "protein": 23.5,
+      "sugar": 15,
+      "sodium": 800,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0024",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-4cdbe3c66a",
+    "name": "리아미라클2 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 181,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 351,
+      "protein": 15,
+      "sugar": 9,
+      "sodium": 550,
+      "satFat": 4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0174",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-518768c232",
+    "name": "에그샐러드번",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 180,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 452,
+      "protein": 13.8,
+      "sugar": 6,
+      "sodium": 610,
+      "satFat": 9.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0270",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-519a0da05b",
+    "name": "토네이도스트로베리",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 177,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 278,
+      "protein": 4,
+      "sugar": 37,
+      "sodium": 65,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0430",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-5424fa68de",
+    "name": "토네이도초코쿠키",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 175,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 313,
+      "protein": 4.9,
+      "sugar": 34,
+      "sodium": 159,
+      "satFat": 7.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0434",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-5616066de7",
+    "name": "치즈스틱",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 49,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 158,
+      "protein": 7.7,
+      "sugar": 0.9,
+      "sodium": 270,
+      "satFat": 3.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-564000000-0007",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-592cdca368",
+    "name": "화이어윙",
+    "variant": "4조각",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1조각",
+      "amount": 170,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 357,
+      "protein": 17.2,
+      "sugar": 0,
+      "sodium": 551,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549040000-0006",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-5b75c82288",
+    "name": "오징어 얼라이브버거 블랙페퍼맛",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 202,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 525,
+      "protein": 18.4,
+      "sugar": 11,
+      "sodium": 929,
+      "satFat": 4.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0276",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-5e2c68110e",
+    "name": "티렉스버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 213,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 462,
+      "protein": 26.2,
+      "sugar": 7,
+      "sodium": 831,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0310",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-6410732f8e",
+    "name": "양념감자 치즈",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 121,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 376,
+      "protein": 4.7,
+      "sugar": 2,
+      "sodium": 540,
+      "satFat": 3.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-537000000-0010",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-66bde2ea41",
+    "name": "양념감자 어니언",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 122,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 376,
+      "protein": 4.3,
+      "sugar": 1,
+      "sodium": 529,
+      "satFat": 3.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-537000000-0009",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-68e5f27996",
+    "name": "포테이토",
+    "variant": "L",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 130,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 400,
+      "protein": 4.8,
+      "sugar": 0,
+      "sodium": 460,
+      "satFat": 4.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-537000000-0014",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-6ebe3ba3bc",
+    "name": "전주비빔라이스버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 285,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 573,
+      "protein": 17.2,
+      "sugar": 8,
+      "sodium": 1459,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D201-035000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-70f5608037",
+    "name": "리아미라클 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 211,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 570,
+      "protein": 19,
+      "sugar": 14,
+      "sodium": 850,
+      "satFat": 10.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0026",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-7151ac92fe",
+    "name": "치킨버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 141,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 355,
+      "protein": 15.2,
+      "sugar": 8,
+      "sodium": 620,
+      "satFat": 3.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0288",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-7159e8dfdc",
+    "name": "모짜렐라버거 토마토 바질",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 240,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 737,
+      "protein": 27.3,
+      "sugar": 10,
+      "sodium": 1111,
+      "satFat": 18,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0008",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-73495322f5",
+    "name": "토네이도더블초코",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 353,
+      "protein": 5.2,
+      "sugar": 41,
+      "sodium": 169,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0428",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-74999af7c4",
+    "name": "더블 미라클버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 245,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 519,
+      "protein": 24.5,
+      "sugar": 11,
+      "sodium": 880,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0247",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-797ddfb8aa",
+    "name": "리아 새우",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 179,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 492,
+      "protein": 14.7,
+      "sugar": 7,
+      "sodium": 809,
+      "satFat": 4.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0254",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-7b4144350c",
+    "name": "치킨휠레",
+    "variant": "4조각",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1조각",
+      "amount": 153,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 366,
+      "protein": 29.1,
+      "sugar": 0,
+      "sodium": 741,
+      "satFat": 3.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549000000-0170",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-810a63b1e6",
+    "name": "폴더 버거 비프",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 203,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 510,
+      "protein": 28,
+      "sugar": 8,
+      "sodium": 991,
+      "satFat": 13.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0124",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-83652bee06",
+    "name": "코울슬로",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 100,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 112,
+      "protein": 0.9,
+      "sugar": 12,
+      "sodium": 130,
+      "satFat": 1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D214-640000000-0043",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-87f71e38e1",
+    "name": "오징어 얼라이브버거 매운맛",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 202,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 507,
+      "protein": 18.4,
+      "sugar": 11,
+      "sodium": 840,
+      "satFat": 3.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0275",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-8ae307e309",
+    "name": "선데아이스크림플레인",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 150,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 227,
+      "protein": 3.5,
+      "sugar": 28,
+      "sodium": 60,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0358",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-8ccf5ab311",
+    "name": "베이컨에그번",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 159,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 390,
+      "protein": 13.7,
+      "sugar": 5,
+      "sodium": 529,
+      "satFat": 8.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0257",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-91ac7588a4",
+    "name": "못난이치즈감자",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 140,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 260,
+      "protein": 5.4,
+      "sugar": 5,
+      "sodium": 550,
+      "satFat": 3.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-537000000-0008",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-9206dd49f1",
+    "name": "양념너겟 칠리",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 117,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 278,
+      "protein": 18.5,
+      "sugar": 1,
+      "sodium": 651,
+      "satFat": 3.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549150000-0004",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-936cc88173",
+    "name": "통오징어링",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 77,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 133,
+      "protein": 7.6,
+      "sugar": 0.9,
+      "sodium": 300,
+      "satFat": 0.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-571000000-0004",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-938485f0e1",
+    "name": "치즈 NO.5 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 183,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 509,
+      "protein": 21,
+      "sugar": 5,
+      "sodium": 917,
+      "satFat": 11.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0093",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-938f2d4d6a",
+    "name": "새우베이컨 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 211,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 538,
+      "protein": 17,
+      "sugar": 7,
+      "sodium": 869,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0195",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-953c6da49b",
+    "name": "불고기 4DX 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 225,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 506,
+      "protein": 26,
+      "sugar": 9,
+      "sodium": 916,
+      "satFat": 8.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0040",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-9b7737d461",
+    "name": "에그김치불고기버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 260,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 577,
+      "protein": 26.1,
+      "sugar": 11,
+      "sodium": 1469,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0022",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-9d6ccdda95",
+    "name": "모짜렐라인더버거 베이컨",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 223,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 698,
+      "protein": 30,
+      "sugar": 6,
+      "sodium": 1019,
+      "satFat": 16,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0009",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-a0c28c506a",
+    "name": "선데아이스크림스트로베리",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 165,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 256,
+      "protein": 3.6,
+      "sugar": 35,
+      "sodium": 59,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0357",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-a2c386c378",
+    "name": "한우트러플머쉬룸 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 271,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 583,
+      "protein": 25,
+      "sugar": 18,
+      "sodium": 984,
+      "satFat": 14.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0239",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-a65cfeb46a",
+    "name": "토네이도요거트맛 망고젤리",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 200,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 306,
+      "protein": 3.8,
+      "sugar": 43,
+      "sodium": 80,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0431",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-a7284482ca",
+    "name": "순살치킨 풀팩",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 487,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 1320,
+      "protein": 77,
+      "sugar": 4,
+      "sodium": 2347,
+      "satFat": 11.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549000000-0159",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-ae697c3ca8",
+    "name": "더블엑스투버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 228,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 716,
+      "protein": 25.3,
+      "sugar": 7,
+      "sodium": 1069,
+      "satFat": 25,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-b23cf068de",
+    "name": "롱치즈스틱",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 49,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 158,
+      "protein": 8.2,
+      "sugar": 0,
+      "sodium": 230,
+      "satFat": 4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-564000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-b435faeea3",
+    "name": "모짜렐라버거 발사믹 바질",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 250,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 738,
+      "protein": 27.1,
+      "sugar": 10,
+      "sodium": 1060,
+      "satFat": 18.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0007",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-b839b4c2da",
+    "name": "화이어윙",
+    "variant": "2조각",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1조각",
+      "amount": 85,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 178,
+      "protein": 8.6,
+      "sugar": 0,
+      "sodium": 270,
+      "satFat": 2.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549040000-0005",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-b990b40033",
+    "name": "New치킨너겟",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 114,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 270,
+      "protein": 18.5,
+      "sugar": 0.9,
+      "sodium": 490,
+      "satFat": 3.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549150000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-bb46b4cd7e",
+    "name": "핫크리스피치킨버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 190,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 504,
+      "protein": 22,
+      "sugar": 5,
+      "sodium": 929,
+      "satFat": 7.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0311",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-bf5c6ca18b",
+    "name": "클래식치즈 버거 버터번",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 146,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 492,
+      "protein": 16,
+      "sugar": 5,
+      "sodium": 769,
+      "satFat": 14,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0225",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-c43b592941",
+    "name": "빅불 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 270,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 761,
+      "protein": 36,
+      "sugar": 12,
+      "sodium": 1369,
+      "satFat": 16,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0057",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-c50bf2f20d",
+    "name": "청양 바삭 통새우버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 232,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 541,
+      "protein": 19,
+      "sugar": 12,
+      "sodium": 1450,
+      "satFat": 4.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0285",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-c89e0bf218",
+    "name": "더블 데리버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 170,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 445,
+      "protein": 19,
+      "sugar": 10,
+      "sodium": 740,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0160",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-cb15f607c0",
+    "name": "불고기 베이컨 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 220,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 521,
+      "protein": 22,
+      "sugar": 11,
+      "sodium": 840,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0188",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-cb2512ced7",
+    "name": "쥐포튀김",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 64,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 259,
+      "protein": 8.1,
+      "sugar": 12,
+      "sodium": 570,
+      "satFat": 0.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-561000000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-cdf5aa3919",
+    "name": "더블 한우불고기버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 352,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 803,
+      "protein": 39.5,
+      "sugar": 18,
+      "sodium": 1151,
+      "satFat": 20,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0005",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-d15bf72c7b",
+    "name": "치킨휠레",
+    "variant": "2조각",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1조각",
+      "amount": 77,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 183,
+      "protein": 14.5,
+      "sugar": 0,
+      "sodium": 370,
+      "satFat": 1.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549000000-0169",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-d6074ba22d",
+    "name": "한우불고기 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 263,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 571,
+      "protein": 24,
+      "sugar": 15,
+      "sodium": 797,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0129",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-dd852b181b",
+    "name": "데리버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 134,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 348,
+      "protein": 12.4,
+      "sugar": 10,
+      "sodium": 590,
+      "satFat": 4.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0010",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-dfe6c69f1c",
+    "name": "더블 치킨버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 205,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 478,
+      "protein": 24.2,
+      "sugar": 11,
+      "sodium": 949,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0248",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-e2256f7549",
+    "name": "팥빙수",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 511,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 603,
+      "protein": 9.6,
+      "sugar": 99,
+      "sodium": 148,
+      "satFat": 3.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-716000000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-e8ffca0c92",
+    "name": "미라클버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 181,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 351,
+      "protein": 15.3,
+      "sugar": 9,
+      "sodium": 550,
+      "satFat": 4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0256",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-eb39bd4b55",
+    "name": "클래식치즈버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 146,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 492,
+      "protein": 15.7,
+      "sugar": 5,
+      "sodium": 769,
+      "satFat": 13.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0301",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-ef4ce65e82",
+    "name": "선데아이스크림허쉬초코",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 170,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 279,
+      "protein": 3.9,
+      "sugar": 38,
+      "sodium": 70,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0359",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-efc4ad03bc",
+    "name": "리아 새우 베이컨",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 211,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 538,
+      "protein": 16.9,
+      "sugar": 7,
+      "sodium": 869,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0255",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-efe09f4191",
+    "name": "새우익스트림 레몬크림 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 235,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 533,
+      "protein": 17,
+      "sugar": 12,
+      "sodium": 909,
+      "satFat": 4.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0196",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-f459950a6b",
+    "name": "리아 사각새우 더블",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 208,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 555,
+      "protein": 17.5,
+      "sugar": 7,
+      "sodium": 961,
+      "satFat": 5.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0253",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-f48df7a9df",
+    "name": "사각새우 더블 버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 208,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 555,
+      "protein": 17,
+      "sugar": 7,
+      "sodium": 963,
+      "satFat": 5.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0058",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-f54b58225b",
+    "name": "더블 클래식치즈버거",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 213,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 731,
+      "protein": 25.3,
+      "sugar": 6,
+      "sodium": 1110,
+      "satFat": 25,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0249",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-f6dd3046f2",
+    "name": "더블 클래식 치즈 버거 버터번",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 213,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 731,
+      "protein": 25,
+      "sugar": 6,
+      "sodium": 1110,
+      "satFat": 25,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0162",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-fbe58fa3d4",
+    "name": "리아 불고기 더블",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 270,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 761,
+      "protein": 36.4,
+      "sugar": 12,
+      "sodium": 1369,
+      "satFat": 16,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0010",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-fc0fc9f9e3",
+    "name": "지파이 하바네로",
+    "variant": "L",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 160,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 426,
+      "protein": 27.8,
+      "sugar": 0.9,
+      "sodium": 810,
+      "satFat": 2.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549000000-0164",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-fc15e4f690",
+    "name": "순살치킨 하프팩",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 244,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 659,
+      "protein": 38.6,
+      "sugar": 2,
+      "sodium": 1169,
+      "satFat": 5.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549000000-0160",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-fd31a85c44",
+    "name": "리아 불고기 베이컨",
+    "category": "식사",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 220,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 521,
+      "protein": 22.2,
+      "sugar": 11,
+      "sodium": 840,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0011",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-fdfbcfb325",
+    "name": "양념너겟 어니언",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 119,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 284,
+      "protein": 18.5,
+      "sugar": 2,
+      "sodium": 610,
+      "satFat": 3.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D212-549150000-0002",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "lotteria-ff314f12c0",
+    "name": "토네이도요거트맛 초코쿠키",
+    "category": "간식",
+    "stores": [
+      "lotteria"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 185,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 326,
+      "protein": 5,
+      "sugar": 35,
+      "sodium": 159,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D219-711000000-0433",
+      "checkedAt": "2026-10-13"
+    }
+  }
+]
