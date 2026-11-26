@@ -96,3 +96,26 @@ footer{padding-top:18px;margin-top:36px;border-top:1px solid var(--line)}
 .filters summary{padding:0 0 12px;font-size:18px}
 .filters summary small{margin-left:6px;font-weight:500}
 @media(max-width:760px){.filters summary{min-height:44px;padding:8px 0}.filters{padding:10px 16px 14px}.filters .primary{margin-top:6px}.filters details[open]+.primary{margin-top:14px}}
+
+.endorsement-badge{display:inline-block;margin-top:4px;padding:2px 7px;border-radius:6px;background:var(--soft);color:var(--muted);font-size:12px;font-weight:500}
+.recommend-switch{display:inline-flex;gap:8px;cursor:pointer;min-height:44px;font-size:14px}
+.recommend-switch input{position:static;opacity:1;appearance:none;cursor:pointer;width:34px;height:20px;margin:0;border:1px solid var(--muted);border-radius:20px;background:var(--paper)}
+.recommend-switch input:before{content:"";display:block;width:12px;height:12px;margin:3px;background:var(--muted);border-radius:50%}
+.recommend-switch input:checked{background:var(--ink)}
+.recommend-switch input:checked:before{margin-left:17px;background:white}
+.record{display:grid;grid-template-columns:36px 1fr;gap:12px;border-top:1px solid var(--line);padding:14px 0}
+.initial{display:grid;place-items:center;border-radius:50%;width:36px;height:36px;background:var(--soft);font-weight:700}
+.bio{display:block}
+.source-link,.guide-link{display:inline-block;padding:10px 0;text-decoration:underline;text-underline-offset:3px;font-size:14px}
+.guide-tabs{justify-content:flex-start;flex-wrap:wrap;gap:6px;margin:18px 0}
+.guide-tabs a{padding:8px 14px;border-radius:36px;border:1px solid var(--line)}
+.guide-tabs a[aria-current]{color:white;background:var(--ink);border-color:var(--ink)}
+.guide-layout{display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2fr);gap:clamp(16px,4vw,64px);align-items:start}
+.allocation{padding:22px;background:var(--ice);border-radius:var(--radius)}
+.weight-row{margin-top:14px}.weight-row meter{width:100%;height:12px}
+.weight-row meter::-webkit-meter-optimum-value{background:var(--ink)}
+.ranges td,.ranges thead th{text-align:left;font-weight:500}
+.ranges td,.ranges th{padding:8px 5px}
+.guide-layout section+section{margin-top:24px}
+#special:not(:empty){margin-top:10px;color:var(--muted)}
+@media(max-width:760px){.guide-layout{grid-template-columns:minmax(0,1fr)}.ranges{font-size:14px}.guide-tabs a{padding:7px 10px}}
