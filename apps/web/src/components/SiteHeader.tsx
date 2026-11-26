@@ -1,0 +1,25 @@
+import Link from 'next/link';
+
+type Section = 'home' | 'ranking' | 'scoring' | 'product';
+
+export function SiteHeader({ current, query = '' }: { current: Section; query?: string }) {
+  const link = (section: Section, href: string, label: string) => (
+    <Link href={`${href}${query}`} aria-current={current === section ? 'page' : undefined}>
+      {label}
+    </Link>
+  );
+  return (
+    <header>
+      <Link className="logo" href="/">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/art/riceball.png" alt="" />
+        주먹밥
+      </Link>
+      <nav aria-label="주 메뉴">
+        {link('home', '/', '매장 탐색')}
+        {link('ranking', '/ranking', '영양 랭킹')}
+        {link('scoring', '/scoring', '점수 기준')}
+      </nav>
+    </header>
+  );
+}
