@@ -1,6 +1,7 @@
 import type { Product } from '@jumeokbap/core';
 import { describe, expect, it } from 'vitest';
 import { attachPhotos, keepPreviousPhotos, photoKey } from './match';
+import { parseComposeCategories, parseComposeMenu } from './compose';
 import { parseEdiyaMenu } from './ediya';
 import { parseHollysMenu } from './hollys';
 import { parseLotteriaMenu } from './lotteria';
@@ -168,6 +169,25 @@ describe('parseMcdonaldsList', () => {
     expect(parseMcdonaldsList(json)).toEqual([
       { name: '불고기 버거', image: 'https://www.mcdonalds.co.kr/upload/2026/01/%EB%B6%88%EA%B3%A0%EA%B8%B0.png' },
     ]);
+  });
+});
+
+describe('parseComposeMenu', () => {
+  it('turns the H-/I- prefix into a temperature the matcher understands', () => {
+    const html = `<img src="/layouts/composecoffee2025/img/ko.png" />
+      <img src="/files/attach/images/272857/751/303/hot.jpg" alt="H-아메리카노">
+      <img src="/files/attach/images/272857/753/303/iced.jpg" alt="I-아메리카노">`;
+    expect(parseComposeMenu(html)).toEqual([
+      { name: '아메리카노', image: 'https://composecoffee.com/files/attach/images/272857/751/303/hot.jpg' },
+      { name: '아이스 아메리카노', image: 'https://composecoffee.com/files/attach/images/272857/753/303/iced.jpg' },
+    ]);
+  });
+
+  it('reads category ids from the front page menu links', () => {
+    const html = `<a href="/index.php?mid=compose&amp;act=dispCafemenuGalleryList&amp;category_srl=303364">커피</a>
+      <a href="/index.php?mid=compose&amp;act=dispCafemenuGalleryList&amp;category_srl=303364">커피</a>
+      <a href="/index.php?mid=compose&amp;act=dispCafemenuGalleryList&amp;category_srl=303365">음료</a>`;
+    expect(parseComposeCategories(html)).toEqual(['303364', '303365']);
   });
 });
 

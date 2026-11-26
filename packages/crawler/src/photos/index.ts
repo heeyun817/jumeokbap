@@ -1,4 +1,5 @@
 import type { BrandId } from '@jumeokbap/core';
+import { fetchComposePhotos } from './compose';
 import { fetchEdiyaPhotos } from './ediya';
 import { fetchHollysPhotos } from './hollys';
 import { fetchLotteriaPhotos } from './lotteria';
@@ -17,4 +18,5 @@ export const PHOTO_SOURCES: Partial<Record<BrandId, () => Promise<PhotoEntry[]>>
   lotteria: fetchLotteriaPhotos,
   mega: fetchMegaPhotos,
   mcdonalds: fetchMcdonaldsPhotos,
+  compose: fetchComposePhotos,
 };
