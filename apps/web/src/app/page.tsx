@@ -73,7 +73,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
             </div>
           </div>
           <div className="group">
-            <span className="group-title">나의 목적</span>
+            <span className="group-title">목적</span>
             <div className="choices">
               {GOALS.map((goal) => (
                 <Link key={goal.id} href={`/${toQuery(selection, { goal: goal.id })}`} aria-current={selection.goal === goal.id ? 'true' : undefined}>
@@ -96,8 +96,15 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
           </div>
           {picks.length > 0 ? (
             <div className="product-grid">
-              {picks.map((r) => (
-                <ProductCard key={r.product.id} ranked={r} goal={selection.goal} endorsements={data.endorsements.get(r.product.id)} />
+              {picks.map((r, i) => (
+                <ProductCard
+                  key={r.product.id}
+                  ranked={r}
+                  goal={selection.goal}
+                  showRank={r.rank !== ranked[i - 1]?.rank}
+                  tied={r.rank === ranked[i - 1]?.rank || r.rank === ranked[i + 1]?.rank}
+                  endorsements={data.endorsements.get(r.product.id)}
+                />
               ))}
             </div>
           ) : (

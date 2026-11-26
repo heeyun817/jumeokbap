@@ -1,12 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { GOALS, formatNumber } from '@jumeokbap/core';
-import { EndorsementBadge } from '@/components/EndorsementBadge';
-import { ProductImage } from '@/components/ProductImage';
+import { ProductCard } from '@/components/ProductCard';
 import { SiteHeader } from '@/components/SiteHeader';
 import { catalog, ranking } from '@/lib/data';
 import { parseSelection, toQuery, type SearchParams } from '@/lib/selection';
-import { GOAL_METRIC, brandName, nutrientText, scopeLabel } from '@/lib/view';
+import { scopeLabel } from '@/lib/view';
 
 export const metadata: Metadata = { title: '영양 랭킹' };
 
@@ -19,7 +18,6 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
   const data = catalog();
   const ranked = ranking(selection, data);
   const shown = ranked.slice(0, limit);
-  const photoLeaders = shown.slice(0, 4).every(({ product }) => product.image);
   const goalName = GOALS.find((g) => g.id === selection.goal)!.name;
   const query = toQuery(selection);
 
@@ -60,36 +58,17 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
             </p>
           )}
 
-          <div className="rank-list">
-            {shown.map(({ product, result, rank }, i) => {
-              const tied = rank !== null && (ranked[i - 1]?.rank === rank || ranked[i + 1]?.rank === rank);
-              return (
-                <Link key={product.id} className={i < 4 && photoLeaders ? 'row featured' : 'row'} href={`/product/${product.id}?goal=${selection.goal}`}>
-                  <span className="rank">
-                    {rank === null ? '—' : rank}
-                    <em>{rank === null ? '' : tied ? '위 (공동)' : '위'}</em>
-                  </span>
-                  <ProductImage className="thumb" src={product.image} />
-                  <span className="row-copy">
-                    <small>{brandName(product.stores[0]!)}</small>
-                    <strong>{product.name}</strong>
-                    <small>
-                      {product.variant && <span>{product.variant} </span>}{product.serving.label} 기준
-                    </small>
-                    <EndorsementBadge endorsements={data.endorsements.get(product.id)} />
-                  </span>
-                  <span className="metric">{nutrientText(product, GOAL_METRIC[selection.goal])}</span>
-                  {result.scored ? (
-                    <b>
-                      {result.score}
-                      <span className="unit">점</span>
-                    </b>
-                  ) : (
-                    <b className="unscored">산정 전</b>
-                  )}
-                </Link>
-              );
-            })}
+          <div className="product-grid">
+            {shown.map((item, i) => (
+              <ProductCard
+                key={item.product.id}
+                ranked={item}
+                goal={selection.goal}
+                showRank={item.rank !== ranked[i - 1]?.rank}
+                tied={item.rank === ranked[i - 1]?.rank || item.rank === ranked[i + 1]?.rank}
+                endorsements={data.endorsements.get(item.product.id)}
+              />
+            ))}
           </div>
 
           {ranked.length > shown.length && (

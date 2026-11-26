@@ -1,35 +1,39 @@
 import Link from 'next/link';
-import type { GoalId, ProductEndorsement, RankedProduct } from '@jumeokbap/core';
+import { formatNumber, type GoalId, type ProductEndorsement, type RankedProduct } from '@jumeokbap/core';
 import { EndorsementBadge } from './EndorsementBadge';
 import { ProductImage } from './ProductImage';
 import { GOAL_METRIC, brandName, nutrientText } from '@/lib/view';
 
-/** A product card for the home page grid. */
-export function ProductCard({
-  ranked,
-  goal,
-  endorsements,
-}: {
+type Props = {
   ranked: RankedProduct;
   goal: GoalId;
+  showRank: boolean;
+  tied: boolean;
   endorsements?: ProductEndorsement[];
-}) {
-  const { product, result } = ranked;
+};
+
+export function ProductCard({ ranked, goal, showRank, tied, endorsements }: Props) {
+  const { rank, product, result } = ranked;
+  const position = rank === null ? '점수 산정 전' : `${tied ? '공동 ' : ''}${rank}위`;
   return (
     <Link className="product" href={`/product/${product.id}?goal=${goal}`}>
-      <div className="picture">
-        <ProductImage src={product.image} /><span className="position">{ranked.rank}위</span>
+      <div className="picture"><ProductImage src={product.image} /></div>
+      <div className="product-copy">
+        <div className="identity">
+          {showRank && rank !== null ? <span className="position">{position}</span> : <span className="sr-only">{position}</span>}
+          <span>{brandName(product.stores[0]!)}</span>
+        </div>
+        <h3>{product.name}</h3>
+        <small className="pack-size">
+          {product.variant && <span>{product.variant} </span>}
+          {product.serving.label} {formatNumber(product.serving.amount)}{product.serving.unit}
+        </small>
+        <div className="card-foot">
+          <span>{nutrientText(product, GOAL_METRIC[goal])}</span>
+          {result.scored ? <b>{result.score}<span className="unit">점</span></b> : <span>산정 전</span>}
+        </div>
+        <EndorsementBadge endorsements={endorsements} />
       </div>
-      <small className="identity">
-        {brandName(product.stores[0]!)}
-        {product.variant && <span>{product.variant}</span>}
-      </small>
-      <h3>{product.name}</h3>
-      <div className="card-foot">
-        <span>{nutrientText(product, GOAL_METRIC[goal])}</span>
-        <b>{result.scored ? `${result.score}점` : '산정 전'}</b>
-      </div>
-      <EndorsementBadge endorsements={endorsements} />
     </Link>
   );
 }
