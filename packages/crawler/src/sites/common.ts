@@ -42,7 +42,8 @@ export const NUTRIENT_NAMES: Record<string, keyof Nutrition> = {
 };
 
 /** Food that makes a meal; everything else that is not a drink is a snack. */
-const MEAL_WORDS = /샌드위치|샌드$|샐러드|브리또|부리또|핫도그|크로크\s?무슈|토스트|파니니|수프|스프|주먹밥|김밥|도시락|리조또|파스타|피자|랩$|밀박스|밀 박스|라이스|덮밥/;
+// (?<!에)스프: "에스프레소" contains 스프.
+const MEAL_WORDS = /샌드위치|샌드$|샐러드|브리또|부리또|핫도그|크로크\s?무슈|토스트|파니니|치아바타|퀘사디아|수프|(?<!에)스프|주먹밥|김밥|도시락|리조또|파스타|피자|랩$|밀박스|밀 박스|라이스|덮밥/;
 
 export function foodCategory(name: string): Category {
   return MEAL_WORDS.test(name) ? '식사' : '간식';

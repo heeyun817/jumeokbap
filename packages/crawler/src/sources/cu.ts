@@ -38,6 +38,8 @@ export function parseCuList(html: string): CuItem[] {
 
 /** CU names start with a type such as "도)" (도시락). The label says what one serving is. */
 const SERVING_LABELS: Record<string, string> = { 도: '1팩', 김: '1줄', 삼: '1개', 빅삼: '1개', 주: '1개', 샌: '1개', 햄: '1개', 샐: '1개', 면: '1개', 핫: '1개' };
+/** The same prefixes as food types, for sorting products into kinds. */
+const FOOD_TYPES: Record<string, string> = { 도: '도시락', 김: '김밥', 삼: '삼각김밥', 빅삼: '삼각김밥', 주: '주먹밥', 샌: '샌드위치', 햄: '햄버거', 샐: '샐러드', 면: '면', 핫: '핫도그' };
 
 export function splitCuName(raw: string): { type: string | null; name: string } {
   const m = raw.match(/^([^)]{1,4})\)\s*(.+)$/);
@@ -74,6 +76,7 @@ export async function fetchCuProducts(key: string): Promise<Product[]> {
       category: '식사',
       stores: ['cu'],
       ...(match.BZENTY_NM ? { maker: match.BZENTY_NM } : {}),
+      ...(type && FOOD_TYPES[type] ? { foodType: FOOD_TYPES[type] } : {}),
       serving: { label: (type && SERVING_LABELS[type]) || '1개', ...label.serving },
       nutrition: label.nutrition,
       ...(item.price ? { price: item.price } : {}),
