@@ -12,7 +12,7 @@ const STORE_TABS: (StoreType | 'all')[] = ['all', 'cafe', 'convenience', 'burger
 const PICKS = 8;
 
 export default async function Home({ searchParams }: { searchParams: Promise<SearchParams> }) {
-  const { selection, data, ranked, menu, options, query } = browse(await searchParams);
+  const { selection, data, ranked, menu, options, query } = await browse(await searchParams);
   const picks = ranked.filter((r) => r.rank !== null).slice(0, PICKS);
   const brands = selection.store === 'all' ? [] : brandsOfStoreType(selection.store);
   const goalName = GOALS.find((g) => g.id === selection.goal)!.name;

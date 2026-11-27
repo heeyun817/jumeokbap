@@ -13,7 +13,7 @@ const PAGE = 50;
 
 export default async function RankingPage({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const params = await searchParams;
-  const { selection, data, ranked, menu, query: browseQuery } = browse(params);
+  const { selection, data, ranked, menu, query: browseQuery } = await browse(params);
   const limit = Math.max(PAGE, Number(params.limit) || PAGE);
   const shown = ranked.slice(0, limit);
   const goalName = GOALS.find((g) => g.id === selection.goal)!.name;

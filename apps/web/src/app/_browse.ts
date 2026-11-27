@@ -29,10 +29,10 @@ export function productMenu(product: Product, store: StoreType): string {
   return '기타';
 }
 
-export function browse(params: SearchParams) {
+export async function browse(params: SearchParams) {
   const selection = parseSelection(params);
   const { store } = selection;
-  const data = catalog();
+  const data = await catalog();
 
   // One kind of product across stores (?kind=protein-drink), optionally narrowed to a store or brand.
   const kind = kindParam(params);

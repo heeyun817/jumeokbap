@@ -23,7 +23,7 @@ export const metadata: Metadata = { title: '종류별 모아보기' };
 export default async function KindsPage({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const params = await searchParams;
   const selection = parseSelection(params);
-  const data = catalog();
+  const data = await catalog();
   const store = selection.store;
   const storeBrands = store === 'all' ? null : new Set<string>(brandsOfStoreType(store).map((b) => b.id));
   const inStore = (p: Product) => !storeBrands || p.stores.some((s) => storeBrands.has(s));

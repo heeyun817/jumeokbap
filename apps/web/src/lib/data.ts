@@ -1,20 +1,21 @@
-// Server-only: reads data/products/*.json and the recommendation files.
+// Server-only: reads products from Supabase (the products table, visible rows only).
+// The crawler writes the table once a day, so a copy kept for a few minutes is fresh enough
+// and keeps page loads from fetching 4,000+ rows each time.
 
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import path from 'node:path';
 import {
-  ProductFileSchema,
   brandsOfStoreType,
   kindOf,
+  productFromRow,
   rankProducts,
-  type KindId,
   type BrandId,
+  type KindId,
   type Product,
+  type ProductRow,
   type RankedProduct,
 } from '@jumeokbap/core';
 import type { Selection } from './selection';
 
-interface Catalog {
+export interface Catalog {
   products: Product[];
   byId: Map<string, Product>;
   countByBrand: Map<string, number>;
@@ -22,57 +23,65 @@ interface Catalog {
   kinds: Map<string, KindId>;
 }
 
-/** Walks up from the working directory to the repository's data/ folder. */
-function findDataDir(): string {
-  let dir = process.cwd();
-  for (let i = 0; i < 6; i++) {
-    const candidate = path.join(/*turbopackIgnore: true*/ dir, 'data');
-    if (existsSync(path.join(candidate, 'products'))) return candidate;
-    dir = path.dirname(dir);
+/** Rows per request: the Supabase API returns at most 1,000 at a time. */
+const PAGE = 1000;
+const KEEP_FOR_MS = 10 * 60 * 1000;
+
+async function fetchRows(): Promise<ProductRow[]> {
+  const url = process.env.SUPABASE_URL;
+  const key = process.env.SUPABASE_PUBLISHABLE_KEY;
+  if (!url || !key) throw new Error('SUPABASE_URL과 SUPABASE_PUBLISHABLE_KEY가 설정되지 않았습니다 (apps/web/.env.local)');
+  const rows: ProductRow[] = [];
+  for (let offset = 0; ; offset += PAGE) {
+    const res = await fetch(`${url}/rest/v1/products?select=*&order=id&limit=${PAGE}&offset=${offset}`, {
+      headers: { apikey: key },
+      cache: 'no-store',
+    });
+    if (!res.ok) throw new Error(`상품을 불러오지 못했습니다 (HTTP ${res.status})`);
+    const page = (await res.json()) as ProductRow[];
+    rows.push(...page);
+    if (page.length < PAGE) return rows;
   }
-  throw new Error('data/products 폴더를 찾지 못했습니다');
 }
 
-function load(): Catalog {
-  const dir = findDataDir();
-  const readJson = (file: string) => JSON.parse(readFileSync(path.join(/*turbopackIgnore: true*/ dir, file), 'utf8'));
-  const products = readdirSync(path.join(/*turbopackIgnore: true*/ dir, 'products'))
-    .filter((f) => f.endsWith('.json'))
-    .flatMap((f) => ProductFileSchema.parse(readJson(path.join('products', f))));
+async function load(): Promise<Catalog> {
+  const products = (await fetchRows()).map(productFromRow);
   const countByBrand = new Map<string, number>();
   for (const p of products) for (const s of p.stores) countByBrand.set(s, (countByBrand.get(s) ?? 0) + 1);
   const kinds = new Map(products.map((p) => [p.id, kindOf(p)]));
   return { products, byId: new Map(products.map((p) => [p.id, p])), countByBrand, kinds };
 }
 
-let cached: Catalog | undefined;
+let cached: { at: number; data: Promise<Catalog> } | undefined;
 
-/** Loaded once in production; re-read on every request in development so data edits show up. */
-export function catalog(): Catalog {
-  if (process.env.NODE_ENV !== 'production') return load();
-  cached ??= load();
-  return cached;
+/** All visible products, re-read from the database at most every ten minutes. */
+export function catalog(): Promise<Catalog> {
+  if (!cached || Date.now() - cached.at > KEEP_FOR_MS) {
+    const data = load();
+    cached = { at: Date.now(), data };
+    // A failed load is not kept, so the next request tries again.
+    data.catch(() => {
+      if (cached?.data === data) cached = undefined;
+    });
+  }
+  return cached.data;
 }
 
-/** Products in the selected category, store type or brand, and (optionally) only recommended ones. */
-export function productsFor(selection: Selection, data = catalog()): Product[] {
+/** Products in the selected category and store type or brand. */
+export function productsFor(selection: Selection, data: Catalog): Product[] {
   const allowed: Set<string> | null =
     selection.brand !== 'all'
       ? new Set<string>([selection.brand])
       : selection.store !== 'all'
         ? new Set(brandsOfStoreType(selection.store).map((b) => b.id))
         : null;
-  return data.products.filter(
-    (p) =>
-      p.category === selection.category &&
-      (!allowed || p.stores.some((s) => allowed.has(s))),
-  );
+  return data.products.filter((p) => p.category === selection.category && (!allowed || p.stores.some((s) => allowed.has(s))));
 }
 
-export function ranking(selection: Selection, data = catalog()): RankedProduct[] {
+export function ranking(selection: Selection, data: Catalog): RankedProduct[] {
   return rankProducts(productsFor(selection, data), selection.goal);
 }
 
-export function productCount(brand: BrandId, data = catalog()): number {
+export function productCount(brand: BrandId, data: Catalog): number {
   return data.countByBrand.get(brand) ?? 0;
 }

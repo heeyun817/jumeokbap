@@ -15,14 +15,14 @@ const CAFFEINE_DAILY_MAX = 400;
 type Props = { params: Promise<{ id: string }>; searchParams: Promise<SearchParams> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const product = catalog().byId.get((await params).id);
+  const product = (await catalog()).byId.get((await params).id);
   return { title: product ? product.name : '상품 없음' };
 }
 
 
 export default async function ProductPage({ params, searchParams }: Props) {
   const [{ id }, query] = await Promise.all([params, searchParams]);
-  const data = catalog();
+  const data = await catalog();
   const product = data.byId.get(id);
   if (!product) notFound();
 

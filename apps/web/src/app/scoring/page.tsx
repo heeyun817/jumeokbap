@@ -29,7 +29,7 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
 
   const examples = ranking(
     { store: 'all', brand: 'all', category, goal, categoryChosen: true },
-    catalog(),
+    await catalog(),
   )
     .filter((r) => r.rank !== null)
     .slice(0, 3);
