@@ -176,3 +176,13 @@ footer{margin-top:52px;border-top:1px solid var(--line);padding-top:14px}
   .product-layout:has(.band-stage .photo-missing) section{grid-column:1;margin:0}
   .product-layout:has(.band-stage .photo-missing) .nutrition-label{grid-column:2;grid-row:1/span 4}
 }
+/* 종류별 모아보기: one tile per kind, its best product photo on top */
+.kind-group{margin-top:32px}
+.kind-group h2{margin-bottom:12px}
+.kind-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(160px,100%),1fr));gap:16px}
+.kind-tile{display:flex;flex-direction:column;gap:2px;background:var(--surface);border-radius:18px;overflow:hidden;padding-bottom:14px}
+.kind-tile:hover{text-decoration:none}
+.kind-tile:hover strong{text-decoration:underline;text-underline-offset:4px}
+.kind-tile strong{padding:10px 14px 0;font-weight:600}
+.kind-tile small{padding:0 14px;color:var(--muted)}
+@media(max-width:760px){.kind-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}

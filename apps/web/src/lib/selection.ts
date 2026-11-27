@@ -4,11 +4,13 @@ import {
   BRANDS,
   CATEGORIES,
   GOALS,
+  KIND_IDS,
   STORE_TYPES,
   getBrand,
   type BrandId,
   type Category,
   type GoalId,
+  type KindId,
   type StoreType,
 } from '@jumeokbap/core';
 
@@ -29,6 +31,12 @@ const isStore = (v: string | undefined): v is StoreType => v !== undefined && v 
 const isBrand = (v: string | undefined): v is BrandId => BRANDS.some((b) => b.id === v);
 const isCategory = (v: string | undefined): v is Category => CATEGORIES.includes(v as Category);
 const isGoal = (v: string | undefined): v is GoalId => GOALS.some((g) => g.id === v);
+export const isKind = (v: string | undefined): v is KindId => KIND_IDS.includes(v as KindId);
+/** The kind in the URL (?kind=protein-drink), when browsing by kind of product. */
+export const kindParam = (params: SearchParams): KindId | undefined => {
+  const v = first(params.kind);
+  return isKind(v) ? v : undefined;
+};
 
 /** The category a store type is mostly about, used until the user picks one. */
 export const DEFAULT_CATEGORY: Record<StoreType | 'all', Category> = { all: '식사', convenience: '식사', burger: '식사', cafe: '음료' };

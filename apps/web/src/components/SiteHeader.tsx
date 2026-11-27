@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 
-type Section = 'home' | 'ranking' | 'scoring' | 'product';
+type Section = 'home' | 'kinds' | 'ranking' | 'scoring' | 'product';
 
 export function SiteHeader({ current, query = '' }: { current: Section; query?: string }) {
   const link = (section: Section, href: string, label: string) => (
@@ -16,6 +16,7 @@ export function SiteHeader({ current, query = '' }: { current: Section; query?: 
       </Link>
       <nav aria-label="주 메뉴">
         {link('home', '/', '매장 탐색')}
+        {link('kinds', '/kinds', '종류별')}
         {link('ranking', '/ranking', '영양 랭킹')}
         {link('scoring', '/scoring', '점수 기준')}
       </nav>

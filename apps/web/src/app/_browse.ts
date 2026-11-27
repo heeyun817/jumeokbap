@@ -1,6 +1,6 @@
-import { CATEGORIES, brandsOfStoreType, rankProducts, type Product, type StoreType } from '@jumeokbap/core';
+import { CATEGORIES, brandsOfStoreType, getKind, rankProducts, type Product, type StoreType } from '@jumeokbap/core';
 import { catalog, ranking } from '@/lib/data';
-import { parseSelection, toQuery, type SearchParams, type Selection } from '@/lib/selection';
+import { kindParam, parseSelection, toQuery, type SearchParams, type Selection } from '@/lib/selection';
 
 const menus: Record<StoreType, string[]> = {
   cafe: ['음료', '음식'],
@@ -28,6 +28,22 @@ export function browse(params: SearchParams) {
   const selection = parseSelection(params);
   const { store } = selection;
   const data = catalog();
+
+  // One kind of product across stores (?kind=protein-drink), optionally narrowed to a store or brand.
+  const kind = kindParam(params);
+  if (kind) {
+    const brands = store === 'all' ? null : new Set<string>(selection.brand !== 'all' ? [selection.brand] : brandsOfStoreType(store).map((b) => b.id));
+    const products = data.products.filter(
+      (p) => data.kinds.get(p.id) === kind && (!brands || p.stores.some((s) => brands.has(s))) && (!selection.recommendedOnly || data.endorsements.has(p.id)),
+    );
+    const name = getKind(kind).name;
+    const scoped = { ...selection, category: products[0]?.category ?? selection.category };
+    return {
+      selection: scoped, data, menu: name, options: [name], kind,
+      ranked: rankProducts(products, selection.goal),
+      query: (change: Partial<Selection> = {}, extra: Record<string, string> = {}) => toQuery(scoped, change, { kind, ...extra }),
+    };
+  }
   if (store === 'all') {
     return {
       selection, data, options: CATEGORIES, menu: selection.category, ranked: ranking(selection, data),

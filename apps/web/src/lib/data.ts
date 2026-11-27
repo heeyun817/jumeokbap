@@ -8,7 +8,9 @@ import {
   ProductFileSchema,
   brandsOfStoreType,
   groupEndorsements,
+  kindOf,
   rankProducts,
+  type KindId,
   type BrandId,
   type Product,
   type ProductEndorsement,
@@ -21,6 +23,8 @@ interface Catalog {
   byId: Map<string, Product>;
   endorsements: Map<string, ProductEndorsement[]>;
   countByBrand: Map<string, number>;
+  /** Each product's kind (프로틴 음료, 요거트...), worked out once when loading. */
+  kinds: Map<string, KindId>;
 }
 
 /** Walks up from the working directory to the repository's data/ folder. */
@@ -46,7 +50,8 @@ function load(): Catalog {
   );
   const countByBrand = new Map<string, number>();
   for (const p of products) for (const s of p.stores) countByBrand.set(s, (countByBrand.get(s) ?? 0) + 1);
-  return { products, byId: new Map(products.map((p) => [p.id, p])), endorsements, countByBrand };
+  const kinds = new Map(products.map((p) => [p.id, kindOf(p)]));
+  return { products, byId: new Map(products.map((p) => [p.id, p])), endorsements, countByBrand, kinds };
 }
 
 let cached: Catalog | undefined;
