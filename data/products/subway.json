@@ -7,6 +7,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 249,
@@ -37,6 +38,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 214,
@@ -67,6 +69,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 350,
@@ -98,6 +101,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 241,
@@ -129,6 +133,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 235,
@@ -159,6 +164,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 274,
@@ -190,6 +196,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 226,
@@ -221,6 +228,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 238,
@@ -252,6 +260,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 216,
@@ -283,6 +292,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 224,
@@ -313,6 +323,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 318,
@@ -343,6 +354,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 526,
@@ -373,6 +385,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 606,
@@ -403,6 +416,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 606,
@@ -434,6 +448,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 228,
@@ -465,6 +480,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 182,
@@ -495,6 +511,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 359,
@@ -556,6 +573,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 255,
@@ -617,6 +635,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 251,
@@ -647,6 +666,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 171,
@@ -707,6 +727,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 296,
@@ -738,6 +759,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 245,
@@ -768,6 +790,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 208,
@@ -798,6 +821,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 379,
@@ -828,6 +852,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 600,
@@ -859,6 +884,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 235,
@@ -890,6 +916,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 221,
@@ -950,6 +977,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 290,
@@ -981,6 +1009,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 246,
@@ -1011,6 +1040,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 94,
@@ -1041,6 +1071,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 374,
@@ -1102,6 +1133,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 209,
@@ -1132,6 +1164,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 378,
@@ -1162,6 +1195,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 181,
@@ -1222,6 +1256,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 314,
@@ -1252,6 +1287,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 299,
@@ -1283,6 +1319,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 237,
@@ -1344,6 +1381,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 213,
@@ -1375,6 +1413,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 164,
@@ -1406,6 +1445,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 235,
@@ -1436,6 +1476,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 520,
@@ -1467,6 +1508,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 238,
@@ -1497,6 +1539,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 319,
@@ -1557,6 +1600,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 198,
@@ -1587,6 +1631,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 356,
@@ -1648,6 +1693,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 215,
@@ -1679,6 +1725,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 205,
@@ -1709,6 +1756,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샐러드",
     "serving": {
       "label": "1개",
       "amount": 526,
@@ -1770,6 +1818,7 @@
     "stores": [
       "subway"
     ],
+    "foodType": "샌드위치",
     "serving": {
       "label": "1개",
       "amount": 235,
