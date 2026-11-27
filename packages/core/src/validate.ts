@@ -31,7 +31,7 @@ export function checkProduct(product: Product): Issue[] {
   if (n.satFat !== null && n.fat !== null && n.satFat > n.fat + 0.5) {
     add('satfat-over-fat', `포화지방 ${n.satFat}g이 지방 ${n.fat}g보다 많음`);
   }
-  if (serving.unit === 'g') {
+  if (serving.unit === 'g' && serving.amount !== undefined) {
     const macros = (n.carbs ?? 0) + (n.protein ?? 0) + (n.fat ?? 0);
     if (macros > serving.amount * 1.05) {
       add('macros-over-weight', `탄단지 합 ${macros.toFixed(1)}g이 중량 ${serving.amount}g보다 큼`);

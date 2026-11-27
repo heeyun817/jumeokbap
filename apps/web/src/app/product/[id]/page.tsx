@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { DAILY_VALUES, GOALS, describeProduct, formatNumber, getBrand, scoreProduct, type BrandId, type GoalId } from '@jumeokbap/core';
+import { DAILY_VALUES, GOALS, describeProduct, formatNumber, getBrand, scoreProduct, servingText, type BrandId, type GoalId } from '@jumeokbap/core';
 import { ProductImage } from '@/components/ProductImage';
 import { SiteHeader } from '@/components/SiteHeader';
 import { catalog } from '@/lib/data';
@@ -49,7 +49,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
             </small>
             <h1>{product.name}</h1>
             <p>
-              {[product.variant, `${product.serving.label} ${formatNumber(product.serving.amount)}${product.serving.unit}`].filter(Boolean).join('  ')}
+              {[product.variant, servingText(product.serving)].filter(Boolean).join('  ')}
               {product.price ? `  참고가 ${formatNumber(product.price)}원` : ''}
             </p>
           </div>
@@ -104,7 +104,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
           <section className="nutrition-label">
             <div className="between">
               <h2>영양정보</h2>
-              <small>{product.serving.label} {formatNumber(product.serving.amount)}{product.serving.unit} 기준</small>
+              <small>{servingText(product.serving)} 기준</small>
             </div>
             <table aria-label={`${product.serving.label} 기준 영양성분`}>
               <thead><tr><th scope="col">성분</th><th scope="col">함량</th><th scope="col">1일 기준치 대비</th></tr></thead>

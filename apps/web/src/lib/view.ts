@@ -4,6 +4,7 @@ import {
   STORE_TYPES,
   formatNumber,
   getBrand,
+  servingText,
   type BrandId,
   type GoalId,
   type NutrientKey,
@@ -48,16 +49,19 @@ export function scopeLabel(selection: Selection): string {
 }
 
 export const SOURCE_LABELS: Record<Product['source']['type'], string> = {
+  'brand-site': '브랜드 공식 홈페이지 메뉴',
   'mfds-nutrition-db': '식약처 식품영양성분DB',
   foodqr: '식약처 푸드QR (제품 포장 영양표시)',
   manual: '직접 입력',
 };
 
 export function conversionNote(product: Product): string {
-  const total = `${formatNumber(product.serving.amount)}${product.serving.unit}`;
-  if (product.source.type === 'mfds-nutrition-db') return `100${product.serving.unit}당 영양값을 총중량 ${total}으로 환산했어요.`;
-  if (product.source.type === 'foodqr') return `포장에 표시된 총 내용량 ${total} 기준 값이에요.`;
-  return `${product.serving.label} ${total} 기준 값이에요.`;
+  const { serving } = product;
+  const total = serving.amount === undefined ? '' : `${formatNumber(serving.amount)}${serving.unit}`;
+  if (product.source.type === 'mfds-nutrition-db' && total) return `100${serving.unit}당 영양값을 총중량 ${total}으로 환산했어요.`;
+  if (product.source.type === 'foodqr' && total) return `포장에 표시된 총 내용량 ${total} 기준 값이에요.`;
+  if (product.source.type === 'brand-site') return `브랜드가 공개한 ${servingText(serving)} 기준 값이에요.`;
+  return `${servingText(serving)} 기준 값이에요.`;
 }
 
 /** "한 팩의 열량 514kcal로 35/50점, 가장 크게 기여했어요." */

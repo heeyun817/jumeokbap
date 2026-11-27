@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CATEGORIES, GOALS, GOAL_COMPONENTS, METRICS, formatNumber, type Category, type GoalId } from '@jumeokbap/core';
+import { CATEGORIES, GOALS, GOAL_COMPONENTS, METRICS, formatNumber, servingText, type Category, type GoalId } from '@jumeokbap/core';
 import { SiteHeader } from '@/components/SiteHeader';
 import { catalog, ranking } from '@/lib/data';
 import type { SearchParams } from '@/lib/selection';
@@ -114,7 +114,7 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
                     <th scope="row">
                       <Link href={`/product/${product.id}?goal=${goal}`}>{product.name}</Link>
                       <small className="bio">
-                        {[brandName(product.stores[0]!), product.variant, `${product.serving.label} ${formatNumber(product.serving.amount)}${product.serving.unit}`]
+                        {[brandName(product.stores[0]!), product.variant, servingText(product.serving)]
                           .filter(Boolean)
                           .join('  ')}
                       </small>

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { formatNumber, type GoalId, type ProductEndorsement, type RankedProduct } from '@jumeokbap/core';
+import { servingText, type GoalId, type ProductEndorsement, type RankedProduct } from '@jumeokbap/core';
 import { EndorsementBadge } from './EndorsementBadge';
 import { ProductImage } from './ProductImage';
 import { GOAL_METRIC, brandName, nutrientText } from '@/lib/view';
@@ -30,7 +30,7 @@ export function ProductCard({ ranked, goal, tied, showRank, endorsements }: Prop
         <h3>{product.name}</h3>
         <small className="pack-size">
           {product.variant && <span>{product.variant} </span>}
-          {product.serving.label} {formatNumber(product.serving.amount)}{product.serving.unit}
+          {servingText(product.serving)}
         </small>
         <div className="card-foot">
           <span>{nutrientText(product, GOAL_METRIC[goal])}</span>

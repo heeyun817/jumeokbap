@@ -23,19 +23,33 @@ export type NutrientKey = keyof Nutrition;
 
 export const SERVING_UNITS = ['g', 'mL'] as const;
 
-export const ServingSchema = z.object({
-  /** What one serving is called on screen, such as 1개, 1잔, 1팩. */
-  label: z.string().min(1),
-  amount: z.number().positive(),
-  unit: z.enum(SERVING_UNITS),
-});
+export const ServingSchema = z
+  .object({
+    /** What one serving is called on screen, such as 1개, 1잔, 1팩. */
+    label: z.string().min(1),
+    /** Size of one serving. Brand sites often give a cup size but no weight for food. */
+    amount: z.number().positive().optional(),
+    unit: z.enum(SERVING_UNITS).optional(),
+  })
+  .refine((s) => (s.amount === undefined) === (s.unit === undefined), 'amount and unit go together');
 export type Serving = z.infer<typeof ServingSchema>;
 
-export const SOURCE_TYPES = ['mfds-nutrition-db', 'foodqr', 'manual'] as const;
+/** "1잔 355mL", or just "1개" when the size is unknown. */
+export function servingText(serving: Serving): string {
+  if (serving.amount === undefined) return serving.label;
+  const amount = Number.isInteger(serving.amount) ? serving.amount.toLocaleString('ko-KR') : String(serving.amount);
+  return `${serving.label} ${amount}${serving.unit}`;
+}
+
+/**
+ * Where the nutrition values come from. brand-site: the brand's own menu page, which lists
+ * the current menu with its photos (preferred over the public DB, which keeps old menus).
+ */
+export const SOURCE_TYPES = ['brand-site', 'mfds-nutrition-db', 'foodqr', 'manual'] as const;
 
 export const SourceSchema = z.object({
   type: z.enum(SOURCE_TYPES),
-  /** Identifier in the source: food code, barcode, or a note for manual entries. */
+  /** Identifier in the source: food code, barcode, the brand's product code, or a note. */
   ref: z.string().min(1),
   /**
    * When the values were last updated, YYYY-MM-DD: the source's own update date for
