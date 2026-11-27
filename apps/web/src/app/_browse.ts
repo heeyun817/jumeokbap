@@ -1,14 +1,16 @@
-import { CATEGORIES, brandsOfStoreType, getKind, rankProducts, type Product, type StoreType } from '@jumeokbap/core';
+import { CATEGORIES, KINDS, brandsOfStoreType, getKind, kindOf, rankProducts, type Product, type StoreType } from '@jumeokbap/core';
 import { catalog, ranking } from '@/lib/data';
 import { kindParam, parseSelection, toQuery, type SearchParams, type Selection } from '@/lib/selection';
 
-const menus: Record<StoreType, string[]> = {
+/** Menus for cafes and burger stores. Convenience stores sell too many kinds of goods for a
+ * fixed list, so their menu is the product kinds they actually have (프로틴 음료, 요거트...). */
+const menus: Record<Exclude<StoreType, 'convenience'>, string[]> = {
   cafe: ['음료', '음식'],
-  convenience: ['도시락', '삼각김밥', '김밥', '주먹밥', '핫바', '음료', '기타'],
   burger: ['버거', '사이드', '디저트', '음료', '랩'],
 };
 
 export function productMenu(product: Product, store: StoreType): string {
+  if (store === 'convenience') return getKind(kindOf(product)).name;
   if (product.category === '음료') return '음료';
   if (store === 'cafe') return '음식';
   if (store === 'burger') {
@@ -51,15 +53,23 @@ export function browse(params: SearchParams) {
     };
   }
 
-  const options = menus[store];
+  const brandsInStore = new Set(brandsOfStoreType(store).map((brand) => brand.id));
+  const inStore = (product: Product) => product.stores.some((brand) => brandsInStore.has(brand) && (selection.brand === 'all' || brand === selection.brand));
+  const menuOf = (product: Product) => (store === 'convenience' ? getKind(data.kinds.get(product.id)!).name : productMenu(product, store));
+  const options =
+    store === 'convenience'
+      ? (() => {
+          const present = new Set(data.products.filter(inStore).map(menuOf));
+          return KINDS.map((k) => k.name).filter((name) => present.has(name));
+        })()
+      : menus[store];
   const requested = Array.isArray(params.menu) ? params.menu[0] : params.menu;
   // Old shared links can specify a broad scoring category, such as convenience + 식사.
   const menu = requested && options.includes(requested) ? requested
-    : selection.categoryChosen ? selection.category : options[0]!;
-  const brands = new Set(brandsOfStoreType(store).map((brand) => brand.id));
+    : selection.categoryChosen ? selection.category : options[0] ?? selection.category;
   const products = data.products.filter((product) =>
-    product.stores.some((brand) => brands.has(brand) && (selection.brand === 'all' || brand === selection.brand)) &&
-    (options.includes(menu) ? productMenu(product, store) === menu : product.category === menu) &&
+    inStore(product) &&
+    (options.includes(menu) ? menuOf(product) === menu : product.category === menu) &&
     (!selection.recommendedOnly || data.endorsements.has(product.id)),
   );
   const scoringCategories = CATEGORIES.filter((category) => products.some((product) => product.category === category));
