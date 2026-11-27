@@ -26,12 +26,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748080000-0005",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-018e1abccd",
-    "name": "헤이즐넛 라떼",
+    "name": "헤이즐넛라떼",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -56,12 +56,42 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1671",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
+    }
+  },
+  {
+    "id": "mega-0255a909bc",
+    "name": "할메가커피",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "mega"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 284,
+      "protein": 1.9,
+      "sugar": 30.3,
+      "sodium": 24,
+      "satFat": 7.7,
+      "carbs": 48.8,
+      "fat": 8.8,
+      "transFat": 0,
+      "cholesterol": 0
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-1662",
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-03b2392b6f",
-    "name": "제로 복숭아 아이스티",
+    "name": "제로 복숭아아이스티",
     "category": "음료",
     "stores": [
       "mega"
@@ -85,7 +115,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-740000000-0118",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -173,7 +203,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748100000-0053",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -203,7 +233,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-747000000-0029",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -262,12 +292,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748080000-0077",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-0aa5d2a712",
-    "name": "골드망고 스무디",
+    "name": "골드망고스무디",
     "category": "음료",
     "stores": [
       "mega"
@@ -291,7 +321,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0790",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -325,7 +355,7 @@
   },
   {
     "id": "mega-0e44d06bf6",
-    "name": "쿠키 프라페",
+    "name": "쿠키프라페",
     "category": "음료",
     "stores": [
       "mega"
@@ -349,12 +379,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1271",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-0f00db7f3a",
-    "name": "큐브 라떼",
+    "name": "큐브라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -379,12 +409,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1639",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-0f35233c40",
-    "name": "흑당버블 라떼",
+    "name": "흑당버블라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -409,7 +439,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-1007",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -439,7 +469,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-752000000-0167",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -469,12 +499,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1638",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-1227e7c03c",
-    "name": "흑당 라떼",
+    "name": "흑당라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -499,12 +529,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0998",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-12fd5b7cc4",
-    "name": "바닐라 라떼",
+    "name": "바닐라라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -529,7 +559,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1399",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -588,12 +618,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-719000000-0142",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-158f571732",
-    "name": "바닐라 라떼",
+    "name": "바닐라라떼",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -618,7 +648,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1420",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -661,7 +691,7 @@
     "serving": {
       "label": "1잔",
       "amount": 591,
-      "unit": "g"
+      "unit": "mL"
     },
     "nutrition": {
       "kcal": 12,
@@ -669,15 +699,15 @@
       "sugar": 0,
       "sodium": 0,
       "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
+      "carbs": 1.3,
+      "fat": 0.2,
+      "transFat": 0,
+      "cholesterol": 0
     },
     "source": {
       "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0634",
-      "checkedAt": "2026-10-13"
+      "ref": "D220-748000000-1631",
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -711,7 +741,7 @@
   },
   {
     "id": "mega-1b7362cd92",
-    "name": "녹차 라떼",
+    "name": "녹차라떼",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -736,12 +766,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723010000-0032",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-1e3d0016c4",
-    "name": "헤이즐넛 아메리카노",
+    "name": "헤이즐넛아메리카노",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -766,7 +796,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748080000-0110",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -800,7 +830,7 @@
   },
   {
     "id": "mega-1f9f34e3f5",
-    "name": "콜드브루 디카페인 라떼",
+    "name": "콜드브루디카페인라떼",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -809,7 +839,7 @@
     "serving": {
       "label": "1잔",
       "amount": 591,
-      "unit": "g"
+      "unit": "mL"
     },
     "nutrition": {
       "kcal": 154,
@@ -817,15 +847,15 @@
       "sugar": 0,
       "sodium": 53,
       "satFat": 3.8,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
+      "carbs": 16.3,
+      "fat": 6,
+      "transFat": 0.2,
+      "cholesterol": 25
     },
     "source": {
       "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0621",
-      "checkedAt": "2026-10-13"
+      "ref": "D220-748000000-1320",
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -885,7 +915,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-719000000-0141",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -915,12 +945,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748130000-0029",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-225a513d56",
-    "name": "토피넛 라떼",
+    "name": "토피넛라떼",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -945,12 +975,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0967",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-2615046f8f",
-    "name": "로얄 밀크티 라떼",
+    "name": "로얄밀크티라떼",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -975,12 +1005,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0111",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-2967e6b41e",
-    "name": "플레인 퐁크러쉬",
+    "name": "플레인퐁크러쉬",
     "category": "음료",
     "stores": [
       "mega"
@@ -1004,7 +1034,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1323",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -1122,7 +1152,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-740000000-0083",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -1243,38 +1273,8 @@
     }
   },
   {
-    "id": "mega-35166b971c",
-    "name": "디카페인 콜드브루 라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 154,
-      "protein": 8.6,
-      "sugar": 0,
-      "sodium": 53,
-      "satFat": 3.8,
-      "carbs": 16.3,
-      "fat": 6,
-      "transFat": 0.2,
-      "cholesterol": 25
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1320",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-36ac4eba94",
-    "name": "흑당 버블 밀크티 라떼",
+    "name": "흑당버블밀크티라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -1299,7 +1299,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-1006",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -1358,7 +1358,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-724000000-0046",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -1388,7 +1388,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0933",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -1422,7 +1422,7 @@
   },
   {
     "id": "mega-382fd45c0c",
-    "name": "콜드브루 디카페인 라떼",
+    "name": "콜드브루디카페인라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -1431,7 +1431,7 @@
     "serving": {
       "label": "1잔",
       "amount": 591,
-      "unit": "g"
+      "unit": "mL"
     },
     "nutrition": {
       "kcal": 142,
@@ -1439,15 +1439,15 @@
       "sugar": 0,
       "sodium": 47,
       "satFat": 4,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
+      "carbs": 13.2,
+      "fat": 6.3,
+      "transFat": 0.2,
+      "cholesterol": 24
     },
     "source": {
       "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0620",
-      "checkedAt": "2026-10-13"
+      "ref": "D220-748000000-1316",
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -1535,7 +1535,36 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-746000000-0061",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
+    }
+  },
+  {
+    "id": "mega-40627c633e",
+    "name": "왕메가아이스티",
+    "category": "음료",
+    "stores": [
+      "mega"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 960,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 470,
+      "protein": 0.4,
+      "sugar": 96.7,
+      "sodium": 115,
+      "satFat": 0,
+      "carbs": 118.2,
+      "fat": 0.1,
+      "transFat": 0,
+      "cholesterol": 0
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-740000000-0115",
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -1622,7 +1651,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1247",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -1743,36 +1772,6 @@
     }
   },
   {
-    "id": "mega-49f1525df3",
-    "name": "디카페인 콜드브루",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 0.6,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 1.4,
-      "fat": 0.2,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1329",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-4ad2152b62",
     "name": "유자차",
     "variant": "HOT",
@@ -1799,7 +1798,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-745000000-0060",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -1829,7 +1828,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-747000000-0032",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -1922,7 +1921,7 @@
   },
   {
     "id": "mega-4e9b901a14",
-    "name": "헤이즐넛 라떼",
+    "name": "헤이즐넛라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -1947,7 +1946,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1666",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -1977,12 +1976,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-745000000-0059",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-50fa5634f8",
-    "name": "바닐라 아메리카노",
+    "name": "바닐라아메리카노",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -2007,7 +2006,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748080000-0022",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2037,7 +2036,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-746000000-0064",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2125,7 +2124,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-752000000-0166",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2155,7 +2154,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-721000000-0033",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2243,12 +2242,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748100000-0040",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-5f075484d4",
-    "name": "망고 요거트 스무디",
+    "name": "망고요거트스무디",
     "category": "음료",
     "stores": [
       "mega"
@@ -2272,7 +2271,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0945",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2302,7 +2301,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-752000000-0155",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2336,7 +2335,7 @@
   },
   {
     "id": "mega-680eec09cb",
-    "name": "연유 라떼",
+    "name": "연유라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -2361,7 +2360,37 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1524",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
+    }
+  },
+  {
+    "id": "mega-6978b124e6",
+    "name": "왕할메가커피",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "mega"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 960,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 470,
+      "protein": 3.1,
+      "sugar": 48.5,
+      "sodium": 38,
+      "satFat": 12.3,
+      "carbs": 81.2,
+      "fat": 14.6,
+      "transFat": 0,
+      "cholesterol": 0
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-1534",
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2453,7 +2482,7 @@
   },
   {
     "id": "mega-6fae74e0e5",
-    "name": "로얄 밀크티 라떼",
+    "name": "로얄밀크티라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -2478,12 +2507,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0110",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-71ad39b135",
-    "name": "초코허니 퐁크러쉬",
+    "name": "초코허니퐁크러쉬",
     "category": "음료",
     "stores": [
       "mega"
@@ -2507,7 +2536,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1206",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2537,12 +2566,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-721000000-0031",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-76c2bd57f4",
-    "name": "자몽 에이드",
+    "name": "자몽에이드",
     "category": "음료",
     "stores": [
       "mega"
@@ -2566,7 +2595,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-742000000-0082",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2596,7 +2625,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-752000000-0152",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2629,36 +2658,6 @@
     }
   },
   {
-    "id": "mega-77b7f2e5ba",
-    "name": "콜드브루",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 12,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 1.3,
-      "fat": 0.2,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1631",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
     "id": "mega-7c412f3c9c",
     "name": "라임 모히또",
     "category": "음료",
@@ -2684,12 +2683,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-718000000-0001",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-7cb4abc491",
-    "name": "민트 프라페",
+    "name": "민트프라페",
     "category": "음료",
     "stores": [
       "mega"
@@ -2713,37 +2712,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0994",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-7ce6c4a25c",
-    "name": "디카페인 콜드브루 라떼",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 142,
-      "protein": 7.9,
-      "sugar": 0,
-      "sodium": 47,
-      "satFat": 4,
-      "carbs": 13.2,
-      "fat": 6.3,
-      "transFat": 0.2,
-      "cholesterol": 24
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1316",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2836,7 +2805,7 @@
   },
   {
     "id": "mega-827da777d9",
-    "name": "카페 모카",
+    "name": "카페모카",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -2861,7 +2830,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748120000-0020",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -2895,7 +2864,7 @@
   },
   {
     "id": "mega-8531361555",
-    "name": "카페 모카",
+    "name": "카페모카",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -2920,7 +2889,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748120000-0030",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3013,7 +2982,7 @@
   },
   {
     "id": "mega-86cfb7288a",
-    "name": "딸기 요거트 스무디",
+    "name": "딸기요거트스무디",
     "category": "음료",
     "stores": [
       "mega"
@@ -3037,7 +3006,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0858",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3067,12 +3036,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-724000000-0049",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-88578f3005",
-    "name": "플레인 요거트 스무디",
+    "name": "플레인요거트스무디",
     "category": "음료",
     "stores": [
       "mega"
@@ -3096,12 +3065,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1319",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-8d8bdd217f",
-    "name": "흑당 밀크티 라떼",
+    "name": "흑당밀크티라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -3126,12 +3095,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-1001",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-91d273f586",
-    "name": "고구마 라떼",
+    "name": "고구마라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -3156,7 +3125,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0612",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3190,7 +3159,7 @@
   },
   {
     "id": "mega-9280c06c7b",
-    "name": "딸기 퐁크러쉬",
+    "name": "딸기퐁크러쉬",
     "category": "음료",
     "stores": [
       "mega"
@@ -3214,7 +3183,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0874",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3286,7 +3255,7 @@
     "serving": {
       "label": "1잔",
       "amount": 591,
-      "unit": "g"
+      "unit": "mL"
     },
     "nutrition": {
       "kcal": 6,
@@ -3294,20 +3263,20 @@
       "sugar": 0,
       "sodium": 0,
       "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
+      "carbs": 0.5,
+      "fat": 0.2,
+      "transFat": 0,
+      "cholesterol": 0
     },
     "source": {
       "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0633",
-      "checkedAt": "2026-10-13"
+      "ref": "D220-748000000-1616",
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-980f23d37d",
-    "name": "헤이즐넛 아메리카노",
+    "name": "헤이즐넛아메리카노",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -3332,7 +3301,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748080000-0111",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3346,7 +3315,7 @@
     "serving": {
       "label": "1잔",
       "amount": 591,
-      "unit": "g"
+      "unit": "mL"
     },
     "nutrition": {
       "kcal": 6,
@@ -3354,15 +3323,15 @@
       "sugar": 0,
       "sodium": 0,
       "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
+      "carbs": 0.8,
+      "fat": 0.3,
+      "transFat": 0,
+      "cholesterol": 0
     },
     "source": {
       "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0618",
-      "checkedAt": "2026-10-13"
+      "ref": "D220-748000000-1322",
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3396,7 +3365,7 @@
   },
   {
     "id": "mega-9a7d34ad85",
-    "name": "카페 라떼",
+    "name": "카페라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -3421,7 +3390,37 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748110000-0070",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
+    }
+  },
+  {
+    "id": "mega-9a973cb13a",
+    "name": "메가리카노",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "mega"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 960,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 19,
+      "protein": 1.5,
+      "sugar": 0,
+      "sodium": 0,
+      "satFat": 0,
+      "carbs": 2.1,
+      "fat": 0.3,
+      "transFat": 0,
+      "cholesterol": 0
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-1364",
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3486,7 +3485,7 @@
   },
   {
     "id": "mega-a01b627aad",
-    "name": "커피 프라페",
+    "name": "커피프라페",
     "category": "음료",
     "stores": [
       "mega"
@@ -3510,7 +3509,37 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1232",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
+    }
+  },
+  {
+    "id": "mega-a16ccc08ac",
+    "name": "할메가미숫커피",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "mega"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 414,
+      "protein": 6.4,
+      "sugar": 45.4,
+      "sodium": 18,
+      "satFat": 7.7,
+      "carbs": 71.7,
+      "fat": 11.2,
+      "transFat": 0,
+      "cholesterol": 0
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-748000000-1661",
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3540,7 +3569,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748080000-0004",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3574,7 +3603,7 @@
   },
   {
     "id": "mega-a36879fe86",
-    "name": "오레오 초코 라떼",
+    "name": "오레오초코라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -3599,7 +3628,36 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0851",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
+    }
+  },
+  {
+    "id": "mega-a5e2c82cc2",
+    "name": "메가에이드",
+    "category": "음료",
+    "stores": [
+      "mega"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 710,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 291,
+      "protein": 0.3,
+      "sugar": 53.9,
+      "sodium": 7,
+      "satFat": 0,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D220-742000000-0032",
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3633,7 +3691,7 @@
   },
   {
     "id": "mega-a8a653a92d",
-    "name": "리얼초코 프라페",
+    "name": "리얼초코프라페",
     "category": "음료",
     "stores": [
       "mega"
@@ -3657,7 +3715,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0922",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3691,7 +3749,7 @@
   },
   {
     "id": "mega-aa09340c35",
-    "name": "녹차 프라페",
+    "name": "녹차프라페",
     "category": "음료",
     "stores": [
       "mega"
@@ -3715,7 +3773,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0830",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3745,7 +3803,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1636",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3779,7 +3837,7 @@
   },
   {
     "id": "mega-ae14fddeb4",
-    "name": "바닐라 아메리카노",
+    "name": "바닐라아메리카노",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -3804,7 +3862,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748080000-0021",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3864,7 +3922,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748080000-0047",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3899,7 +3957,7 @@
   },
   {
     "id": "mega-b451661186",
-    "name": "연유 라떼",
+    "name": "연유라떼",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -3924,7 +3982,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1526",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -3983,7 +4041,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1518",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -4013,7 +4071,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-753000000-0081",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -4047,7 +4105,7 @@
   },
   {
     "id": "mega-bd8bce551f",
-    "name": "곡물 라떼",
+    "name": "곡물라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -4072,7 +4130,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0628",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -4195,7 +4253,7 @@
   },
   {
     "id": "mega-c504030b88",
-    "name": "바나나 퐁크러쉬",
+    "name": "바나나퐁크러쉬",
     "category": "음료",
     "stores": [
       "mega"
@@ -4219,7 +4277,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-1022",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -4277,12 +4335,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-716000000-0205",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-ca2294bbf8",
-    "name": "블루레몬 에이드",
+    "name": "블루레몬에이드",
     "category": "음료",
     "stores": [
       "mega"
@@ -4306,42 +4364,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-742000000-0039",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-ce0273c9e1",
-    "name": "디카페인 콜드브루",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 6,
-      "protein": 0.5,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 0.8,
-      "fat": 0.3,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1322",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-d0596e26a8",
-    "name": "곡물 라떼",
+    "name": "곡물라떼",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -4366,37 +4394,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0630",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "mega-d17b3b7a09",
-    "name": "콜드브루",
-    "variant": "ICED",
-    "category": "음료",
-    "stores": [
-      "mega"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 6,
-      "protein": 0.8,
-      "sugar": 0,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 0.5,
-      "fat": 0.2,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1616",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -4484,7 +4482,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0970",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -4547,7 +4545,7 @@
   },
   {
     "id": "mega-d7e80d51bf",
-    "name": "라이트 바닐라 아몬드 라떼",
+    "name": "라이트 바닐라 아몬드라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -4572,12 +4570,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1350",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-d9c67f5c3b",
-    "name": "딸기 바나나 주스",
+    "name": "딸기바나나주스",
     "category": "음료",
     "stores": [
       "mega"
@@ -4601,7 +4599,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-716042200-0001",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -4635,7 +4633,7 @@
   },
   {
     "id": "mega-db83df67e9",
-    "name": "고구마 라떼",
+    "name": "고구마라떼",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -4660,7 +4658,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723000000-0617",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -4812,7 +4810,7 @@
   },
   {
     "id": "mega-df14303d0c",
-    "name": "딸기쿠키 프라페",
+    "name": "딸기쿠키프라페",
     "category": "음료",
     "stores": [
       "mega"
@@ -4836,7 +4834,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-737000000-0885",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -4870,7 +4868,7 @@
   },
   {
     "id": "mega-e02146508a",
-    "name": "청포도 에이드",
+    "name": "청포도에이드",
     "category": "음료",
     "stores": [
       "mega"
@@ -4894,7 +4892,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-742000000-0094",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -4937,7 +4935,7 @@
     "serving": {
       "label": "1잔",
       "amount": 591,
-      "unit": "g"
+      "unit": "mL"
     },
     "nutrition": {
       "kcal": 12,
@@ -4945,20 +4943,20 @@
       "sugar": 0,
       "sodium": 0,
       "satFat": 0,
-      "carbs": null,
-      "fat": null,
-      "transFat": null,
-      "cholesterol": null
+      "carbs": 1.4,
+      "fat": 0.2,
+      "transFat": 0,
+      "cholesterol": 0
     },
     "source": {
       "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-0619",
-      "checkedAt": "2026-10-13"
+      "ref": "D220-748000000-1329",
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-e351769367",
-    "name": "레몬 에이드",
+    "name": "레몬에이드",
     "category": "음료",
     "stores": [
       "mega"
@@ -4982,7 +4980,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-742000000-0024",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -5070,7 +5068,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748000000-1508",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -5100,7 +5098,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-753000000-0085",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -5221,7 +5219,7 @@
   },
   {
     "id": "mega-f4d9bbc2d3",
-    "name": "녹차 라떼",
+    "name": "녹차라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -5246,12 +5244,12 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-723010000-0025",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
     "id": "mega-f65cf0d791",
-    "name": "카페 라떼",
+    "name": "카페라떼",
     "variant": "HOT",
     "category": "음료",
     "stores": [
@@ -5276,7 +5274,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748110000-0096",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   },
   {
@@ -5394,7 +5392,7 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "D220-748130000-0015",
-      "checkedAt": "2026-10-13"
+      "checkedAt": "2026-11-25"
     }
   }
 ]
