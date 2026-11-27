@@ -62,3 +62,24 @@ describe('kindOf for convenience-store goods', () => {
     expect(kindOf(goods('스모크스트링치즈', '간식', '치즈'))).toBe('cheese');
   });
 });
+
+describe('kindOf corner cases from store names', () => {
+  const goods = (name: string, category: '식사' | '간식' | '음료', foodType?: string) =>
+    makeProduct({ name, category, stores: ['cu'], ...(foodType ? { foodType } : {}), nutrition: { kcal: 300, protein: 12 } });
+
+  it('does not take 소바 for a bar, 스파이시 for a pie, or 팝콘 for ice cream', () => {
+    expect(kindOf(goods('메밀소바', '간식', '건면'))).not.toBe('protein-bar');
+    expect(kindOf(goods('감자칩핫앤스파이시', '간식', '스낵과자'))).toBe('snack');
+    expect(kindOf(goods('카라멜치즈팝콘', '간식', '강냉이/팝콘'))).toBe('snack');
+  });
+
+  it('keeps yogurt-flavored sweets and egg snacks out of yogurt and eggs', () => {
+    expect(kindOf(goods('요거트향츄잉캔디', '간식', '사탕'))).toBe('snack');
+    expect(kindOf(goods('계란과자', '간식', '일반과자'))).toBe('snack');
+  });
+
+  it('puts hot bars and sausages in their own kind', () => {
+    expect(kindOf(goods('핫바오리지널', '간식', '어묵'))).toBe('sausage');
+    expect(kindOf(goods('맥스봉청양후랑크바', '간식', '소시지'))).toBe('sausage');
+  });
+});
