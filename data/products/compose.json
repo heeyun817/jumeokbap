@@ -1,5 +1,36 @@
 [
   {
+    "id": "compose-01557e5307",
+    "name": "꿀아메리카노",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 191.64,
+      "protein": 0.83,
+      "sugar": 42,
+      "sodium": 12.32,
+      "satFat": 0.06,
+      "carbs": 49.95,
+      "fat": 0.06,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/810/303/78c7a2869fd0f1ed3eef345d8290c22e.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303810",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
     "id": "compose-018e1abccd",
     "name": "헤이즐넛라떼",
     "variant": "HOT",
@@ -13,21 +44,139 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 260,
-      "protein": 7.5,
-      "sugar": 29.7,
-      "sodium": 142,
-      "satFat": 6.8,
-      "carbs": 32.7,
-      "fat": 10,
+      "kcal": 251.22,
+      "protein": 8.6,
+      "sugar": 19.2,
+      "sodium": 133.43,
+      "satFat": 6.58,
+      "carbs": 35.6,
+      "fat": 10.08,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/770/303/809ea2c9212f1e30d3581ce640dd1fa2.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1192",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303770",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-02b91b237d",
+    "name": "고구마 빵",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 295,
+      "protein": 2,
+      "sugar": 13,
+      "sodium": 406,
+      "satFat": 2.9,
+      "carbs": 50,
+      "fat": 10,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/102/304/b17a42626cef35c4aea1b6427fd5df1c.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304102",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-034f72ec8f",
+    "name": "PB&amp;J 와플",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 768,
+      "protein": 15,
+      "sugar": 34,
+      "sodium": 691,
+      "satFat": 15,
+      "carbs": 99,
+      "fat": 34,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/164/344/fcfc469ce1ba6e7450ab3e7dae4d2e3e.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:344164",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-0593a3ad13",
+    "name": "매실차",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 242.26,
+      "protein": 0.31,
+      "sugar": 44.18,
+      "sodium": 26.05,
+      "satFat": 0.01,
+      "carbs": 59.84,
+      "fat": 0.18,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/042/304/36de6d68bc4936f532a9129e485e8259.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304042",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-0907b71aa8",
+    "name": "커피 클라우드 라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 414,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 253,
+      "protein": 5,
+      "sugar": 22,
+      "sodium": 99,
+      "satFat": 14,
+      "carbs": 25,
+      "fat": 16,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/156/344/8cee2bb8ff7835f47dd0c6c06ac4928f.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:344156",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -44,51 +193,299 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 18,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 6,
-      "satFat": 0,
-      "carbs": 3,
-      "fat": 0,
+      "kcal": 11.64,
+      "protein": 0.83,
+      "sugar": null,
+      "sodium": 6.32,
+      "satFat": 0.06,
+      "carbs": 1.95,
+      "fat": 0.06,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/751/303/11f9e8bb0340c8505d8c3b655530d346.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748080000-0003",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303751",
+      "checkedAt": "2026-11-27"
     }
   },
   {
-    "id": "compose-0d2b237d68",
-    "name": "빅포즈 아메리카노",
+    "id": "compose-0b4d441441",
+    "name": "자몽허니블랙티",
+    "variant": "HOT",
     "category": "음료",
     "stores": [
       "compose"
     ],
     "serving": {
       "label": "1잔",
-      "amount": 946,
+      "amount": 591,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 28,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 19,
+      "kcal": 270.17,
+      "protein": 0.3,
+      "sugar": 62.55,
+      "sodium": 27.11,
       "satFat": 0,
-      "carbs": 6,
-      "fat": 0,
+      "carbs": 64.27,
+      "fat": 0.93,
       "transFat": null,
       "cholesterol": null
     },
-    "image": "https://composecoffee.com/files/attach/images/272857/758/303/1b658f544bbf84ebaf674a7aeff0eb85.jpg",
+    "image": "https://composecoffee.com/files/attach/images/272857/024/304/7ec81d501ec0470b77efd2d4a773b10f.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748080000-0001",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:304024",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-0cf0ca1642",
+    "name": "너티크림라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 414,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 298.45,
+      "protein": 8.51,
+      "sugar": 23.23,
+      "sodium": 169.4,
+      "satFat": 11.95,
+      "carbs": 29.24,
+      "fat": 17.9,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/796/303/2b5f5cf8f24355c6dc3c31236b8e0b5b.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303796",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-0e637a96c7",
+    "name": "요거폼 포도자스민 티브리즈",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 320.3,
+      "protein": 4.1,
+      "sugar": 50.2,
+      "sodium": 266.5,
+      "satFat": 7.2,
+      "carbs": 57.7,
+      "fat": 9.5,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/211/334/cb5bf9920a3b8b7e65c032d82b01db6b.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:334211",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-0f35233c40",
+    "name": "흑당 버블 라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 392.8,
+      "protein": 7.5,
+      "sugar": 49.6,
+      "sodium": 139.5,
+      "satFat": 6.5,
+      "carbs": 66.95,
+      "fat": 10,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/990/312/38e296eed37a0537fe4cf96bc5a9aed8.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:312990",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-0f6933059c",
+    "name": "히비스커스",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 4.77,
+      "protein": 0.11,
+      "sugar": 0.05,
+      "sodium": 0.04,
+      "satFat": 0,
+      "carbs": 1.02,
+      "fat": 0.03,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/988/303/f8aee50b3900c55b0296f27ffccbb64d.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303988",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-0fa243b150",
+    "name": "페퍼민트",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 4.98,
+      "protein": 0.18,
+      "sugar": 0.05,
+      "sodium": 3.6,
+      "satFat": 0.01,
+      "carbs": 0.96,
+      "fat": 0.05,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/980/303/f2e231004c6b08bd375a5e48e6e4b14c.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303980",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-1060505c60",
+    "name": "청귤생강차",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 191.17,
+      "protein": 0.09,
+      "sugar": 45.78,
+      "sodium": 8.66,
+      "satFat": 0.07,
+      "carbs": 47.48,
+      "fat": 0.1,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/048/304/7a04791ce60b7b48aca0c1550f6b9956.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304048",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-11d8008a0e",
+    "name": "콜드브루라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 199.74,
+      "protein": 8.8,
+      "sugar": 13,
+      "sodium": 130,
+      "satFat": 6.76,
+      "carbs": 16,
+      "fat": 10.4,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/830/303/87c00e603ece008292067b4aec2740f8.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303830",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-1227e7c03c",
+    "name": "흑당 라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 315,
+      "protein": 7.5,
+      "sugar": 46.5,
+      "sodium": 132.5,
+      "satFat": 6.5,
+      "carbs": 47.5,
+      "fat": 10,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/898/303/136c551f61c654f3f21231b944e0e3dd.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303898",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -105,21 +502,21 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 201,
-      "protein": 5.1,
-      "sugar": 25.5,
-      "sodium": 100,
-      "satFat": 4.6,
-      "carbs": 28.5,
-      "fat": 6.8,
+      "kcal": 198.42,
+      "protein": 6.2,
+      "sugar": 15.2,
+      "sodium": 93.43,
+      "satFat": 4.5,
+      "carbs": 30.8,
+      "fat": 6.88,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/768/303/05097606453a6d12a08b1074d140b5a0.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723050000-0001",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303768",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -135,21 +532,82 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 236,
-      "protein": 0,
-      "sugar": 40,
-      "sodium": 0,
-      "satFat": 0,
-      "carbs": 58,
-      "fat": 0,
+      "kcal": 189,
+      "protein": 1,
+      "sugar": 37,
+      "sodium": 35,
+      "satFat": null,
+      "carbs": 46,
+      "fat": null,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/928/303/ff0e5c85a0b13ebfd4bc9db6f3d85a6e.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-716000000-0187",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303928",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-14c77ffeff",
+    "name": "디카페인 헤이즐넛라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 195.54,
+      "protein": 5.81,
+      "sugar": 15.2,
+      "sodium": 97.84,
+      "satFat": 4.5,
+      "carbs": 32.07,
+      "fat": 6.88,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/860/303/e993c2285fe3e74cc047defe732bb332.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303860",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-15035e0411",
+    "name": "팥절미 밀크쉐이크",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 821.28,
+      "protein": 7.97,
+      "sugar": 96.49,
+      "sodium": 372.88,
+      "satFat": 17.57,
+      "carbs": 118.66,
+      "fat": 22.7,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/944/303/f4783bd71143a5a4d64be54ed2f3dc13.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303944",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -166,21 +624,52 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 260,
-      "protein": 7.5,
-      "sugar": 29.5,
-      "sodium": 142,
-      "satFat": 6.8,
-      "carbs": 32.6,
-      "fat": 10,
+      "kcal": 254.42,
+      "protein": 8.6,
+      "sugar": 19.2,
+      "sodium": 133.43,
+      "satFat": 6.58,
+      "carbs": 34.8,
+      "fat": 10.08,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/766/303/40868eb1535e59d5edfba7ad600969f4.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723050000-0002",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303766",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-1606d8a355",
+    "name": "빅포즈 아이스티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 285,
+      "protein": null,
+      "sugar": 66.75,
+      "sodium": null,
+      "satFat": null,
+      "carbs": 71.25,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/006/304/429a81d51af97eb9c352c128c0ca6f5e.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304006",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -197,21 +686,172 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 556,
-      "protein": 4.8,
-      "sugar": 79.3,
-      "sodium": 154,
-      "satFat": 11.2,
-      "carbs": 103,
-      "fat": 13.6,
+      "kcal": 443.35,
+      "protein": 5.1,
+      "sugar": 66.75,
+      "sodium": 124.25,
+      "satFat": 11.06,
+      "carbs": 73.3,
+      "fat": 14.2,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/906/303/de62e3af44003604e6cfb1ed595dc5e7.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0583",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303906",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-17a08dbb8a",
+    "name": "명란 소프트 바게트",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 350,
+      "protein": 8.8,
+      "sugar": 6.3,
+      "sodium": 604.4,
+      "satFat": 4.3,
+      "carbs": 49.1,
+      "fat": 13.2,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/195/334/4e8fe63253aebcfb09e3bf9f348766a4.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:334195",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-1b43188cfd",
+    "name": "바닐라크림라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 414,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 343.43,
+      "protein": 6.87,
+      "sugar": 38.23,
+      "sodium": 226.21,
+      "satFat": 14.53,
+      "carbs": 42.86,
+      "fat": 17.31,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/794/303/f550b623783ae614ced39596888077e7.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303794",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-1ba23499c7",
+    "name": "빅포즈 아샷추",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 296.64,
+      "protein": 0.83,
+      "sugar": 66.75,
+      "sodium": 6.32,
+      "satFat": 0.06,
+      "carbs": 73.2,
+      "fat": 0.06,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/800/303/90a5b19650bd978c47fd7bcce793c17c.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303800",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-1bccf08926",
+    "name": "그레인 바나나 주스",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 328.4,
+      "protein": 3.2,
+      "sugar": 41.4,
+      "sodium": 157.2,
+      "satFat": 4,
+      "carbs": 67.2,
+      "fat": 5.2,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/940/303/67a1c40f4baa7e47866e66197190e0b1.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303940",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-1c0a8e07ed",
+    "name": "매실차",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 242.26,
+      "protein": 0.31,
+      "sugar": 44.18,
+      "sodium": 26.05,
+      "satFat": 0.01,
+      "carbs": 59.84,
+      "fat": 0.18,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/040/304/e48c06f669d174fb088f09feb74885ef.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304040",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -228,21 +868,21 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 366,
-      "protein": 7.9,
-      "sugar": 35.8,
-      "sodium": 160,
-      "satFat": 15,
-      "carbs": 49.2,
-      "fat": 18.1,
+      "kcal": 512,
+      "protein": 9.55,
+      "sugar": 58.4,
+      "sodium": 190.25,
+      "satFat": 16.12,
+      "carbs": 67.8,
+      "fat": 22.17,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/880/303/3f9ccf73ceea290fca94da08967d165c.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0580",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303880",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -258,11 +898,11 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 544,
+      "kcal": 546,
       "protein": 4.2,
       "sugar": 98.2,
-      "sodium": 124,
-      "satFat": 3.8,
+      "sodium": 126,
+      "satFat": 3.64,
       "carbs": 119,
       "fat": 5.6,
       "transFat": null,
@@ -270,9 +910,132 @@
     },
     "image": "https://composecoffee.com/files/attach/images/272857/968/303/c5414f13d33172da20c1dc5492c1ef51.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0774",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303968",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-1da27069d8",
+    "name": "토피넛카페라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 385,
+      "protein": 9,
+      "sugar": 40,
+      "sodium": 246,
+      "satFat": 14,
+      "carbs": 43,
+      "fat": 19,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/344/350/a534e45f4e566ddee787a25df9a3a4ad.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:350344",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-1e0b958760",
+    "name": "허니유자티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 272.18,
+      "protein": 0.04,
+      "sugar": 49.05,
+      "sodium": 62.08,
+      "satFat": 0.01,
+      "carbs": 67.48,
+      "fat": 0.01,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/030/304/76551aea3b6b4f76c7f95cf43975d2f6.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304030",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-1e3904b1ea",
+    "name": "초코 카라멜 소프트",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 296,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 341,
+      "protein": 5,
+      "sugar": 38,
+      "sodium": 111,
+      "satFat": 9,
+      "carbs": 44,
+      "fat": 16,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/972/349/fa61638ed63cdb2b0bd5da6f8182a306.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:349972",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-1f369c44ba",
+    "name": "딸기 자스민 밀크 티브리즈",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 204.2,
+      "protein": 2.3,
+      "sugar": 33.1,
+      "sodium": 94.9,
+      "satFat": 4,
+      "carbs": 31.4,
+      "fat": 5,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/209/334/837977c6d9abdaa01ba5b99f6f2c6c9a.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:334209",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -288,21 +1051,21 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 573,
-      "protein": 7.7,
-      "sugar": 55.6,
-      "sodium": 189,
-      "satFat": 17,
-      "carbs": 73.4,
-      "fat": 24.9,
+      "kcal": 616.3,
+      "protein": 8.15,
+      "sugar": 70.8,
+      "sodium": 188,
+      "satFat": 13.2,
+      "carbs": 81.15,
+      "fat": 28.2,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/956/303/1d423b409e9b78d47adc8daec4cc4e54.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0773",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303956",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -319,21 +1082,21 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 390,
-      "protein": 8.7,
-      "sugar": 38.9,
-      "sodium": 171,
-      "satFat": 15.7,
-      "carbs": 52.8,
-      "fat": 19.1,
+      "kcal": 580,
+      "protein": 11.35,
+      "sugar": 66.7,
+      "sodium": 220.25,
+      "satFat": 18.02,
+      "carbs": 76.4,
+      "fat": 24.97,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/878/303/7c97e7cc45b56f8692e4ebe5364925d6.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0581",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303878",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -350,26 +1113,149 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 189,
-      "protein": 7.5,
-      "sugar": 12.9,
-      "sodium": 130,
-      "satFat": 6.8,
-      "carbs": 16,
-      "fat": 10,
+      "kcal": 194.32,
+      "protein": 8.61,
+      "sugar": 13.24,
+      "sodium": 133.51,
+      "satFat": 6.58,
+      "carbs": 16.04,
+      "fat": 10.08,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/764/303/715813229ab1bb459bfd51fa26ee52c0.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748130000-0001",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303764",
+      "checkedAt": "2026-11-27"
     }
   },
   {
-    "id": "compose-29661e9442",
-    "name": "디카페인라떼",
+    "id": "compose-225a513d56",
+    "name": "토피넛라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 391,
+      "protein": 9,
+      "sugar": 41,
+      "sodium": 252,
+      "satFat": 15,
+      "carbs": 42,
+      "fat": 20,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/338/350/5deee059e29721dc85e8ed3d418b2416.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:350338",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-23b5321efe",
+    "name": "치즈 딥라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 454,
+      "protein": 10,
+      "sugar": 49,
+      "sodium": 486,
+      "satFat": 17,
+      "carbs": 61,
+      "fat": 21,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/148/344/825b14d09bfaf382c031c65a0d073e29.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:344148",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-255574c2ea",
+    "name": "빅포즈 디카페인 아메리카노",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 23.76,
+      "protein": 1.06,
+      "sugar": null,
+      "sodium": 19.27,
+      "satFat": 0.12,
+      "carbs": 4.61,
+      "fat": 0.12,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/846/303/7cd7ca9f088a31fcd2d8b335b9f3024c.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303846",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-25d19a48a3",
+    "name": "헨젤과 프레첼",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 443.8,
+      "protein": 4.14,
+      "sugar": 47.88,
+      "sodium": 370.4,
+      "satFat": 5,
+      "carbs": 82.36,
+      "fat": 11.01,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/000/304/ea65299bdc50507d71217544531968b6.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304000",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-277cbdebd1",
+    "name": "디카페인 돌체라떼",
     "variant": "ICED",
     "category": "음료",
     "stores": [
@@ -381,21 +1267,166 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 118,
-      "protein": 5.2,
-      "sugar": 7.5,
-      "sodium": 77,
-      "satFat": 4.1,
-      "carbs": 9.9,
-      "fat": 6,
+      "kcal": 265.69,
+      "protein": 9.29,
+      "sugar": 30,
+      "sodium": 136.66,
+      "satFat": 6.55,
+      "carbs": 33.17,
+      "fat": 10.27,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/864/303/7c5c626c3ec7472dd1fdce72de357f11.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303864",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-2859a0c052",
+    "name": "빅포즈 디카페인라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 283.68,
+      "protein": 12.22,
+      "sugar": 18,
+      "sodium": 205.69,
+      "satFat": 9.52,
+      "carbs": 24.15,
+      "fat": 14.56,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/852/303/41ed252943deae260af105151500d343.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1184",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303852",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-2ad7e3fd5e",
+    "name": "딸기잼크림롤",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 151.77,
+      "protein": 2.19,
+      "sugar": 12.57,
+      "sodium": 110.12,
+      "satFat": 4.55,
+      "carbs": 22.2,
+      "fat": 6.22,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/782/313/007e53bd81f82c7d31b501ad71b28ae9.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:313782",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-2b397d8852",
+    "name": "산딸기 마카롱",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 145,
+      "protein": 2,
+      "sugar": 17,
+      "sodium": 20,
+      "satFat": 1.4,
+      "carbs": 18,
+      "fat": 7,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/078/304/7cca02662f4e26d12e9d178df62e114d.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304078",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-2c252d5d1c",
+    "name": "시나몬 크룽지",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 95,
+      "protein": 2,
+      "sugar": 13,
+      "sodium": 70,
+      "satFat": 2.9,
+      "carbs": 13,
+      "fat": 3.8,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/090/304/15a4792232bb5d5ee2cf91aaad3f7f97.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304090",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-2ddf3370f5",
+    "name": "아이스크림 자바칩",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 414,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 524.05,
+      "protein": 9.18,
+      "sugar": 59.16,
+      "sodium": 189.1,
+      "satFat": 9.91,
+      "carbs": 68.04,
+      "fat": 23.47,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/166/304/3712235503f51e006c4b8ff9167c6dfa.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304166",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -412,21 +1443,52 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 272,
-      "protein": 6.6,
-      "sugar": 38.6,
-      "sodium": 106,
-      "satFat": 5.4,
-      "carbs": 39.4,
-      "fat": 9.6,
+      "kcal": 269.99,
+      "protein": 6.82,
+      "sugar": 31.8,
+      "sodium": 100.03,
+      "satFat": 5.2,
+      "carbs": 39.9,
+      "fat": 9.53,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/896/303/c8793c46e1a31b7527d4d0778f8d381f.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-732000000-0197",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303896",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-2f6ca13f95",
+    "name": "빅포즈 카페라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 283.05,
+      "protein": 13.01,
+      "sugar": 18,
+      "sodium": 196.86,
+      "satFat": 9.52,
+      "carbs": 23.2,
+      "fat": 14.56,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/802/303/2a56d2308f5419d36df8e155af270a36.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303802",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -443,51 +1505,20 @@
     },
     "nutrition": {
       "kcal": 15,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 8,
-      "satFat": 0,
+      "protein": 0.83,
+      "sugar": null,
+      "sodium": 7.5,
+      "satFat": 0.06,
       "carbs": 3,
-      "fat": 0,
+      "fat": 0.06,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/749/303/3f7d063ebcc8f404ee232392962e70de.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1190",
-      "checkedAt": "2026-10-13"
-    }
-  },
-  {
-    "id": "compose-31e66c4b56",
-    "name": "디카페인라떼",
-    "variant": "HOT",
-    "category": "음료",
-    "stores": [
-      "compose"
-    ],
-    "serving": {
-      "label": "1잔",
-      "amount": 591,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 195,
-      "protein": 8.5,
-      "sugar": 13,
-      "sodium": 130,
-      "satFat": 7,
-      "carbs": 15.4,
-      "fat": 10.4,
-      "transFat": null,
-      "cholesterol": null
-    },
-    "image": "https://composecoffee.com/files/attach/images/272857/852/303/41ed252943deae260af105151500d343.jpg",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1185",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303749",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -504,21 +1535,21 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 296,
-      "protein": 6,
-      "sugar": 42.4,
-      "sodium": 124,
-      "satFat": 5.4,
-      "carbs": 49,
-      "fat": 8,
+      "kcal": 273.76,
+      "protein": 6.55,
+      "sugar": 40.6,
+      "sodium": 110.97,
+      "satFat": 5.24,
+      "carbs": 42.8,
+      "fat": 8.04,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/778/303/8010b9515636dfb1e98189981eac84ce.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748110000-0003",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303778",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -534,21 +1565,82 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 520,
-      "protein": 6.8,
-      "sugar": 64.2,
-      "sodium": 118,
-      "satFat": 12,
-      "carbs": 96.4,
-      "fat": 18.6,
+      "kcal": 546.95,
+      "protein": 7.85,
+      "sugar": 89.39,
+      "sodium": 121.85,
+      "satFat": 12.08,
+      "carbs": 88.47,
+      "fat": 17.46,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/962/303/991e123ccc35aca05a4347c16c313a9b.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0770",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303962",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-347171fa6c",
+    "name": "꿀 토마토 주스",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 210,
+      "protein": 0.77,
+      "sugar": 44,
+      "sodium": 10,
+      "satFat": null,
+      "carbs": 51,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/938/303/deb0c1d235892071e1e54b3c1671af28.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303938",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-35166b971c",
+    "name": "디카페인콜드브루라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 194.14,
+      "protein": 8.8,
+      "sugar": 13,
+      "sodium": 130,
+      "satFat": 6.76,
+      "carbs": 16,
+      "fat": 10.4,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/838/303/24f71f63f5fae8706e6697457dcad4ea.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303838",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -564,21 +1656,296 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 567,
-      "protein": 5.8,
-      "sugar": 51.7,
-      "sodium": 331,
-      "satFat": 19.9,
-      "carbs": 74,
-      "fat": 26.9,
+      "kcal": 566.24,
+      "protein": 4.83,
+      "sugar": 56.1,
+      "sodium": 393.32,
+      "satFat": 18.56,
+      "carbs": 48.05,
+      "fat": 24.06,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/950/303/67ab3adcb05be5b58f943f62ab02e7fd.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0782",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303950",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-3a6d79da33",
+    "name": "초코 바게트",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 258,
+      "protein": 6.7,
+      "sugar": 14.8,
+      "sodium": 338.8,
+      "satFat": 3.2,
+      "carbs": 49.4,
+      "fat": 3.7,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/197/334/56d6bdbf196f344843f060ef62d7c075.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:334197",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-3ab0b8bb26",
+    "name": "블랙퍼스트",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 4.97,
+      "protein": 0.3,
+      "sugar": 0.05,
+      "sodium": 0.11,
+      "satFat": 0,
+      "carbs": 0.87,
+      "fat": 0.03,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/996/303/6fa704f092b3759dde751107fdcd1c1c.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303996",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-3b5081c127",
+    "name": "히비스커스",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 4.77,
+      "protein": 0.11,
+      "sugar": 0.05,
+      "sodium": 0.04,
+      "satFat": 0,
+      "carbs": 1.02,
+      "fat": 0.03,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/990/303/1069651b6fcc3df0d0ca50a4ba4b1f4d.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303990",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-3c3978bd2d",
+    "name": "컴포즈믹스커피",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 298.35,
+      "protein": 1.3,
+      "sugar": 28.53,
+      "sodium": 20.18,
+      "satFat": 5.96,
+      "carbs": 59.35,
+      "fat": 6.2,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/814/303/8f23feab23bbc3ca84ea016fc463f18b.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303814",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-3d8e26de47",
+    "name": "디카페인 카페라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 155.84,
+      "protein": 6.71,
+      "sugar": 10,
+      "sodium": 112.84,
+      "satFat": 5.28,
+      "carbs": 13.07,
+      "fat": 8.08,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/850/303/5392d81efbceebe9ec138c6679ed7376.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303850",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-409cfe887b",
+    "name": "매샷추",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 250.03,
+      "protein": 0.86,
+      "sugar": 44.18,
+      "sodium": 30.27,
+      "satFat": 0.05,
+      "carbs": 61.14,
+      "fat": 0.22,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/816/303/b4c7dbe36d86e13b086e255a8fa0a004.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303816",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-4375aeb33d",
+    "name": "토피넛카페라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 399,
+      "protein": 10,
+      "sugar": 41,
+      "sodium": 256,
+      "satFat": 15,
+      "carbs": 44,
+      "fat": 20,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/342/350/cc65d432fa87005aa54442d5ecf86ca9.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:350342",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-4541fc5c9f",
+    "name": "딸기모찌밀크쉐이크",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 882.39,
+      "protein": 4.69,
+      "sugar": 110.52,
+      "sodium": 409.96,
+      "satFat": 24.62,
+      "carbs": 118.73,
+      "fat": 30.9,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/954/303/0034778ce5f9828349248acdea38d076.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303954",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-45ad1ec0b7",
+    "name": "디카페인 카페라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 204.84,
+      "protein": 8.81,
+      "sugar": 13.5,
+      "sodium": 147.84,
+      "satFat": 7.1,
+      "carbs": 16.57,
+      "fat": 10.88,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/848/303/cbe51c2233edca4f26aa62b4ca2022f3.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303848",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -595,21 +1962,21 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 420,
-      "protein": 5.2,
-      "sugar": 52.6,
-      "sodium": 136,
-      "satFat": 11.2,
-      "carbs": 66,
-      "fat": 13.6,
+      "kcal": 459.6,
+      "protein": 5.1,
+      "sugar": 69.25,
+      "sodium": 131.75,
+      "satFat": 11.06,
+      "carbs": 77.05,
+      "fat": 14.2,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/904/303/6914993a5c5dfab6ad405c407e47b2c1.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0582",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303904",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -625,21 +1992,203 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 526,
-      "protein": 4.2,
+      "kcal": 532.15,
+      "protein": 4.31,
       "sugar": 93.4,
-      "sodium": 136,
-      "satFat": 3.8,
-      "carbs": 112.6,
-      "fat": 5.6,
+      "sodium": 134,
+      "satFat": 3.64,
+      "carbs": 114.78,
+      "fat": 5.65,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/970/303/1f9c988a1298585815972eccb24b379b.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0778",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303970",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-479fca80ac",
+    "name": "허니레몬티",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 276.58,
+      "protein": 0.18,
+      "sugar": 54.62,
+      "sodium": 81.68,
+      "satFat": 0.01,
+      "carbs": 68.84,
+      "fat": 0.02,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/036/304/060396112721046de599d1cb4860e90d.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304036",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-495c1063d3",
+    "name": "빅포즈 디카페인 아이스티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 175.4,
+      "protein": 0.05,
+      "sugar": 35.84,
+      "sodium": 22.25,
+      "satFat": 0.01,
+      "carbs": 43.69,
+      "fat": 0.05,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/014/304/e9017a870c10cb7e9e19fcd7d46c74c2.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304014",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-49a2784ed0",
+    "name": "빅포즈 아메리카노",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 23.29,
+      "protein": 1.65,
+      "sugar": null,
+      "sodium": 12.65,
+      "satFat": 0.12,
+      "carbs": 3.9,
+      "fat": 0.12,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/758/303/1b658f544bbf84ebaf674a7aeff0eb85.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303758",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-49f1525df3",
+    "name": "디카페인콜드브루",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 12.14,
+      "protein": 1,
+      "sugar": null,
+      "sodium": null,
+      "satFat": null,
+      "carbs": 3,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/834/303/c96b20f448053847d033d13997317754.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303834",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-4a1a81eac8",
+    "name": "팥 미니 붕어빵",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 260,
+      "protein": 6,
+      "sugar": 18,
+      "sodium": 320,
+      "satFat": 3.5,
+      "carbs": 43,
+      "fat": 7,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/104/304/0b2972fc68fdbb3827df4432d304d3d2.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304104",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-4e3db65f25",
+    "name": "아이스크림 컵",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 296,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 242.27,
+      "protein": 4.58,
+      "sugar": 23.87,
+      "sodium": 96.74,
+      "satFat": 7.31,
+      "carbs": 26.98,
+      "fat": 12.89,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/162/304/02202aea1e11ebb92d60a3745a4db574.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304162",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -656,21 +2205,144 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 201,
-      "protein": 5.1,
-      "sugar": 25.6,
-      "sodium": 100,
-      "satFat": 4.6,
-      "carbs": 28.5,
-      "fat": 6.8,
+      "kcal": 195.22,
+      "protein": 6.2,
+      "sugar": 15.2,
+      "sodium": 93.43,
+      "satFat": 4.5,
+      "carbs": 31.6,
+      "fat": 6.88,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/772/303/89da023b1cc03de2634433ed579a030e.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1191",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303772",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-50b19e2008",
+    "name": "아포가토",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 296,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 250.03,
+      "protein": 5.13,
+      "sugar": 23.87,
+      "sodium": 100.96,
+      "satFat": 7.35,
+      "carbs": 28.28,
+      "fat": 12.93,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/164/304/64f5497f0bbb12978d3b568b1ee2078d.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304164",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-51b7acaca5",
+    "name": "슈 클라우드 라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 414,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 272,
+      "protein": 5,
+      "sugar": 27,
+      "sodium": 120,
+      "satFat": 13,
+      "carbs": 31,
+      "fat": 15,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/150/344/03befed4c129906d052fb999e27ce07d.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:344150",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-5233e5b917",
+    "name": "딥라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 352,
+      "protein": 9,
+      "sugar": 36,
+      "sodium": 166,
+      "satFat": 16,
+      "carbs": 39,
+      "fat": 19,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/846/343/ee2ee310402060d3f61429639e5758b9.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:343846",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-5417c740b7",
+    "name": "올데이 오트",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 193.48,
+      "protein": 2.76,
+      "sugar": 3.7,
+      "sodium": 131.18,
+      "satFat": 0.73,
+      "carbs": 42.28,
+      "fat": 7.16,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/866/303/1350ea07717e13b9f1c28598327be6cd.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303866",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -686,21 +2358,204 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 585,
-      "protein": 5.4,
-      "sugar": 58.6,
-      "sodium": 296,
-      "satFat": 20.3,
-      "carbs": 79.8,
-      "fat": 26.9,
+      "kcal": 612.9,
+      "protein": 3.6,
+      "sugar": 68.9,
+      "sodium": 344.8,
+      "satFat": 18.4,
+      "carbs": 68.1,
+      "fat": 24,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/948/303/6115ad367966aac41b91714a2a5a2550.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0781",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303948",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-5579111947",
+    "name": "블랙퍼스트",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 4.97,
+      "protein": 0.3,
+      "sugar": 0.05,
+      "sodium": 0.11,
+      "satFat": 0,
+      "carbs": 0.87,
+      "fat": 0.03,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/998/303/00d275f08f5af64bcde0206d8c473035.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303998",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-57bb53e1de",
+    "name": "빅포즈 제로슈가 제로칼로리 아이스티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 74.27,
+      "protein": 0.05,
+      "sugar": 0.1,
+      "sodium": 20.14,
+      "satFat": null,
+      "carbs": 18.43,
+      "fat": 0.05,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/016/304/2cb2ca304e0e1ed0332eebe001e6d57f.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304016",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-57d58762f8",
+    "name": "페퍼민트",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 4.98,
+      "protein": 0.18,
+      "sugar": 0.05,
+      "sodium": 3.6,
+      "satFat": 0.01,
+      "carbs": 0.96,
+      "fat": 0.05,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/982/303/cd6ea1ba9a6774c8a921bfad021d8c90.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303982",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-5cde08b168",
+    "name": "청귤캐모마일티",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 57,
+      "protein": null,
+      "sugar": 13,
+      "sodium": 6,
+      "satFat": null,
+      "carbs": 14,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/039/348/be486571a454e61b52d251466a141630.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:348039",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-5e6d029661",
+    "name": "메이플 크룽지",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 95,
+      "protein": 2,
+      "sugar": 5,
+      "sodium": 75,
+      "satFat": 2.9,
+      "carbs": 13,
+      "fat": 3.8,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/088/304/9a5e4994298fe3a2b6c754fa337bef62.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304088",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-5e8f175853",
+    "name": "캬라멜마끼아또",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 365.92,
+      "protein": 9,
+      "sugar": 45.9,
+      "sodium": 175.43,
+      "satFat": 7.3,
+      "carbs": 56.5,
+      "fat": 11.12,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/780/303/dbc6ad90d43f337ee14da89aabea694a.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303780",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -716,21 +2571,80 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 467,
-      "protein": 5.2,
-      "sugar": 83.1,
-      "sodium": 154,
-      "satFat": 4.6,
-      "carbs": 86.6,
-      "fat": 8.3,
+      "kcal": 365.9,
+      "protein": 5.1,
+      "sugar": 65.8,
+      "sodium": 127,
+      "satFat": 4.42,
+      "carbs": 68.4,
+      "fat": 15.8,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/976/303/9b0e48f882fc0c2c56d5e85d6bb4c943.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0775",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303976",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-5f615bd80e",
+    "name": "허니자몽티",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 288.08,
+      "protein": 0.38,
+      "sugar": 59.91,
+      "sodium": 64.73,
+      "satFat": 0.03,
+      "carbs": 71.07,
+      "fat": 0.18,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/032/304/7743c73852ca45a6bf56f4987c0dcae5.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304032",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-6212888885",
+    "name": "꾸덕감자 프레쉬롤",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 196.19,
+      "protein": 4.72,
+      "sugar": 5.87,
+      "sodium": 359.02,
+      "satFat": 2.57,
+      "carbs": 20.79,
+      "fat": 10.65,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/780/313/57c797dd46b501b81977734100b8e2c6.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:313780",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -747,21 +2661,197 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 272,
-      "protein": 8.3,
+      "kcal": 265.37,
+      "protein": 9.69,
       "sugar": 30,
-      "sodium": 130,
-      "satFat": 6.8,
-      "carbs": 33.8,
-      "fat": 10.5,
+      "sodium": 132.25,
+      "satFat": 6.55,
+      "carbs": 32.7,
+      "fat": 10.27,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/776/303/63414f6d2c02c97181f5f6c7ab494b31.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748000000-1183",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303776",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-62970b8eb8",
+    "name": "티라미수레이어박스",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 436,
+      "protein": 7,
+      "sugar": 39,
+      "sodium": 152,
+      "satFat": 9,
+      "carbs": 50,
+      "fat": 23,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/330/350/d0a60bd300db6bb2a87a37630454f15c.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:350330",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-64a071c1c0",
+    "name": "캐모마일",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 4.99,
+      "protein": 0.22,
+      "sugar": 0.12,
+      "sodium": 7.86,
+      "satFat": 0,
+      "carbs": 0.93,
+      "fat": 0.05,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/984/303/3bf8da6fb33558a154e6eb0bbf0d0c87.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303984",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-6507492266",
+    "name": "커피엔 역시 커피빵",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 168.14,
+      "protein": 3.73,
+      "sugar": 11,
+      "sodium": 17.32,
+      "satFat": 1.86,
+      "carbs": 28.35,
+      "fat": 5.76,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/824/303/40b0eb5917fc21d74034d1f18ba23c88.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303824",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-65835780cf",
+    "name": "커피콩 빵",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 156.5,
+      "protein": 2.9,
+      "sugar": 11,
+      "sodium": 11,
+      "satFat": 1.8,
+      "carbs": 26.4,
+      "fat": 5.7,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/110/304/0cf404715cc6e740863f986ba89b931e.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304110",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-6ea1844768",
+    "name": "디카페인 아메리카노",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 11.88,
+      "protein": 0.53,
+      "sugar": null,
+      "sodium": 9.63,
+      "satFat": 0.06,
+      "carbs": 2.3,
+      "fat": 0.06,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/842/303/6b1e1b01b93d77e1848e2e4741ee0100.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303842",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-7077ad39cc",
+    "name": "소금빵",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 294,
+      "protein": 1.8,
+      "sugar": 12.6,
+      "sodium": 405.6,
+      "satFat": 2.9,
+      "carbs": 49.8,
+      "fat": 9.8,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/098/304/bd1668e204f45b1fd89b8c9a2bcfc909.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304098",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -778,21 +2868,267 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 325,
-      "protein": 7.5,
-      "sugar": 41.7,
-      "sodium": 106,
-      "satFat": 6.1,
-      "carbs": 47.4,
-      "fat": 11.6,
+      "kcal": 323.75,
+      "protein": 9.25,
+      "sugar": 43.65,
+      "sodium": 137.25,
+      "satFat": 7.24,
+      "carbs": 42.95,
+      "fat": 12.1,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/888/303/a6bd5d2d8ae82a092c14aed113020a8a.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723010000-0001",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303888",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-7416bd3b4a",
+    "name": "디카페인 아메리카노",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 11.88,
+      "protein": 0.53,
+      "sugar": null,
+      "sodium": 9.63,
+      "satFat": 0.06,
+      "carbs": 2.3,
+      "fat": 0.06,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/844/303/47e865163691cd31130a58b9a521ba7b.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303844",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-76c2bd57f4",
+    "name": "자몽에이드",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 200,
+      "protein": 0.4,
+      "sugar": 48.51,
+      "sodium": 28.71,
+      "satFat": 0.03,
+      "carbs": 49.35,
+      "fat": 0.21,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/916/303/c2971d02379fe27a589d70e811fe0834.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303916",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-772e5cf2c0",
+    "name": "캐모마일",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 4.99,
+      "protein": 0.22,
+      "sugar": 0.12,
+      "sodium": 7.86,
+      "satFat": 0,
+      "carbs": 0.93,
+      "fat": 0.05,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/986/303/dfe1c35996e5a0901df19ae9caa98570.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303986",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-77b7f2e5ba",
+    "name": "콜드브루",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 17.74,
+      "protein": 1,
+      "sugar": null,
+      "sodium": null,
+      "satFat": null,
+      "carbs": 3,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/826/303/c27fc57e56d7ed6df271163b7df692a1.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303826",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-7ca0881ac5",
+    "name": "디카페인 돌체라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 354.4,
+      "protein": 12.56,
+      "sugar": 39.38,
+      "sodium": 186.36,
+      "satFat": 9.15,
+      "carbs": 42.57,
+      "fat": 14.32,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/862/303/c26c2c6aa92cfd03661b5cce4a2b0f32.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303862",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-7ce6c4a25c",
+    "name": "디카페인콜드브루라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 117.14,
+      "protein": 5.5,
+      "sugar": 7.5,
+      "sodium": 75,
+      "satFat": 3.9,
+      "carbs": 10.5,
+      "fat": 6,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/840/303/4b84d4ffb5fcc92fd471a67a5219db79.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303840",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-82689e80c5",
+    "name": "쫀득카노",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 341.64,
+      "protein": 3.83,
+      "sugar": 39,
+      "sodium": 126.32,
+      "satFat": 5.06,
+      "carbs": 96.95,
+      "fat": 9.06,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/822/303/65a69b4134c69c4bbaf1810260de7889.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303822",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-826914d5de",
+    "name": "밀크티",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 304.99,
+      "protein": 8.32,
+      "sugar": 34.3,
+      "sodium": 125.03,
+      "satFat": 6.5,
+      "carbs": 42.4,
+      "fat": 11.53,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/894/303/a6a0741afdb2e8908af4f12f09e3f3bd.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303894",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -809,21 +3145,21 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 319,
-      "protein": 5.4,
-      "sugar": 28.2,
-      "sodium": 130,
-      "satFat": 12.4,
-      "carbs": 39.6,
-      "fat": 15.1,
+      "kcal": 409.35,
+      "protein": 7.59,
+      "sugar": 49.7,
+      "sodium": 137.18,
+      "satFat": 13.5,
+      "carbs": 54.49,
+      "fat": 17.51,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/786/303/0623e86669410e3bf934c879e16916b9.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748120000-0001",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303786",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -840,21 +3176,113 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 396,
-      "protein": 10.5,
-      "sugar": 46.7,
-      "sodium": 160,
-      "satFat": 8.8,
-      "carbs": 52.4,
-      "fat": 15.5,
+      "kcal": 385.45,
+      "protein": 10.75,
+      "sugar": 52.85,
+      "sodium": 162.25,
+      "satFat": 8.54,
+      "carbs": 52.15,
+      "fat": 14.1,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/886/303/1f111bc3d10fa7550e68bddc5cf4b60a.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723010000-0002",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303886",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-8512ff1965",
+    "name": "허니자몽티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 288.08,
+      "protein": 0.38,
+      "sugar": 59.91,
+      "sodium": 64.73,
+      "satFat": 0.03,
+      "carbs": 71.07,
+      "fat": 0.18,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/034/304/b0622d5188e808d7c0576b58d00522de.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304034",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-8531361555",
+    "name": "카페모카",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 465.35,
+      "protein": 9.99,
+      "sugar": 53.7,
+      "sodium": 177.18,
+      "satFat": 15.58,
+      "carbs": 58.49,
+      "fat": 20.71,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/784/303/0912c6365f924a173df91dc4e8fdb252.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303784",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-85dafd885e",
+    "name": "논산에서 온 수박주스",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 218.7,
+      "protein": 1,
+      "sugar": 51.7,
+      "sodium": 5,
+      "satFat": null,
+      "carbs": 53.7,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/786/313/68f25f0bb4e5812e6534f94c1ef42425.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:313786",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -870,21 +3298,21 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 443,
+      "kcal": 371.1,
       "protein": 5.1,
-      "sugar": 83.1,
-      "sodium": 154,
-      "satFat": 4.6,
-      "carbs": 86,
-      "fat": 8.3,
+      "sugar": 66.6,
+      "sodium": 129.4,
+      "satFat": 4.42,
+      "carbs": 69.6,
+      "fat": 15.8,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/974/303/7fb0460521d1ab226c08fa0a49efb76e.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0772",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303974",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -900,21 +3328,257 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 443,
+      "kcal": 351.55,
       "protein": 6,
-      "sugar": 81.5,
-      "sodium": 171,
-      "satFat": 5.4,
-      "carbs": 82.7,
-      "fat": 9.8,
+      "sugar": 59.95,
+      "sodium": 142,
+      "satFat": 5.2,
+      "carbs": 60.65,
+      "fat": 18.5,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/972/303/2b372a21113ca208710eb81251d55f18.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0786",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303972",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-889606548f",
+    "name": "쿠키앤크림 와플",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 705,
+      "protein": 12,
+      "sugar": 31,
+      "sodium": 691,
+      "satFat": 14,
+      "carbs": 101,
+      "fat": 28,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/054/304/582b78856857254f96d6299aadc239be.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304054",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-89f5eda59a",
+    "name": "스모크 바비큐 치아바타",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 325.2,
+      "protein": 13.4,
+      "sugar": 12,
+      "sodium": 779.1,
+      "satFat": 4,
+      "carbs": 43,
+      "fat": 11,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/992/312/4c51c7cf28a46a0e1ffc84bd5342c58a.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:312992",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-8c14645467",
+    "name": "딸기 자스민 밀크 티브리즈",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 241.3,
+      "protein": 6.1,
+      "sugar": 33.7,
+      "sodium": 104.5,
+      "satFat": 4.7,
+      "carbs": 37,
+      "fat": 7.3,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/207/334/f823209b0e12378e053ec6301194ded6.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:334207",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-8cb84dc09c",
+    "name": "돌체케이크",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 307,
+      "protein": 3,
+      "sugar": 19,
+      "sodium": 129,
+      "satFat": 13,
+      "carbs": 22,
+      "fat": 22,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/328/350/b724467428db9584ea2131997e6c1a49.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:350328",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-90889fc0d1",
+    "name": "스노우민트초코프라페",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 439,
+      "protein": 5,
+      "sugar": 48,
+      "sodium": 249,
+      "satFat": 14,
+      "carbs": 50,
+      "fat": 18,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/348/350/f46e9c2b8337a0807c5eb3bcbae779e2.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:350348",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-91062c1c6c",
+    "name": "아이스크림 카페라떼",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 414,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 254.69,
+      "protein": 7.1,
+      "sugar": 22.05,
+      "sodium": 125.42,
+      "satFat": 7.88,
+      "carbs": 26.22,
+      "fat": 13.27,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/174/304/5c6e9815a11bbfb9026e7fe962a57613.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304174",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-914cd012a1",
+    "name": "아이스크림 초코딸기",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 414,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 412.98,
+      "protein": 5.98,
+      "sugar": 59.39,
+      "sodium": 133.57,
+      "satFat": 7.69,
+      "carbs": 67.9,
+      "fat": 12.99,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/172/304/dfefa9d45820d1d69af815b68302d580.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304172",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-9150c62c9f",
+    "name": "딥라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 414,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 300,
+      "protein": 7,
+      "sugar": 30,
+      "sodium": 136,
+      "satFat": 14,
+      "carbs": 32,
+      "fat": 17,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/844/343/15b3e049f37bfa7cbdbebf56e96efa9c.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:343844",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -931,21 +3595,107 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 361,
+      "kcal": 384.05,
       "protein": 7,
-      "sugar": 37,
-      "sodium": 112,
-      "satFat": 6,
-      "carbs": 63,
-      "fat": 8.9,
+      "sugar": 42.05,
+      "sodium": 113,
+      "satFat": 5.7,
+      "carbs": 68.05,
+      "fat": 8.8,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/910/303/53114e3fea51bd77fd41f022c3db13c7.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0576",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303910",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-924fd6f50d",
+    "name": "바닐라 마카롱",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 140,
+      "protein": 2,
+      "sugar": 14,
+      "sodium": 20,
+      "satFat": 2,
+      "carbs": 15,
+      "fat": 8,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/076/304/d6f4c10ce190e9b0bbbc53ed41502d2b.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304076",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-9260149c5c",
+    "name": "팥절미 소프트",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 296,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 440,
+      "protein": 8,
+      "sugar": 53,
+      "sodium": 129,
+      "satFat": 8,
+      "carbs": 71,
+      "fat": 14,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/974/349/605d00821d4c1acc308734c01757a840.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:349974",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-93c28fa76f",
+    "name": "밤 티라미수",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 468.3,
+      "protein": 1,
+      "sugar": 25,
+      "sodium": 170.8,
+      "satFat": 24,
+      "carbs": 40.8,
+      "fat": 34,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/873/337/678c4173a8a993c70d360eba77e21fea.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:337873",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -962,21 +3712,141 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 236,
-      "protein": 0.4,
-      "sugar": 55.7,
-      "sodium": 30,
+      "kcal": 243.47,
+      "protein": 0.3,
+      "sugar": 55.85,
+      "sodium": 27.11,
       "satFat": 0,
-      "carbs": 56.9,
-      "fat": 0.9,
+      "carbs": 57.57,
+      "fat": 0.93,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/026/304/ac8fd6723f05daa8900234d2b373a2e3.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-747000000-0014",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:304026",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-94fc5bfa48",
+    "name": "돌체라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 354.08,
+      "protein": 12.96,
+      "sugar": 39.38,
+      "sodium": 181.95,
+      "satFat": 9.4,
+      "carbs": 42.1,
+      "fat": 14.32,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/774/303/b8e0824f0380a94c8dc3683a05269c9d.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303774",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-9799a9fef8",
+    "name": "디카페인 바닐라라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 198.74,
+      "protein": 5.81,
+      "sugar": 15.2,
+      "sodium": 97.84,
+      "satFat": 4.5,
+      "carbs": 31.27,
+      "fat": 6.88,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/856/303/dcca503fcce398ce863b5ea323bd74d1.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303856",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-993576b117",
+    "name": "대파크림햄샌드위치",
+    "category": "식사",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 170,
+      "protein": 5,
+      "sugar": 4,
+      "sodium": 310,
+      "satFat": 1.7,
+      "carbs": 22,
+      "fat": 7,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/023/351/5d233529eeb989b145fbd56931963950.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:351023",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-9a4d639416",
+    "name": "인절미 컵빙수",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 818.18,
+      "protein": 9.87,
+      "sugar": 99.69,
+      "sodium": 132.88,
+      "satFat": 13.84,
+      "carbs": 152.66,
+      "fat": 18.8,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/952/303/ef39b5502009b29c4195e5d62de4d6c9.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303952",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -993,21 +3863,113 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 154,
-      "protein": 6,
+      "kcal": 155.52,
+      "protein": 7.1,
       "sugar": 10,
-      "sodium": 106,
-      "satFat": 5.4,
-      "carbs": 13,
-      "fat": 8,
+      "sodium": 108.43,
+      "satFat": 5.28,
+      "carbs": 12.6,
+      "fat": 8.08,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/762/303/b30fef7930874d1423505d89d153c3aa.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748110000-0001",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303762",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-9ab9eb7bea",
+    "name": "허니유자티",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 272.18,
+      "protein": 0.04,
+      "sugar": 49.05,
+      "sodium": 62.08,
+      "satFat": 0.01,
+      "carbs": 67.48,
+      "fat": 0.01,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/028/304/d44a43b9f4d2681525532cd5c0595759.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304028",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-9b267282ff",
+    "name": "뱅쇼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 289,
+      "protein": 1,
+      "sugar": 60,
+      "sodium": null,
+      "satFat": null,
+      "carbs": 72,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/334/350/4722fa55214733e8910d231fd8aa7f37.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:350334",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-9bb11fea01",
+    "name": "솔티드 카라멜 아이스크림 라떼",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 414,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 301.47,
+      "protein": 6.5,
+      "sugar": 32.79,
+      "sodium": 314.89,
+      "satFat": 7.45,
+      "carbs": 40.76,
+      "fat": 12.6,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/176/304/6b4b1e768d59e7d97f7ad4e56f022716.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304176",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1024,21 +3986,408 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 538,
-      "protein": 4.8,
-      "sugar": 75.6,
-      "sodium": 160,
-      "satFat": 11.2,
-      "carbs": 98,
-      "fat": 13.6,
+      "kcal": 468.35,
+      "protein": 5.1,
+      "sugar": 70.5,
+      "sodium": 131.75,
+      "satFat": 11.06,
+      "carbs": 79.55,
+      "fat": 14.2,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/912/303/2a66f7d721f22caa213b2fab8894236c.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0585",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303912",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-a0a790bcd9",
+    "name": "뱅쇼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 263,
+      "protein": 1,
+      "sugar": 54,
+      "sodium": null,
+      "satFat": null,
+      "carbs": 66,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/336/350/f251ef2cc7fa4d26662ec1eefbc024a7.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:350336",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-a10215cded",
+    "name": "탱글맛살 프레쉬롤",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 197.84,
+      "protein": 5.16,
+      "sugar": 6.4,
+      "sodium": 453.54,
+      "satFat": 2.41,
+      "carbs": 22.1,
+      "fat": 10.06,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/778/313/1e49abb667b175482a006cf74cce8617.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:313778",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-a17b851577",
+    "name": "넛츠&amp;브라우니 큐브 쿠키",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 344,
+      "protein": 4,
+      "sugar": 19,
+      "sodium": 308,
+      "satFat": 9,
+      "carbs": 44,
+      "fat": 17,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/082/304/171ed913c7de3a8630ee10800c9f3e2b.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304082",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-a2102804b8",
+    "name": "꿀아메리카노",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 161.64,
+      "protein": 0.83,
+      "sugar": 35,
+      "sodium": 11.32,
+      "satFat": 0.06,
+      "carbs": 41.95,
+      "fat": 0.06,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/812/303/c2532940ad9b4623ee0fe559a97a2fd7.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303812",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-a3ec7a0ce5",
+    "name": "아이스크림 모카",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 414,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 310.35,
+      "protein": 6.85,
+      "sugar": 33.59,
+      "sodium": 128.04,
+      "satFat": 7.75,
+      "carbs": 41.29,
+      "fat": 13.08,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/170/304/51f4cb6d2ca85a95fd5e816bc458fbba.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304170",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-a3ee29b672",
+    "name": "솔티크림 와플",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 720,
+      "protein": 11,
+      "sugar": 30,
+      "sodium": 659,
+      "satFat": 21,
+      "carbs": 93,
+      "fat": 33,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/052/304/7cf4a3d21236afdbd380fb9cf8668725.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304052",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-a4b4ac5079",
+    "name": "아이스크림 크루아상",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 485,
+      "protein": 8.5,
+      "sugar": 29,
+      "sodium": 283.7,
+      "satFat": 12.8,
+      "carbs": 57.3,
+      "fat": 24.8,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/201/334/3413121e2e7cd9bd855523a25d7e1026.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:334201",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-a8bee1b871",
+    "name": "아이스티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 196.8,
+      "protein": 0.14,
+      "sugar": 44.88,
+      "sodium": 0.4,
+      "satFat": 0,
+      "carbs": 49.36,
+      "fat": 0.01,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/004/304/e8dc258be625920f25089cbfa401af39.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304004",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-a94014f831",
+    "name": "초코 마카롱",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 122,
+      "protein": 1,
+      "sugar": 16,
+      "sodium": 15,
+      "satFat": 2,
+      "carbs": 16,
+      "fat": 6,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/080/304/4f42e419bbea1eb6931639a281358222.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304080",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-aa06262f3b",
+    "name": "빅포즈 바닐라라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 333.85,
+      "protein": 9.71,
+      "sugar": 25.9,
+      "sodium": 141.86,
+      "satFat": 6.66,
+      "carbs": 57.1,
+      "fat": 10.16,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/804/303/5c9cc3295384175f368a76f05445bb47.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303804",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-ad194d8e3b",
+    "name": "콜드브루라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 122.74,
+      "protein": 5.5,
+      "sugar": 7.5,
+      "sodium": 75,
+      "satFat": 3.9,
+      "carbs": 10.5,
+      "fat": 6,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/832/303/9b37c813350d136056607b08b95ca1d3.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303832",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-ad2000600b",
+    "name": "딸기생초콜릿라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 598.3,
+      "protein": 7.52,
+      "sugar": 57.91,
+      "sodium": 143.44,
+      "satFat": 25.37,
+      "carbs": 63.38,
+      "fat": 34.74,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/902/303/5e8147cf79b77b365c82f99741201882.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303902",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-af807f5bc9",
+    "name": "올데이 오트",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 157.23,
+      "protein": 2.32,
+      "sugar": 2.96,
+      "sodium": 108.08,
+      "satFat": 0.6,
+      "carbs": 36.25,
+      "fat": 5.74,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/868/303/cc34f4f0fb50e336afc35d6a1dd1931b.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303868",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1055,21 +4404,225 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 18,
-      "protein": 0,
-      "sugar": 0,
-      "sodium": 6,
-      "satFat": 0,
-      "carbs": 3,
-      "fat": 0,
+      "kcal": 11.64,
+      "protein": 0.83,
+      "sugar": null,
+      "sodium": 6.32,
+      "satFat": 0.06,
+      "carbs": 1.95,
+      "fat": 0.06,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/753/303/6a917242a4ea3de7dca9b126c8c31262.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748080000-0002",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303753",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-b0613f31b9",
+    "name": "망고에이드",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 183.2,
+      "protein": null,
+      "sugar": 43.4,
+      "sodium": 12.5,
+      "satFat": null,
+      "carbs": 45.9,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/914/303/93b17b3692775404dc9bdc4515f47805.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303914",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-b24d04d64d",
+    "name": "슈 클라우드 와플",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 621,
+      "protein": 11,
+      "sugar": 24,
+      "sodium": 603,
+      "satFat": 14,
+      "carbs": 89,
+      "fat": 24,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/166/344/03a88f192e1896e5a44978c166bc7d1a.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:344166",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-b735cceeb0",
+    "name": "감자 빵",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 279,
+      "protein": 2,
+      "sugar": 4,
+      "sodium": 329,
+      "satFat": 3.2,
+      "carbs": 41,
+      "fat": 12,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/100/304/eeb6b339cdbf1d35c54e0b3dfad93916.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304100",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-b9c34c09bc",
+    "name": "사과잼크림 와플",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 673,
+      "protein": 10,
+      "sugar": 33,
+      "sodium": 594,
+      "satFat": 13,
+      "carbs": 101,
+      "fat": 24,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/050/304/28b445281a55e6d16f6e7f541cfec732.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304050",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-bb0b9b94bd",
+    "name": "얼그레이",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 5.14,
+      "protein": 0.32,
+      "sugar": 0.05,
+      "sodium": 0.02,
+      "satFat": 0,
+      "carbs": 0.9,
+      "fat": 0.03,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/994/303/382132177ef899c14f25a8b3192b65a0.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303994",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-bb50c9edd7",
+    "name": "허니레몬티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 276.58,
+      "protein": 0.18,
+      "sugar": 54.62,
+      "sodium": 81.68,
+      "satFat": 0.01,
+      "carbs": 68.84,
+      "fat": 0.02,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/038/304/64b093097444ba937925782005db2f12.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304038",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-bb87f102a3",
+    "name": "치즈케이크",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 327.14,
+      "protein": 6.34,
+      "sugar": 22.42,
+      "sodium": 205.92,
+      "satFat": 13.67,
+      "carbs": 27.43,
+      "fat": 21.34,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/068/304/348e2da314dc529e5bdf7a43657c87a7.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304068",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1085,21 +4638,80 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 556,
-      "protein": 6.2,
-      "sugar": 53.1,
-      "sodium": 171,
-      "satFat": 15.6,
-      "carbs": 73.9,
-      "fat": 22.9,
+      "kcal": 592.94,
+      "protein": 7.48,
+      "sugar": 68.3,
+      "sodium": 169.32,
+      "satFat": 11.96,
+      "carbs": 80.6,
+      "fat": 26.26,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/960/303/b6ea4f531589066163e5fff33c4015ed.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0776",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303960",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-bc2881afe2",
+    "name": "딸기잼크림 와플",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 665,
+      "protein": 10,
+      "sugar": 35,
+      "sodium": 593,
+      "satFat": 13,
+      "carbs": 100,
+      "fat": 24,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/162/344/940240c5f6ddc7cc1c0e8aa0c45d9496.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:344162",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-bce648393f",
+    "name": "디카페인 아이스티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 116.94,
+      "protein": 0.03,
+      "sugar": 23.89,
+      "sodium": 14.84,
+      "satFat": 0.01,
+      "carbs": 29.13,
+      "fat": 0.04,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/008/304/f186a43d796100ae510f7c33280617cf.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304008",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1116,21 +4728,411 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 449,
-      "protein": 13.6,
-      "sugar": 37.2,
-      "sodium": 124,
-      "satFat": 7.2,
-      "carbs": 63.9,
-      "fat": 15.1,
+      "kcal": 470.05,
+      "protein": 15.3,
+      "sugar": 45.35,
+      "sodium": 125,
+      "satFat": 7.04,
+      "carbs": 69.35,
+      "fat": 14.2,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/884/303/59e683f04e708e686fb8127ea299ddb5.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0578",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303884",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-be6e560e1f",
+    "name": "빅포즈 아망추",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 357,
+      "protein": 1.2,
+      "sugar": 81.15,
+      "sodium": null,
+      "satFat": null,
+      "carbs": 72.93,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/022/304/e3cfef602cacd87426c911663dd1884f.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304022",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-c001e507fb",
+    "name": "치즈 딥라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 414,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 288,
+      "protein": 6,
+      "sugar": 32,
+      "sodium": 389,
+      "satFat": 9,
+      "carbs": 41,
+      "fat": 12,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/847/343/b1dd4478c2ad1c6e10cd08590e38c699.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:343847",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-c0354fadf3",
+    "name": "비스코프 라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 681.9,
+      "protein": 11.8,
+      "sugar": 65.6,
+      "sodium": 399,
+      "satFat": 19.2,
+      "carbs": 87.7,
+      "fat": 31,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/203/334/4e342242eab4a08024b6a090cd9ee86d.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:334203",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-c0dcbd9a04",
+    "name": "캬라멜마끼아또",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 303.97,
+      "protein": 6.55,
+      "sugar": 39.4,
+      "sodium": 130.18,
+      "satFat": 5.13,
+      "carbs": 52.25,
+      "fat": 7.79,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/782/303/7b04ddf2136fdd4a99f312b0c381da2f.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303782",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-c1a15be08e",
+    "name": "빅포즈 디카페인 제로슈가 제로칼로리 아이스티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 3.43,
+      "protein": 0.04,
+      "sugar": 0.1,
+      "sodium": 21.64,
+      "satFat": null,
+      "carbs": 18.43,
+      "fat": 0.05,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/018/304/a9cf56a35e04e688ed98b57fb2ef922e.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304018",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-c1c33af88d",
+    "name": "아망추",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 238,
+      "protein": 0.8,
+      "sugar": 54.1,
+      "sodium": null,
+      "satFat": null,
+      "carbs": 48.62,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/020/304/f46037c18ea4d4dbdab7717d3f0acfea.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304020",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-c45bc641f1",
+    "name": "쿠키앤크림레이어박스",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 445,
+      "protein": 6,
+      "sugar": 31,
+      "sodium": 300,
+      "satFat": 16,
+      "carbs": 51,
+      "fat": 24,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/332/350/ecd253b790136d59494f02903eacecb5.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:350332",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-c55f6d9b13",
+    "name": "딸기주스",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 214.1,
+      "protein": 1.3,
+      "sugar": 49.9,
+      "sodium": 3.3,
+      "satFat": null,
+      "carbs": 58,
+      "fat": 0.4,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/936/303/ac03b5c89c63ee11fd99dd3a29a15c81.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303936",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-c749436d0d",
+    "name": "화이트 초코칩&amp;마카다미아 쿠키",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 361,
+      "protein": 4,
+      "sugar": 20,
+      "sodium": 235,
+      "satFat": 8,
+      "carbs": 42,
+      "fat": 20,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/086/304/81e6c7d29b7c61e580aa5903ce72a399.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304086",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-c77cccae19",
+    "name": "유자에이드",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 332.8,
+      "protein": 0.14,
+      "sugar": 66.58,
+      "sodium": 46.9,
+      "satFat": 0,
+      "carbs": 82.96,
+      "fat": 0.01,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/920/303/51555ccf6f9089226b2f823b016c2599.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303920",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-c916f9287f",
+    "name": "에어리 아메리카노",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 11.6,
+      "protein": 0.8,
+      "sugar": null,
+      "sodium": 6.3,
+      "satFat": 0.1,
+      "carbs": 2,
+      "fat": 0.1,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/084/338/3682802d84546b20a837ed30ec657607.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:338084",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-c990e47b89",
+    "name": "초코칩 블랙&amp;화이트 쿠키",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 334,
+      "protein": 4,
+      "sugar": 23,
+      "sodium": 221,
+      "satFat": 7,
+      "carbs": 47,
+      "fat": 14,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/084/304/44a6b688943029fa991ecefd1090efaf.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304084",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-ca2294bbf8",
+    "name": "블루레몬에이드",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 222.4,
+      "protein": 0.14,
+      "sugar": 50.78,
+      "sodium": 43.1,
+      "satFat": 0,
+      "carbs": 55.66,
+      "fat": 0.03,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/922/303/1b13ba97320ab1613aa60b072f192f45.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303922",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1146,21 +5148,110 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 449,
+      "kcal": 373.9,
       "protein": 5.1,
-      "sugar": 84,
-      "sodium": 154,
-      "satFat": 4.6,
-      "carbs": 87.8,
-      "fat": 8.3,
+      "sugar": 67,
+      "sodium": 129.4,
+      "satFat": 4.42,
+      "carbs": 70.4,
+      "fat": 15.8,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/978/303/c09d57ea990871cfbacda413129c55b2.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0779",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303978",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-cd734b7333",
+    "name": "키위주스",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 227,
+      "protein": 1,
+      "sugar": 43,
+      "sodium": null,
+      "satFat": null,
+      "carbs": 54,
+      "fat": 0.9,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/930/303/b68bc069152104653109162385a4f2b1.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303930",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-cd886427ce",
+    "name": "쫀득 쿠키",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 330,
+      "protein": 3,
+      "sugar": 39,
+      "sodium": 120,
+      "satFat": 5,
+      "carbs": 59,
+      "fat": 9,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/092/304/96cd788a6318b697122e443c2237997e.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304092",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-ce0273c9e1",
+    "name": "디카페인콜드브루",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 12.14,
+      "protein": 1,
+      "sugar": null,
+      "sodium": null,
+      "satFat": null,
+      "carbs": 3,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/836/303/e3df72c3112888636b4a2b5b7c4a5b26.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303836",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1177,21 +5268,83 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 485,
-      "protein": 15.1,
-      "sugar": 39.7,
-      "sodium": 154,
-      "satFat": 8.6,
-      "carbs": 66.5,
-      "fat": 17.1,
+      "kcal": 505.05,
+      "protein": 16.8,
+      "sugar": 47.85,
+      "sodium": 150,
+      "satFat": 8.34,
+      "carbs": 71.85,
+      "fat": 16.2,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/882/303/ee94a1f324ea4274f191f7c280e7a7e3.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0579",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303882",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-d17b3b7a09",
+    "name": "콜드브루",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 17.74,
+      "protein": 1,
+      "sugar": null,
+      "sodium": null,
+      "satFat": null,
+      "carbs": 3,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/828/303/ea03b7a1f54a803a3033ac4cf91e7f7a.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303828",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-d2e449d79d",
+    "name": "청귤캐모마일티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 57,
+      "protein": null,
+      "sugar": 13,
+      "sodium": 6,
+      "satFat": null,
+      "carbs": 14,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/037/348/03d229fc4c4404a6d6ab32d18f93330e.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:348037",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1207,21 +5360,21 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 514,
-      "protein": 7.7,
-      "sugar": 49.8,
-      "sodium": 455,
-      "satFat": 14.6,
-      "carbs": 65.2,
-      "fat": 24.2,
+      "kcal": 550.6,
+      "protein": 8.75,
+      "sugar": 59.2,
+      "sodium": 484,
+      "satFat": 14.1,
+      "carbs": 69.75,
+      "fat": 26.2,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/958/303/052ce4ddd9a19143d1102f4eebe889ee.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0784",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303958",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1237,11 +5390,11 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 597,
+      "kcal": 594,
       "protein": 4.2,
       "sugar": 106.2,
-      "sodium": 148,
-      "satFat": 3.8,
+      "sodium": 150,
+      "satFat": 3.78,
       "carbs": 130.2,
       "fat": 5.6,
       "transFat": null,
@@ -1249,9 +5402,40 @@
     },
     "image": "https://composecoffee.com/files/attach/images/272857/966/303/81ee92407f409623ff8a14b78fa3162e.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0771",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303966",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-d6602a244b",
+    "name": "토피넛라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 377,
+      "protein": 9,
+      "sugar": 40,
+      "sodium": 242,
+      "satFat": 14,
+      "carbs": 41,
+      "fat": 19,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/340/350/69a7a2cc60cb7e09cfd115d4ff038f68.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:350340",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1267,21 +5451,51 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 561,
-      "protein": 5.9,
-      "sugar": 47.7,
-      "sodium": 307,
-      "satFat": 22.3,
-      "carbs": 68.4,
-      "fat": 29.2,
+      "kcal": 557.5,
+      "protein": 3.8,
+      "sugar": 52.5,
+      "sodium": 344.4,
+      "satFat": 20.2,
+      "carbs": 49.9,
+      "fat": 25.8,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/942/303/2d881ed7cd4bf4f8b883488d6d4aab0a.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0785",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303942",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-da1684992a",
+    "name": "망고치케 소프트",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 296,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 389.11,
+      "protein": 6.73,
+      "sugar": 40.16,
+      "sodium": 162.95,
+      "satFat": 9.86,
+      "carbs": 46.33,
+      "fat": 17.69,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/810/313/f35f9f932a3e3b8bdf64f02eb7b56f0f.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:313810",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1298,21 +5512,52 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 414,
+      "kcal": 445.75,
       "protein": 8.5,
-      "sugar": 42.8,
-      "sodium": 136,
-      "satFat": 7.4,
-      "carbs": 68.8,
-      "fat": 10.9,
+      "sugar": 51.25,
+      "sodium": 138,
+      "satFat": 7,
+      "carbs": 77.25,
+      "fat": 10.8,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/908/303/8ab8b4267e89748054972a08ebe07ead.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0577",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303908",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-db97e9fd3d",
+    "name": "빅포즈 헤이즐넛라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 327.45,
+      "protein": 9.71,
+      "sugar": 25.9,
+      "sodium": 141.86,
+      "satFat": 6.66,
+      "carbs": 58.7,
+      "fat": 10.16,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/806/303/b30927d2ecc81c8add5c835928be7855.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303806",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1328,21 +5573,447 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 674,
-      "protein": 6.6,
-      "sugar": 62.3,
-      "sodium": 390,
-      "satFat": 21.2,
-      "carbs": 93,
-      "fat": 30.3,
+      "kcal": 655.43,
+      "protein": 4.68,
+      "sugar": 66.21,
+      "sodium": 420.58,
+      "satFat": 19.45,
+      "carbs": 71.16,
+      "fat": 26.89,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/946/303/591f4aa883038198dcdbc6b24b3b3665.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-737000000-0783",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303946",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-e02146508a",
+    "name": "청포도에이드",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 220,
+      "protein": 0.5,
+      "sugar": 52,
+      "sodium": 19,
+      "satFat": null,
+      "carbs": 54.5,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/926/303/73b103051fc01ebc62f3be7f93d0f3aa.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303926",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-e0b2c810b3",
+    "name": "치폴레햄샌드위치",
+    "category": "식사",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 185,
+      "protein": 5,
+      "sugar": 4,
+      "sodium": 370,
+      "satFat": 1.4,
+      "carbs": 22,
+      "fat": 9,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/021/351/d270fb8ca3c2dc213a92d8f6ea8b5e15.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:351021",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-e101a291db",
+    "name": "쌍화차",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 231.2,
+      "protein": 0.7,
+      "sugar": 54.01,
+      "sodium": 13.78,
+      "satFat": 0.01,
+      "carbs": 56.98,
+      "fat": 0.05,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/044/304/4824548cd007c3df44a9b3b75c5165b2.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304044",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-e1740ef3ea",
+    "name": "디카페인 헤이즐넛라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 251.54,
+      "protein": 8.21,
+      "sugar": 19.2,
+      "sodium": 137.84,
+      "satFat": 6.58,
+      "carbs": 36.07,
+      "fat": 10.08,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/858/303/2c42a6ae2e9a72de9831aabf7d7dcef6.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303858",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-e351769367",
+    "name": "레몬에이드",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 185.6,
+      "protein": 0.14,
+      "sugar": 44.18,
+      "sodium": 40.5,
+      "satFat": 0,
+      "carbs": 46.56,
+      "fat": 0.01,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/918/303/f5b3989e310d81d2ea1a9059da856ab1.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303918",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-e7a1f1c1bf",
+    "name": "슈 클라우드 라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 415,
+      "protein": 9,
+      "sugar": 40,
+      "sodium": 199,
+      "satFat": 19,
+      "carbs": 47,
+      "fat": 23,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/154/344/e27c5a189184067b4b5fd72c6efa5d61.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:344154",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-eaa5070c93",
+    "name": "제로슈가 제로칼로리 아이스티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 49.51,
+      "protein": 0.03,
+      "sugar": 0.07,
+      "sodium": 13.43,
+      "satFat": null,
+      "carbs": 12.29,
+      "fat": 0.03,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/010/304/4d61d7e508bf4106b310773cfe44335c.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304010",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-eba7aec456",
+    "name": "얼그레이",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 5.14,
+      "protein": 0.32,
+      "sugar": 0.05,
+      "sodium": 0.02,
+      "satFat": 0,
+      "carbs": 0.9,
+      "fat": 0.03,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/992/303/b54f6b19cac7be54e59f1be7f46ea30b.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303992",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-ebe49a52b6",
+    "name": "달고나라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 337.14,
+      "protein": 6.86,
+      "sugar": 45.84,
+      "sodium": 158.52,
+      "satFat": 5.26,
+      "carbs": 60.14,
+      "fat": 8.06,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/788/303/134c7f6b2b517a8a2ed9159f8ca34d96.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303788",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-ec22c9b2e5",
+    "name": "슈크림 미니 붕어빵",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 240,
+      "protein": 4,
+      "sugar": 8,
+      "sodium": 300,
+      "satFat": 1.4,
+      "carbs": 39,
+      "fat": 7,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/106/304/d8721c1b37663ee1a7ccfc0c6b4e5149.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304106",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-ecc5c69946",
+    "name": "아샷추",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 201.64,
+      "protein": 0.83,
+      "sugar": 44.5,
+      "sodium": 6.32,
+      "satFat": 0.06,
+      "carbs": 49.45,
+      "fat": 0.06,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/798/303/75d3384247bf8c2d4722e259cd509a78.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303798",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-ecf0e577bb",
+    "name": "생초콜릿라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 547.41,
+      "protein": 8.93,
+      "sugar": 40.9,
+      "sodium": 162.75,
+      "satFat": 25.63,
+      "carbs": 52.98,
+      "fat": 32.27,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/900/303/c02c075755330a268a9e37bb6e1151e1.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303900",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-edc2d2d449",
+    "name": "아이스티",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 196.8,
+      "protein": 0.14,
+      "sugar": 44.88,
+      "sodium": 0.4,
+      "satFat": 0,
+      "carbs": 49.36,
+      "fat": 0.01,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/002/304/178b8987db3a228a0937a18baf9bffd4.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304002",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-f245b29ee6",
+    "name": "빅포즈 돌체라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 946,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 502.74,
+      "protein": 18.17,
+      "sugar": 58.01,
+      "sodium": 244.5,
+      "satFat": 12.07,
+      "carbs": 63.39,
+      "fat": 18.94,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/808/303/44d17b0760519e90582fdc177f450776.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303808",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1359,21 +6030,52 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 532,
-      "protein": 10.2,
-      "sugar": 51.2,
-      "sodium": 402,
-      "satFat": 16.6,
-      "carbs": 64.7,
-      "fat": 25.3,
+      "kcal": 666.45,
+      "protein": 12.65,
+      "sugar": 75.45,
+      "sodium": 484.5,
+      "satFat": 17,
+      "carbs": 86.05,
+      "fat": 29.7,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/890/303/a3e831a832698f66558c9dbc662777f3.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0587",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303890",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-f38bad042f",
+    "name": "비스코프 라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 625.9,
+      "protein": 9.4,
+      "sugar": 61.6,
+      "sodium": 359,
+      "satFat": 17.1,
+      "carbs": 83.7,
+      "fat": 27.8,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/205/334/578f6bd38c0c174236ba8b61d1d09ba9.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:334205",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1390,21 +6092,224 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 207,
-      "protein": 8.1,
+      "kcal": 204.52,
+      "protein": 9.2,
       "sugar": 13.5,
-      "sodium": 142,
-      "satFat": 7.3,
-      "carbs": 16.5,
-      "fat": 10.8,
+      "sodium": 143.43,
+      "satFat": 7.1,
+      "carbs": 16.1,
+      "fat": 10.88,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/760/303/6259e5462a9a15bae3a2709ffdd2b730.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-748110000-0002",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303760",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-f8bc999253",
+    "name": "시나몬크림 크루아상",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 346,
+      "protein": 4.8,
+      "sugar": 13.6,
+      "sodium": 217.8,
+      "satFat": 11.2,
+      "carbs": 39.3,
+      "fat": 19,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/199/334/2a096cb41689a42ba5947c0a063c9fc4.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:334199",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-f94b01c5d1",
+    "name": "계란듬뿍 프레쉬롤",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 203.8,
+      "protein": 5.02,
+      "sugar": 5.04,
+      "sodium": 260.2,
+      "satFat": 2.79,
+      "carbs": 19.42,
+      "fat": 11.96,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/776/313/f267790301ebf81094920144e82dc3cb.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:313776",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-f9c485753f",
+    "name": "고구마무스케이크스무디",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 599,
+      "protein": 6,
+      "sugar": 80,
+      "sodium": 352,
+      "satFat": 13,
+      "carbs": 89,
+      "fat": 17,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/346/350/1022e3c67be607a5f97c06b2340fe672.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:350346",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-fa8e9022c2",
+    "name": "초코치케 소프트",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 296,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 470.19,
+      "protein": 6.58,
+      "sugar": 39.13,
+      "sodium": 160.47,
+      "satFat": 19.82,
+      "carbs": 46.34,
+      "fat": 28.55,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/812/313/cf6939a0e41f5607861110fbf4a63294.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:313812",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-fbad73658f",
+    "name": "미니 프레첼",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 247,
+      "protein": 4,
+      "sugar": 3,
+      "sodium": 370,
+      "satFat": 5,
+      "carbs": 33,
+      "fat": 11,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/094/304/fe71b6871e276f3715d6f58641210f5a.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304094",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-fd9348824c",
+    "name": "흑당 버블 카페라떼",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 351.56,
+      "protein": 6.55,
+      "sugar": 43.7,
+      "sodium": 117.97,
+      "satFat": 5.24,
+      "carbs": 62.25,
+      "fat": 8.04,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/222/313/a4ced737f5e7d368c98e0670a0d93cdd.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:313222",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-fdb35a02f4",
+    "name": "쫄깃분모자떡볶이",
+    "category": "간식",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1개"
+    },
+    "nutrition": {
+      "kcal": 465,
+      "protein": 7,
+      "sugar": 25,
+      "sodium": 1295,
+      "satFat": 0,
+      "carbs": 107,
+      "fat": 1.3,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/025/351/b626b07e0f9b17d75428e6c9c046d252.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:351025",
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -1421,21 +6326,114 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 496,
-      "protein": 9.3,
-      "sugar": 46.9,
-      "sodium": 372,
-      "satFat": 15.8,
-      "carbs": 60,
-      "fat": 23.7,
+      "kcal": 631.45,
+      "protein": 11.15,
+      "sugar": 72.95,
+      "sodium": 459.5,
+      "satFat": 15.7,
+      "carbs": 83.55,
+      "fat": 27.7,
       "transFat": null,
       "cholesterol": null
     },
     "image": "https://composecoffee.com/files/attach/images/272857/892/303/37cd467533dc6602fe2eeea29da5195d.jpg",
     "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "D220-723000000-0586",
-      "checkedAt": "2026-10-13"
+      "type": "brand-site",
+      "ref": "compose:303892",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-ff07d18f7d",
+    "name": "디카페인 바닐라라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 254.74,
+      "protein": 8.21,
+      "sugar": 19.2,
+      "sodium": 137.84,
+      "satFat": 6.58,
+      "carbs": 35.27,
+      "fat": 10.08,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/854/303/fb18c97b2706fae2ab1bf6aa3746a618.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:303854",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-ffa4406cd4",
+    "name": "커피 클라우드 라떼",
+    "variant": "HOT",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 398,
+      "protein": 8,
+      "sugar": 36,
+      "sodium": 170,
+      "satFat": 20,
+      "carbs": 41,
+      "fat": 24,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/160/344/7c73273c918284f49a0f45507d7f72af.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:344160",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "compose-ffed54c83b",
+    "name": "디카페인 제로슈가 제로칼로리 아이스티",
+    "variant": "ICED",
+    "category": "음료",
+    "stores": [
+      "compose"
+    ],
+    "serving": {
+      "label": "1잔",
+      "amount": 591,
+      "unit": "mL"
+    },
+    "nutrition": {
+      "kcal": 2.29,
+      "protein": 0.03,
+      "sugar": 0.07,
+      "sodium": 14.43,
+      "satFat": null,
+      "carbs": 12.29,
+      "fat": 0.03,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://composecoffee.com/files/attach/images/272857/012/304/be203ee06413f3bc59ea58762c2dc525.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "compose:304012",
+      "checkedAt": "2026-11-27"
     }
   }
 ]
