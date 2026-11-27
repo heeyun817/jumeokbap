@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
 type Section = 'home' | 'ranking' | 'scoring' | 'product';
 
@@ -11,7 +12,7 @@ export function SiteHeader({ current, query = '' }: { current: Section; query?: 
   return (
     <header>
       <Link className="logo" href="/">
-        주먹밥
+        <Image src="/jumeokbap-logo.webp" alt="주먹밥 홈" width={348} height={234} unoptimized />
       </Link>
       <nav aria-label="주 메뉴">
         {link('home', '/', '매장 탐색')}
