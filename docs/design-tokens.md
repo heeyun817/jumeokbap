@@ -1,6 +1,6 @@
 # 주먹밥 웹 디자인 토큰
 
-[GS 리테일 가이드](../design/gs-retail.md)를 화면에 옮긴 값이다. 구현은 [globals.css](../apps/web/src/app/globals.css)를 따른다.
+GS 리테일 디자인 가이드(`design/gs-retail.md`, 외부 문서라 저장소에 넣지 않고 로컬에만 둠)를 화면에 옮긴 값이다. 구현은 [globals.css](../apps/web/src/app/globals.css)를 따른다.
 
 | CSS 토큰 | 값 | 사용처 |
 | --- | --- | --- |
