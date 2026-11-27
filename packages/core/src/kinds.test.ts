@@ -1,0 +1,52 @@
+import { describe, expect, it } from 'vitest';
+import { kindOf } from './kinds';
+import { makeProduct } from './testing';
+
+const drink = (name: string, nutrition = {}) => makeProduct({ name, category: '음료', stores: ['starbucks'], nutrition });
+const snack = (name: string, stores: Parameters<typeof makeProduct>[0]['stores'] = ['cu'], nutrition = {}) =>
+  makeProduct({ name, category: '간식', stores, nutrition });
+
+describe('kindOf', () => {
+  it('tells protein drinks from big milk lattes by how much of the energy is protein', () => {
+    expect(kindOf(drink('셀렉스 프로틴 오리지널', { kcal: 120, protein: 20 }))).toBe('protein-drink');
+    expect(kindOf(drink('고단백 쉐이크 밀크', { kcal: 150, protein: 24 }))).toBe('protein-drink');
+    expect(kindOf(drink('말차라떼', { kcal: 420, protein: 16 }))).toBe('tea');
+  });
+
+  it('tells coffee lattes from lattes without coffee', () => {
+    expect(kindOf(drink('바닐라 라떼'))).toBe('coffee');
+    expect(kindOf(drink('카라멜 마끼아또'))).toBe('coffee');
+    expect(kindOf(drink('고구마 라떼'))).toBe('tea');
+    expect(kindOf(drink('호지 글레이즈드 티 라떼'))).toBe('tea');
+  });
+
+  it('puts blended drinks, shaved ice, juice, and yogurt in their own kinds', () => {
+    expect(kindOf(drink('플레인 요거트 할리치노'))).toBe('blended');
+    expect(kindOf(drink('컵 망코빙'))).toBe('ice-cream');
+    expect(kindOf(drink('아이스크림 카페라떼'))).toBe('coffee');
+    expect(kindOf(drink('블루레몬에이드'))).toBe('juice');
+    expect(kindOf(drink('플레인그릭요거트'))).toBe('yogurt');
+  });
+
+  it('uses the food type when the name does not say it', () => {
+    const meal = makeProduct({ name: '뚝배기불고기정식', category: '식사', stores: ['cu'], foodType: '도시락' });
+    expect(kindOf(meal)).toBe('dosirak');
+  });
+
+  it('sorts burger-store items into burgers and sides', () => {
+    const meal = (name: string) => makeProduct({ name, category: '식사', stores: ['burgerking'] });
+    expect(kindOf(meal('치킨킹BLT'))).toBe('burger');
+    expect(kindOf(meal('오리지널스 페퍼잭 더블'))).toBe('burger');
+    expect(kindOf(makeProduct({ name: '징거통다리', category: '식사', stores: ['kfc'] }))).toBe('side');
+    expect(kindOf(snack('토네이도초코쿠키', ['lotteria']))).toBe('ice-cream');
+    expect(kindOf(snack('양념감자', ['lotteria']))).toBe('side');
+  });
+
+  it('finds protein snacks and keeps yogurt-flavored sweets out of yogurt', () => {
+    expect(kindOf(snack('하림 닭가슴살 블랙페퍼'))).toBe('chicken-breast');
+    expect(kindOf(snack('맥반석 구운란 2입'))).toBe('egg');
+    expect(kindOf(snack('오리온 단백질바 저당'))).toBe('protein-bar');
+    expect(kindOf(snack('요거트젤리 복숭아'))).toBe('snack');
+    expect(kindOf(snack('딸기요거트 마카롱', ['mega']))).toBe('bakery');
+  });
+});

@@ -68,6 +68,8 @@ export const ProductSchema = z.object({
   /** Brands that sell this product. */
   stores: z.array(z.enum(BRAND_IDS)).min(1),
   maker: z.string().min(1).optional(),
+  /** The source's food type, such as 도시락, 발효유, 액상커피. Helps sort products into kinds. */
+  foodType: z.string().min(1).optional(),
   serving: ServingSchema,
   nutrition: NutritionSchema,
   /** Reference price in won, when known. */

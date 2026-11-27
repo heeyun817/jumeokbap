@@ -7,3 +7,4 @@ export * from './validate';
 export * from './scoring';
 export * from './endorsement';
 export * from './describe';
+export * from './kinds';
