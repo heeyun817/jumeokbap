@@ -4,10 +4,7 @@
 
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import {
-  EndorsementFileSchema,
-  EndorserFileSchema,
   ProductFileSchema,
-  checkEndorsements,
   checkProduct,
   findDuplicateIds,
   type Product,
@@ -114,18 +111,7 @@ async function main() {
     results.push(result);
   }
 
-  const allProducts = existsSync(PRODUCTS_DIR)
-    ? readdirSync(PRODUCTS_DIR)
-        .filter((f) => f.endsWith('.json'))
-        .flatMap((f) => readProducts(f.slice(0, -'.json'.length)))
-    : [];
-  const endorsementIssues = checkEndorsements(
-    EndorsementFileSchema.parse(readJson('data/endorsements.json')),
-    EndorserFileSchema.parse(readJson('data/endorsers.json')),
-    allProducts,
-  );
-
-  const report = buildReport(results, endorsementIssues);
+  const report = buildReport(results);
   mkdirSync(`${ROOT}data/raw`, { recursive: true });
   writeFileSync(`${ROOT}data/raw/crawl-report.md`, report);
   console.log('\nreport: data/raw/crawl-report.md');

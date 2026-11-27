@@ -3,17 +3,13 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import {
-  EndorsementFileSchema,
-  EndorserFileSchema,
   ProductFileSchema,
   brandsOfStoreType,
-  groupEndorsements,
   kindOf,
   rankProducts,
   type KindId,
   type BrandId,
   type Product,
-  type ProductEndorsement,
   type RankedProduct,
 } from '@jumeokbap/core';
 import type { Selection } from './selection';
@@ -21,7 +17,6 @@ import type { Selection } from './selection';
 interface Catalog {
   products: Product[];
   byId: Map<string, Product>;
-  endorsements: Map<string, ProductEndorsement[]>;
   countByBrand: Map<string, number>;
   /** Each product's kind (프로틴 음료, 요거트...), worked out once when loading. */
   kinds: Map<string, KindId>;
@@ -44,14 +39,10 @@ function load(): Catalog {
   const products = readdirSync(path.join(/*turbopackIgnore: true*/ dir, 'products'))
     .filter((f) => f.endsWith('.json'))
     .flatMap((f) => ProductFileSchema.parse(readJson(path.join('products', f))));
-  const endorsements = groupEndorsements(
-    EndorsementFileSchema.parse(readJson('endorsements.json')),
-    EndorserFileSchema.parse(readJson('endorsers.json')),
-  );
   const countByBrand = new Map<string, number>();
   for (const p of products) for (const s of p.stores) countByBrand.set(s, (countByBrand.get(s) ?? 0) + 1);
   const kinds = new Map(products.map((p) => [p.id, kindOf(p)]));
-  return { products, byId: new Map(products.map((p) => [p.id, p])), endorsements, countByBrand, kinds };
+  return { products, byId: new Map(products.map((p) => [p.id, p])), countByBrand, kinds };
 }
 
 let cached: Catalog | undefined;
@@ -74,8 +65,7 @@ export function productsFor(selection: Selection, data = catalog()): Product[] {
   return data.products.filter(
     (p) =>
       p.category === selection.category &&
-      (!allowed || p.stores.some((s) => allowed.has(s))) &&
-      (!selection.recommendedOnly || data.endorsements.has(p.id)),
+      (!allowed || p.stores.some((s) => allowed.has(s))),
   );
 }
 

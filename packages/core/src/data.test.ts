@@ -2,7 +2,6 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { EndorsementFileSchema, EndorserFileSchema, checkEndorsements } from './endorsement';
 import { ProductFileSchema, type Product } from './product';
 import { findDuplicateIds } from './validate';
 
@@ -28,14 +27,3 @@ describe('data/products', () => {
   });
 });
 
-describe('data/endorsers.json and data/endorsements.json', () => {
-  it('only reference existing products and endorsers', () => {
-    const products = productFiles.flatMap((f) => ProductFileSchema.parse(readJson(`products/${f}`)));
-    const issues = checkEndorsements(
-      EndorsementFileSchema.parse(readJson('endorsements.json')),
-      EndorserFileSchema.parse(readJson('endorsers.json')),
-      products,
-    );
-    expect(issues).toEqual([]);
-  });
-});

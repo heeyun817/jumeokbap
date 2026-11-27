@@ -103,7 +103,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
             <small>{scopeLabel(selection)} / {goalName} 기준</small>
           </div>
           {picks.length > 0 ? (
-            <ProductGrid visible={picks} ranking={ranked} goal={selection.goal} endorsements={data.endorsements} />
+            <ProductGrid visible={picks} ranking={ranked} goal={selection.goal} />
           ) : (
             <p className="empty-state">이 조건에 등록된 상품이 아직 없어요. 다른 브랜드나 카테고리를 골라 보세요.</p>
           )}

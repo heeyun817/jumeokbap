@@ -39,7 +39,7 @@ export function browse(params: SearchParams) {
   if (kind) {
     const brands = store === 'all' ? null : new Set<string>(selection.brand !== 'all' ? [selection.brand] : brandsOfStoreType(store).map((b) => b.id));
     const products = data.products.filter(
-      (p) => data.kinds.get(p.id) === kind && (!brands || p.stores.some((s) => brands.has(s))) && (!selection.recommendedOnly || data.endorsements.has(p.id)),
+      (p) => data.kinds.get(p.id) === kind && (!brands || p.stores.some((s) => brands.has(s))),
     );
     const name = getKind(kind).name;
     const scoped = { ...selection, category: products[0]?.category ?? selection.category };
@@ -72,8 +72,7 @@ export function browse(params: SearchParams) {
     : selection.categoryChosen ? selection.category : options[0] ?? selection.category;
   const products = data.products.filter((product) =>
     inStore(product) &&
-    (options.includes(menu) ? menuOf(product) === menu : product.category === menu) &&
-    (!selection.recommendedOnly || data.endorsements.has(product.id)),
+    (options.includes(menu) ? menuOf(product) === menu : product.category === menu),
   );
   const scoringCategories = CATEGORIES.filter((category) => products.some((product) => product.category === category));
   const scoringCategory = scoringCategories[0] ?? selection.category;

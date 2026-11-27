@@ -21,7 +21,6 @@ export interface Selection {
   brand: BrandId | 'all';
   category: Category;
   goal: GoalId;
-  recommendedOnly: boolean;
   /** True when the category came from the URL rather than a default. */
   categoryChosen: boolean;
 }
@@ -55,7 +54,6 @@ export function parseSelection(params: SearchParams): Selection {
     brand,
     category: categoryChosen ? categoryParam : DEFAULT_CATEGORY[store],
     goal: isGoal(goalParam) ? goalParam : 'weight-loss',
-    recommendedOnly: first(params.rec) === '1',
     categoryChosen,
   };
 }
@@ -68,7 +66,6 @@ export function toQuery(selection: Selection, change: Partial<Selection> = {}, e
   if (next.brand !== 'all') query.set('brand', next.brand);
   if (next.categoryChosen || change.category) query.set('category', next.category);
   query.set('goal', next.goal);
-  if (next.recommendedOnly) query.set('rec', '1');
   for (const [k, v] of Object.entries(extra)) query.set(k, v);
   return `?${query}`;
 }

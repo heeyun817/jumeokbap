@@ -1,6 +1,6 @@
 // Markdown summary of a crawl, used as the PR description for review.
 
-import type { EndorsementIssue, Issue, Product } from '@jumeokbap/core';
+import type { Issue, Product } from '@jumeokbap/core';
 import type { ProductDiff } from './store';
 
 export interface PhotoStatus {
@@ -29,7 +29,7 @@ function list<T>(items: readonly T[], render: (item: T) => string): string[] {
   return lines;
 }
 
-export function buildReport(results: readonly BrandResult[], endorsementIssues: readonly EndorsementIssue[]): string {
+export function buildReport(results: readonly BrandResult[]): string {
   const lines = [
     '# 상품 데이터 갱신',
     '',
@@ -80,8 +80,5 @@ export function buildReport(results: readonly BrandResult[], endorsementIssues: 
     }
   }
 
-  if (endorsementIssues.length) {
-    lines.push('', '## 추천 기록 확인 필요', '', ...list(endorsementIssues, (i) => i.message));
-  }
   return `${lines.join('\n')}\n`;
 }

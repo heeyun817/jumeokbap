@@ -1,11 +1,10 @@
-import type { GoalId, ProductEndorsement, RankedProduct } from '@jumeokbap/core';
+import type { GoalId, RankedProduct } from '@jumeokbap/core';
 import { ProductCard } from './ProductCard';
 
 type Props = {
   visible: readonly RankedProduct[];
   ranking: readonly RankedProduct[];
   goal: GoalId;
-  endorsements: ReadonlyMap<string, ProductEndorsement[]>;
 };
 
 type Group = { tiedRank: number | null; items: RankedProduct[] };
@@ -16,7 +15,7 @@ type Group = { tiedRank: number | null; items: RankedProduct[] };
  */
 const HEADED_TIE = 5;
 
-export function ProductGrid({ visible, ranking, goal, endorsements }: Props) {
+export function ProductGrid({ visible, ranking, goal }: Props) {
   const counts = new Map<number, number>();
   for (const { rank } of ranking) {
     if (rank !== null) counts.set(rank, (counts.get(rank) ?? 0) + 1);
@@ -43,8 +42,7 @@ export function ProductGrid({ visible, ranking, goal, endorsements }: Props) {
           <div className="product-grid">
             {items.map(item => (
               <ProductCard key={item.product.id} ranked={item} goal={goal}
-                tied={item.rank !== null && (counts.get(item.rank) ?? 0) > 1} showRank={tiedRank === null}
-                endorsements={endorsements.get(item.product.id)} />
+                tied={item.rank !== null && (counts.get(item.rank) ?? 0) > 1} showRank={tiedRank === null} />
             ))}
           </div>
         </div>

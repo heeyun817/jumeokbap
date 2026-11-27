@@ -36,27 +36,16 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
             ))}
           </nav>
           <div className="toolbar">
-            <Link
-              className="recommend-switch"
-              role="switch"
-              aria-checked={selection.recommendedOnly}
-              href={`/ranking${browseQuery({ recommendedOnly: !selection.recommendedOnly })}`}
-            >
-              <span className="track" aria-hidden="true" />
-              추천 상품만 보기
-            </Link>
             <span className="meta">{goalName} 점수순 / 상품 {formatNumber(ranked.length)}개</span>
           </div>
 
           {shown.length === 0 && (
             <p className="empty-state">
-              {selection.recommendedOnly
-                ? '추천 기록이 있는 상품이 아직 없어요. 추천 상품만 보기를 꺼 보세요.'
-                : '이 조건에 맞는 상품이 아직 없어요. 조건 바꾸기에서 브랜드나 카테고리를 바꿔 보세요.'}
+              이 조건에 맞는 상품이 아직 없어요. 조건 바꾸기에서 브랜드나 카테고리를 바꿔 보세요.
             </p>
           )}
 
-          <ProductGrid visible={shown} ranking={ranked} goal={selection.goal} endorsements={data.endorsements} />
+          <ProductGrid visible={shown} ranking={ranked} goal={selection.goal} />
 
           {ranked.length > shown.length && (
             <Link className="more" href={`/ranking${browseQuery({}, { limit: String(limit + PAGE) })}`} scroll={false}>

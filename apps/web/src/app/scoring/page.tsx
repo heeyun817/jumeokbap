@@ -28,7 +28,7 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
   const parts = GOAL_COMPONENTS[goal];
 
   const examples = ranking(
-    { store: 'all', brand: 'all', category, goal, recommendedOnly: false, categoryChosen: true },
+    { store: 'all', brand: 'all', category, goal, categoryChosen: true },
     catalog(),
   )
     .filter((r) => r.rank !== null)

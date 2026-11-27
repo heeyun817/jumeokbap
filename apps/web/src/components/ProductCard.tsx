@@ -1,6 +1,5 @@
 import Link from 'next/link';
-import { servingText, type GoalId, type ProductEndorsement, type RankedProduct } from '@jumeokbap/core';
-import { EndorsementBadge } from './EndorsementBadge';
+import { servingText, type GoalId, type RankedProduct } from '@jumeokbap/core';
 import { ProductImage } from './ProductImage';
 import { GOAL_METRIC, brandName, nutrientText } from '@/lib/view';
 
@@ -10,10 +9,9 @@ type Props = {
   tied: boolean;
   /** False inside a tie group whose heading already shows the rank. */
   showRank: boolean;
-  endorsements?: ProductEndorsement[];
 };
 
-export function ProductCard({ ranked, goal, tied, showRank, endorsements }: Props) {
+export function ProductCard({ ranked, goal, tied, showRank }: Props) {
   const { rank, product, result } = ranked;
   const position = rank === null ? '점수 산정 전' : `${tied ? '공동 ' : ''}${rank}위`;
   return (
@@ -21,7 +19,6 @@ export function ProductCard({ ranked, goal, tied, showRank, endorsements }: Prop
       <div className="picture" data-brand={product.stores[0]}><ProductImage src={product.image} fallbackBrand={product.stores[0]} /></div>
       <div className="promo-tags">
         {showRank && rank !== null ? <span className="position">{position}</span> : <span className="sr-only">{position}</span>}
-        <EndorsementBadge endorsements={endorsements} />
       </div>
       <div className="product-copy">
         <div className="identity">

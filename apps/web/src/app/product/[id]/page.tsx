@@ -19,7 +19,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: product ? product.name : '상품 없음' };
 }
 
-const PLATFORM_LABELS = { instagram: '인스타그램', youtube: '유튜브', blog: '블로그', other: '기타' } as const;
 
 export default async function ProductPage({ params, searchParams }: Props) {
   const [{ id }, query] = await Promise.all([params, searchParams]);
@@ -33,7 +32,6 @@ export default async function ProductPage({ params, searchParams }: Props) {
   const result = scoreProduct(product, goal);
   const notes = describeProduct(product);
   const brand = getBrand(product.stores[0] as BrandId);
-  const endorsements = data.endorsements.get(product.id) ?? [];
   const missing = NUTRIENT_ROWS.filter((r) => product.nutrition[r.key] === null).map((r) => r.label);
   const menu = productMenu(product, brand.storeType);
   const backQuery = `?brand=${brand.id}&category=${product.category}&menu=${encodeURIComponent(menu)}&goal=${goal}`;
@@ -157,29 +155,6 @@ export default async function ProductPage({ params, searchParams }: Props) {
             </section>
           )}
 
-          {endorsements.length > 0 && (
-            <section>
-              <h2>추천 기록</h2>
-              {endorsements.map(({ endorser, url, date, note }) => (
-                <article key={`${endorser.id}-${url}`} className="record">
-                  <div>
-                    <a target="_blank" rel="noopener noreferrer" href={endorser.url}>
-                      {endorser.name}
-                    </a>{' '}
-                    <small>
-                      {PLATFORM_LABELS[endorser.platform]}
-                      {date ? `  ${date}` : ''}
-                    </small>
-                    {endorser.description && <small className="bio">{endorser.description}</small>}
-                    {note && <p>{note}</p>}
-                    <a className="source-link" target="_blank" rel="noopener noreferrer" href={url}>
-                      원본 보기 (새 탭)
-                    </a>
-                  </div>
-                </article>
-              ))}
-            </section>
-          )}
 
           <section>
             <h2>자료 기준</h2>
