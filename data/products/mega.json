@@ -53,6 +53,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610104349_1717983829122_YzOyiQAOOg.jpg",
     "source": {
       "type": "brand-site",
@@ -84,6 +85,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610110117_1717984877061_sLiVRNPq6J.jpg",
     "source": {
       "type": "brand-site",
@@ -115,6 +117,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 176.5,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610113252_1717986772176_6c36zo5yuf.jpg",
     "source": {
       "type": "brand-site",
@@ -146,6 +149,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 24,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20260112140953_1768194593743_H_mUOKjS42.png",
     "source": {
       "type": "brand-site",
@@ -177,6 +181,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610115123_1717987883226_DMMQB84jmS.jpg",
     "source": {
       "type": "brand-site",
@@ -238,6 +243,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105805_1717984685954_T1qos0ocDV.jpg",
     "source": {
       "type": "brand-site",
@@ -299,6 +305,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 37,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610113215_1717986735582_1qL_k3FLJ6.jpg",
     "source": {
       "type": "brand-site",
@@ -330,6 +337,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 13,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610113548_1717986948917_wK8B5fR4h5.jpg",
     "source": {
       "type": "brand-site",
@@ -340,7 +348,7 @@
   {
     "id": "mega-0a335b87f7",
     "name": "핫 치킨&딥치즈 치아바타",
-    "category": "간식",
+    "category": "식사",
     "stores": [
       "mega"
     ],
@@ -391,6 +399,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105645_1717984605982_8i5CoHU2NV.jpg",
     "source": {
       "type": "brand-site",
@@ -422,6 +431,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 393.3,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132523_1717993523193_4mNdkfnxvz.jpg",
     "source": {
       "type": "brand-site",
@@ -453,6 +463,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610113023_1717986623453_FuG0kt97Jg.jpg",
     "source": {
       "type": "brand-site",
@@ -484,6 +495,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610110026_1717984826888_gfP6LsxEV3.jpg",
     "source": {
       "type": "brand-site",
@@ -515,6 +527,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610115027_1717987827980_oPj14Xi9y1.jpg",
     "source": {
       "type": "brand-site",
@@ -546,6 +559,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261028235613_1793199373556_D6j4ZUcrId.jpg",
     "source": {
       "type": "brand-site",
@@ -577,6 +591,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 26,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021185329_1792576409658_TSL3J4XMIy.png",
     "source": {
       "type": "brand-site",
@@ -608,6 +623,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 210,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105923_1717984763591_cKSGllWUzt.jpg",
     "source": {
       "type": "brand-site",
@@ -639,6 +655,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610113159_1717986719673_UjpcQYhtmh.jpg",
     "source": {
       "type": "brand-site",
@@ -670,6 +687,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 153.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20251210155814_1765349894904_ps9wkFJ_kA.jpg",
     "source": {
       "type": "brand-site",
@@ -701,6 +719,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132249_1717993369864_VIG6IR2byt.jpg",
     "source": {
       "type": "brand-site",
@@ -732,6 +751,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105629_1717984589552_V9ta2Qw90q.jpg",
     "source": {
       "type": "brand-site",
@@ -763,6 +783,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132034_1717993234457_aGDHQ0U0Ap.jpg",
     "source": {
       "type": "brand-site",
@@ -794,6 +815,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610104603_1717983963750_lApih2z1h0.jpg",
     "source": {
       "type": "brand-site",
@@ -855,6 +877,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20260429173124_1777451484221_DbGYiTq_EF.png",
     "source": {
       "type": "brand-site",
@@ -886,6 +909,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 210,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105941_1717984781078_rdCUXhwycL.jpg",
     "source": {
       "type": "brand-site",
@@ -917,6 +941,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610131949_1717993189396_pb_H77_7AM.jpg",
     "source": {
       "type": "brand-site",
@@ -948,6 +973,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 57,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610104456_1717983896154_TxgXQHRHiM.jpg",
     "source": {
       "type": "brand-site",
@@ -979,6 +1005,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610133023_1717993823204_vNvExvVODX.jpg",
     "source": {
       "type": "brand-site",
@@ -1040,6 +1067,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 8.7,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105453_1717984493950_uK1VQNQ6kc.jpg",
     "source": {
       "type": "brand-site",
@@ -1071,6 +1099,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132332_1717993412234_5kkTR1DkNH.jpg",
     "source": {
       "type": "brand-site",
@@ -1102,6 +1131,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105852_1717984732750_WEt0KXVcnQ.jpg",
     "source": {
       "type": "brand-site",
@@ -1133,6 +1163,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 49.3,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105954_1717984794244_2JeEMNYiCL.jpg",
     "source": {
       "type": "brand-site",
@@ -1164,6 +1195,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320000737_1742396857693_ngpZI3EbLM.jpg",
     "source": {
       "type": "brand-site",
@@ -1225,6 +1257,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 74.7,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105616_1717984576627_IStTaWZY3_.jpg",
     "source": {
       "type": "brand-site",
@@ -1286,6 +1319,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 4.5,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610110045_1717984845295_sGoEnUlQpO.jpg",
     "source": {
       "type": "brand-site",
@@ -1317,6 +1351,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105224_1717984344775_9iKsKownRh.jpg",
     "source": {
       "type": "brand-site",
@@ -1348,6 +1383,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610113328_1717986808464_JOQsVpbWKq.jpg",
     "source": {
       "type": "brand-site",
@@ -1379,6 +1415,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021185422_1792576462096_Ju7aC8KXEI.png",
     "source": {
       "type": "brand-site",
@@ -1410,6 +1447,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20241106234210_1730904130583_8wBT7nkLrL.jpg",
     "source": {
       "type": "brand-site",
@@ -1441,6 +1479,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 14.3,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610112956_1717986596859_dSAYDVVaV2.jpg",
     "source": {
       "type": "brand-site",
@@ -1502,6 +1541,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610114530_1717987530809_R6DsXnSZN_.jpg",
     "source": {
       "type": "brand-site",
@@ -1533,6 +1573,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 6.5,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132902_1717993742550_EBciHOxu2w.jpg",
     "source": {
       "type": "brand-site",
@@ -1564,6 +1605,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610115315_1717987995816_oiPZ2u5dJr.jpg",
     "source": {
       "type": "brand-site",
@@ -1594,6 +1636,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250402185107_1743587467742_jeeQmgRshX.jpg",
     "source": {
       "type": "brand-site",
@@ -1625,6 +1668,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132005_1717993205762_9xKCxaSb9P.jpg",
     "source": {
       "type": "brand-site",
@@ -1656,6 +1700,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132550_1717993550755_D158pZtb1K.jpg",
     "source": {
       "type": "brand-site",
@@ -1717,6 +1762,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105117_1717984277710_7BjonXSBFE.jpg",
     "source": {
       "type": "brand-site",
@@ -1748,6 +1794,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250116001724_1736954244791_8qDsY0gj14.jpg",
     "source": {
       "type": "brand-site",
@@ -1779,6 +1826,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105725_1717984645282_YfXeYsJzVV.jpg",
     "source": {
       "type": "brand-site",
@@ -1810,6 +1858,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 37.2,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610110100_1717984860663_v7Af5f77sc.jpg",
     "source": {
       "type": "brand-site",
@@ -1841,6 +1890,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610114557_1717987557279_GKXThr0HAc.jpg",
     "source": {
       "type": "brand-site",
@@ -1872,6 +1922,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105238_1717984358779_MvgzcNlZdI.jpg",
     "source": {
       "type": "brand-site",
@@ -1903,6 +1954,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240430104100_1714441260123_buRoeWVyce.jpg",
     "source": {
       "type": "brand-site",
@@ -1934,6 +1986,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610115050_1717987850728_2zPgDAyVmu.jpg",
     "source": {
       "type": "brand-site",
@@ -1965,6 +2018,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610104740_1717984060714__tk3s9Kb_s.jpg",
     "source": {
       "type": "brand-site",
@@ -1996,6 +2050,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105747_1717984667913_eDh3AjWACb.jpg",
     "source": {
       "type": "brand-site",
@@ -2027,6 +2082,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20241106234009_1730904009276_fu30eMash6.jpg",
     "source": {
       "type": "brand-site",
@@ -2058,6 +2114,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 2.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132420_1717993460739_Yi5zAd90Og.jpg",
     "source": {
       "type": "brand-site",
@@ -2089,6 +2146,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610115138_1717987898720_OdAWvoBqNh.jpg",
     "source": {
       "type": "brand-site",
@@ -2120,6 +2178,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 30.6,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610104441_1717983881331_6kaOJy5ayw.jpg",
     "source": {
       "type": "brand-site",
@@ -2151,6 +2210,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610131932_1717993172929_VUtwLd_LyN.jpg",
     "source": {
       "type": "brand-site",
@@ -2182,6 +2242,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 9.7,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240612101114_1718154674451_BGo4AZa57r.jpg",
     "source": {
       "type": "brand-site",
@@ -2213,6 +2274,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132714_1717993634339_dshEGyCDsC.jpg",
     "source": {
       "type": "brand-site",
@@ -2244,6 +2306,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 2.1,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132651_1717993611266_QFRonrkBzf.jpg",
     "source": {
       "type": "brand-site",
@@ -2275,6 +2338,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105908_1717984748214_qc34s7Vkq5.jpg",
     "source": {
       "type": "brand-site",
@@ -2336,6 +2400,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 14.2,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021185621_1792576581002_NyaJL6AVnt.png",
     "source": {
       "type": "brand-site",
@@ -2367,6 +2432,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132459_1717993499610_KiXcTR2q5P.jpg",
     "source": {
       "type": "brand-site",
@@ -2398,6 +2464,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 279.5,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610114915_1717987755314_1rAv8UqZUm.jpg",
     "source": {
       "type": "brand-site",
@@ -2487,6 +2554,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132210_1717993330781_04rKlgIKk6.jpg",
     "source": {
       "type": "brand-site",
@@ -2518,6 +2586,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105207_1717984327186_Sgj9kfKYCi.jpg",
     "source": {
       "type": "brand-site",
@@ -2579,6 +2648,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 74.7,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610115251_1717987971895_crJlbiHg7t.jpg",
     "source": {
       "type": "brand-site",
@@ -2610,6 +2680,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320000925_1742396965069_ekSqAIVc1L.jpg",
     "source": {
       "type": "brand-site",
@@ -2641,6 +2712,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240612101151_1718154711606_iC5h64zrID.jpg",
     "source": {
       "type": "brand-site",
@@ -2672,6 +2744,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 54.3,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610112857_1717986537987_H1q4z1rnt2.jpg",
     "source": {
       "type": "brand-site",
@@ -2703,6 +2776,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610114741_1717987661472_LqJw6WITHO.jpg",
     "source": {
       "type": "brand-site",
@@ -2734,6 +2808,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240612101052_1718154652699_a0ElVTNb16.jpg",
     "source": {
       "type": "brand-site",
@@ -2765,6 +2840,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320003134_1742398294871_z9t_oXfbA6.jpg",
     "source": {
       "type": "brand-site",
@@ -2796,6 +2872,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320002154_1742397714997_gJNgLAlBgB.jpg",
     "source": {
       "type": "brand-site",
@@ -2827,6 +2904,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132753_1717993673758__j_omi1oWY.jpg",
     "source": {
       "type": "brand-site",
@@ -2858,6 +2936,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132117_1717993277823_KRGDVA4aeJ.jpg",
     "source": {
       "type": "brand-site",
@@ -2889,6 +2968,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132830_1717993710301_PxTeTM9Suh.jpg",
     "source": {
       "type": "brand-site",
@@ -2920,6 +3000,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261008180940_1791450580164_7pt7Ed_UTa.png",
     "source": {
       "type": "brand-site",
@@ -2981,6 +3062,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 237.9,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132727_1717993647297_GiQ8g7jOCk.jpg",
     "source": {
       "type": "brand-site",
@@ -3042,6 +3124,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 237.9,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105838_1717984718108_ZB6aalHqIU.jpg",
     "source": {
       "type": "brand-site",
@@ -3103,6 +3186,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105600_1717984560889__UGBqFya7F.jpg",
     "source": {
       "type": "brand-site",
@@ -3194,6 +3278,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610114817_1717987697259_APSvRawmJi.jpg",
     "source": {
       "type": "brand-site",
@@ -3225,6 +3310,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610112826_1717986506337_AauGwyguRG.jpg",
     "source": {
       "type": "brand-site",
@@ -3256,6 +3342,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 8.1,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610113123_1717986683549_Q8E9tuNYJL.jpg",
     "source": {
       "type": "brand-site",
@@ -3287,6 +3374,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610104650_1717984010944__Ck8jyuaDL.jpg",
     "source": {
       "type": "brand-site",
@@ -3318,6 +3406,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 68,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20260916234952_1789570192916_xCpTUY41pJ.jpg",
     "source": {
       "type": "brand-site",
@@ -3349,6 +3438,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610112707_1717986427949_WKHpsJWXlk.jpg",
     "source": {
       "type": "brand-site",
@@ -3380,6 +3470,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320002019_1742397619030_g5iEBTRsp7.jpg",
     "source": {
       "type": "brand-site",
@@ -3497,6 +3588,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 157.5,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132948_1717993788811_j_eYzA1Esd.jpg",
     "source": {
       "type": "brand-site",
@@ -3528,6 +3620,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 4.3,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610114853_1717987733636_Uq2ZKYINXZ.jpg",
     "source": {
       "type": "brand-site",
@@ -3559,6 +3652,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610113234_1717986754069_tSPQqoiPj6.jpg",
     "source": {
       "type": "brand-site",
@@ -3590,6 +3684,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105545_1717984545629_CaGhOpvAnm.jpg",
     "source": {
       "type": "brand-site",
@@ -3621,6 +3716,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610110133_1717984893137_AqJAuHaq0t.jpg",
     "source": {
       "type": "brand-site",
@@ -3652,6 +3748,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 6.5,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132920_1717993760751_69WHioWjnb.jpg",
     "source": {
       "type": "brand-site",
@@ -3683,6 +3780,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132018_1717993218605_64Ij4AhmCE.jpg",
     "source": {
       "type": "brand-site",
@@ -3714,6 +3812,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132145_1717993305587_JyUa7vPj3s.jpg",
     "source": {
       "type": "brand-site",
@@ -3745,6 +3844,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20260401192153_1775038913170_2UFRSEFHv0.png",
     "source": {
       "type": "brand-site",
@@ -3776,6 +3876,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132819_1717993699956_cEyZRaBZh5.jpg",
     "source": {
       "type": "brand-site",
@@ -3807,6 +3908,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 354,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132223_1717993343456_4KESgpG57t.jpg",
     "source": {
       "type": "brand-site",
@@ -3868,6 +3970,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 24,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132446_1717993486995_hvfli27vPn.jpg",
     "source": {
       "type": "brand-site",
@@ -3929,6 +4032,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132048_1717993248890_NW1QEUmFtQ.jpg",
     "source": {
       "type": "brand-site",
@@ -3960,6 +4064,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320003615_1742398575781_Dy89tEHQTL.jpg",
     "source": {
       "type": "brand-site",
@@ -3991,6 +4096,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 176.5,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240904234012_1725460812247_PgldrBOdUW.jpg",
     "source": {
       "type": "brand-site",
@@ -4022,6 +4128,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610133054_1717993854434_bTty_9u3br.jpg",
     "source": {
       "type": "brand-site",
@@ -4053,6 +4160,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 1.1,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132638_1717993598875_AQ4q6GUaJD.jpg",
     "source": {
       "type": "brand-site",
@@ -4084,6 +4192,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 9.7,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105145_1717984305671_2_yE7sXma9.jpg",
     "source": {
       "type": "brand-site",
@@ -4115,6 +4224,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610131917_1717993157515_k1yeakRwwv.jpg",
     "source": {
       "type": "brand-site",
@@ -4146,6 +4256,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610115353_1717988033471_n8WL4rST4C.jpg",
     "source": {
       "type": "brand-site",
@@ -4177,6 +4288,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 157.5,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132935_1717993775051_eflW8NpTDq.jpg",
     "source": {
       "type": "brand-site",
@@ -4238,6 +4350,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610133038_1717993838652__Ax_Xwuz6T.jpg",
     "source": {
       "type": "brand-site",
@@ -4269,6 +4382,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610133007_1717993807130_nwB5CATOJJ.jpg",
     "source": {
       "type": "brand-site",
@@ -4300,6 +4414,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 11.7,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320004527_1742399127150_aZXw3Wbf4H.jpg",
     "source": {
       "type": "brand-site",
@@ -4331,6 +4446,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 41.2,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610113625_1717986985834_J_PTjRFq7P.jpg",
     "source": {
       "type": "brand-site",
@@ -4362,6 +4478,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105712_1717984632188_Lqh27degWu.jpg",
     "source": {
       "type": "brand-site",
@@ -4423,6 +4540,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 118,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105357_1717984437294_AduuhU3VyW.jpg",
     "source": {
       "type": "brand-site",
@@ -4454,6 +4572,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610104414_1717983854651_gNaXxjR35W.jpg",
     "source": {
       "type": "brand-site",
@@ -4485,6 +4604,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 158.2,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20260318150847_1773814127229_oIDmdAQwND.png",
     "source": {
       "type": "brand-site",
@@ -4516,6 +4636,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 67.2,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132511_1717993511025_ChoqheNJQf.jpg",
     "source": {
       "type": "brand-site",
@@ -4547,6 +4668,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610131835_1717993115036_XaPndW7UkR.jpg",
     "source": {
       "type": "brand-site",
@@ -4578,6 +4700,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610112734_1717986454714_tTXJ2aV1O8.jpg",
     "source": {
       "type": "brand-site",
@@ -4667,6 +4790,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132132_1717993292542_TOXDd7N_72.jpg",
     "source": {
       "type": "brand-site",
@@ -4728,6 +4852,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20251106022624_1762363584516_gmIV9uXczk.png",
     "source": {
       "type": "brand-site",
@@ -4759,6 +4884,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20251210220621_1765371981583_lnOltIAEKR.png",
     "source": {
       "type": "brand-site",
@@ -4790,6 +4916,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132302_1717993382502_3JianCydlm.jpg",
     "source": {
       "type": "brand-site",
@@ -4821,6 +4948,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20260318150836_1773814116733_8c9H4Rw3gH.png",
     "source": {
       "type": "brand-site",
@@ -4852,6 +4980,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320004730_1742399250273_UPT0oK5fSb.jpg",
     "source": {
       "type": "brand-site",
@@ -4883,6 +5012,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261028231148_1793196708947_Ohmw9SD0GT.jpg",
     "source": {
       "type": "brand-site",
@@ -4914,6 +5044,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610104323_1717983803197_Dpwa_RK4_F.jpg",
     "source": {
       "type": "brand-site",
@@ -4945,6 +5076,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021185530_1792576530701_LWNlzqv3sS.png",
     "source": {
       "type": "brand-site",
@@ -4976,6 +5108,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320003451_1742398491079_wWQva965Sn.jpg",
     "source": {
       "type": "brand-site",
@@ -5037,6 +5170,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 49.3,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132535_1717993535868_Dk0SpiNnAo.jpg",
     "source": {
       "type": "brand-site",
@@ -5068,6 +5202,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 11.7,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320002658_1742398018940_tQcZf5VEmt.jpg",
     "source": {
       "type": "brand-site",
@@ -5129,6 +5264,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240703154302_1719988982437_ZzHlEUdQwF.jpg",
     "source": {
       "type": "brand-site",
@@ -5160,6 +5296,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 11.7,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610115001_1717987801368_av938eflM8.jpg",
     "source": {
       "type": "brand-site",
@@ -5191,6 +5328,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610104240_1717983760778_agCooQEUb4.jpg",
     "source": {
       "type": "brand-site",
@@ -5282,6 +5420,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132238_1717993358631_MGPEpkvNh1.jpg",
     "source": {
       "type": "brand-site",
@@ -5313,6 +5452,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105007_1717984207073_HqCto2mw3y.jpg",
     "source": {
       "type": "brand-site",
@@ -5344,6 +5484,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 8.7,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105522_1717984522154_Wf1ds9riaV.jpg",
     "source": {
       "type": "brand-site",
@@ -5375,6 +5516,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 3.5,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132157_1717993317456_RCHCZKkudt.jpg",
     "source": {
       "type": "brand-site",
@@ -5406,6 +5548,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105413_1717984453131_1es5v0RxH2.jpg",
     "source": {
       "type": "brand-site",
@@ -5437,6 +5580,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 0,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320002931_1742398171188_QX5SewCVs4.jpg",
     "source": {
       "type": "brand-site",
@@ -5468,6 +5612,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 50.4,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105659_1717984619283_Ssc082a5GK.jpg",
     "source": {
       "type": "brand-site",
@@ -5499,6 +5644,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 354,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320001838_1742397518902_MCGDHqjxXi.jpg",
     "source": {
       "type": "brand-site",
@@ -5530,6 +5676,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132804_1717993684465__jH6f5a2VM.jpg",
     "source": {
       "type": "brand-site",
@@ -5561,6 +5708,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 3.9,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610110159_1717984919074_jg4RYBdr_J.jpg",
     "source": {
       "type": "brand-site",
@@ -5592,6 +5740,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 72.5,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610112917_1717986557781__XIcwRbg0h.jpg",
     "source": {
       "type": "brand-site",
@@ -5623,6 +5772,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610131759_1717993079921_A7Gr7qp0g2.jpg",
     "source": {
       "type": "brand-site",
@@ -5684,6 +5834,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105821_1717984701991_RUKCqSZ_HO.jpg",
     "source": {
       "type": "brand-site",
@@ -5715,6 +5866,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 354,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20250320004326_1742399006488_yI4cvwXy6N.jpg",
     "source": {
       "type": "brand-site",
@@ -5746,6 +5898,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610105046_1717984246492_KeavFH2VTO.jpg",
     "source": {
       "type": "brand-site",
@@ -5777,6 +5930,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 118,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20260902203101_1788348661533_weMnhAbV2Q.jpg",
     "source": {
       "type": "brand-site",
@@ -5808,6 +5962,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 236,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610132739_1717993659672_JFeCQ5qV53.jpg",
     "source": {
       "type": "brand-site",
@@ -5839,6 +5994,7 @@
       "transFat": null,
       "cholesterol": null
     },
+    "caffeine": 7.8,
     "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20240610104630_1717983990934_v3HPYN93uK.jpg",
     "source": {
       "type": "brand-site",
@@ -5879,7 +6035,7 @@
   {
     "id": "mega-ff575f86fb",
     "name": "바질 치폴레치킨 치아바타",
-    "category": "간식",
+    "category": "식사",
     "stores": [
       "mega"
     ],
