@@ -44,6 +44,10 @@ export const MFDS_BRANDS: readonly { maker: string; brand: BrandId }[] = [
   { maker: '컴포즈커피', brand: 'compose' },
   { maker: '빽다방', brand: 'paik' },
   { maker: '할리스', brand: 'hollys' },
+  { maker: '노브랜드버거', brand: 'nobrand' },
+  { maker: '프랭크버거', brand: 'frank' },
+  // Not in the DB; its own site is read instead (sites/subway.ts).
+  { maker: '서브웨이', brand: 'subway' },
 ];
 
 /**

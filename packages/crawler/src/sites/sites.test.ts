@@ -8,6 +8,7 @@ import { parseHollysPage } from './hollys';
 import { parseMegaPage } from './mega';
 import { parsePaikPage, splitPaikName } from './paik';
 import { starbucksProduct } from './starbucks';
+import { parseSubwayList, parseSubwayNutrition } from './subway';
 
 const TODAY = '2026-11-27';
 const valid = (products: (Product | null)[]) => products.forEach((p) => expect(ProductSchema.safeParse(p).success).toBe(true));
@@ -215,5 +216,24 @@ describe('clearImpossible', () => {
   it('clears protein or sugar that holds more energy than the item, keeps the rest', () => {
     const n = clearImpossible({ kcal: 235, protein: 60, sugar: 18, sodium: 46, satFat: 8, carbs: null, fat: null, transFat: null, cholesterol: null });
     expect(n).toMatchObject({ kcal: 235, protein: null, sugar: 18, sodium: 46 });
+  });
+});
+
+describe('subway', () => {
+  it('reads list items and the nutrition table of an item page', () => {
+    const list = `<li data-menusubsort="1"><div class="img"><img src="/upload/menu/1791792537590_jNhWrL.png" alt="램 &amp; 후무스" /></div>
+      <strong class="tit">램 &amp; 후무스</strong>
+      <a href="#" onclick="menuDetail(this); return false;" data-category="sandwich" data-menuitemidx="1615" class="btn_view"></a></li>`;
+    expect(parseSubwayList(list)).toEqual([
+      { category: 'sandwich', idx: '1615', name: '램 & 후무스', image: 'https://www.subway.co.kr/upload/menu/1791792537590_jNhWrL.png' },
+    ]);
+    const page = `<table>
+<thead>
+<TR><th scope="col">중량(g)</th>
+<th scope="col">열량(kcal)</th><th scope="col">단백질(g)</th><th scope="col">포화지방(g)</th><th scope="col">당류(g)</th><th scope="col">나트륨(mg)</th>
+</TR></thead><tbody>
+<TR><td>241</td>
+<td>406</td><td>21(38%)</td><td>3.7(25%)</td><td>6.5</td><td>680(34%)</td></TR></tbody></table>`;
+    expect(parseSubwayNutrition(page)).toMatchObject({ weight: 241, nutrition: { kcal: 406, protein: 21, satFat: 3.7, sugar: 6.5, sodium: 680 } });
   });
 });

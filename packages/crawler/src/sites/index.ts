@@ -5,6 +5,7 @@ import { fetchHollysProducts } from './hollys';
 import { fetchMegaProducts } from './mega';
 import { fetchPaikProducts } from './paik';
 import { fetchStarbucksProducts } from './starbucks';
+import { fetchSubwayProducts } from './subway';
 
 /**
  * Brands whose own site lists the current menu with nutrition and photos. These replace
@@ -17,4 +18,5 @@ export const SITE_SOURCES: Partial<Record<BrandId, () => Promise<Product[]>>> = 
   hollys: fetchHollysProducts,
   paik: fetchPaikProducts,
   compose: fetchComposeProducts,
+  subway: fetchSubwayProducts,
 };
