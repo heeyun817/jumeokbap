@@ -61,25 +61,19 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
       <div className="workspace">
         <aside className="filters">
           <h2>탐색 조건</h2>
-          <div className="group">
-            <span className="group-title">카테고리</span>
-            <div className="choices">
-              {CATEGORIES.map((category) => (
-                <Link key={category} href={`/${toQuery(selection, { category, categoryChosen: true })}`} aria-current={selection.category === category ? 'true' : undefined}>
-                  {category}
-                </Link>
-              ))}
-            </div>
+          <div className="choices" role="group" aria-label="카테고리 선택">
+            {CATEGORIES.map((category) => (
+              <Link key={category} href={`/${toQuery(selection, { category, categoryChosen: true })}`} aria-current={selection.category === category ? 'true' : undefined}>
+                {category}
+              </Link>
+            ))}
           </div>
-          <div className="group">
-            <span className="group-title">목적</span>
-            <div className="choices">
-              {GOALS.map((goal) => (
-                <Link key={goal.id} href={`/${toQuery(selection, { goal: goal.id })}`} aria-current={selection.goal === goal.id ? 'true' : undefined}>
-                  {goal.name}
-                </Link>
-              ))}
-            </div>
+          <div className="choices" role="group" aria-label="목적 선택">
+            {GOALS.map((goal) => (
+              <Link key={goal.id} href={`/${toQuery(selection, { goal: goal.id })}`} aria-current={selection.goal === goal.id ? 'true' : undefined}>
+                {goal.name}
+              </Link>
+            ))}
           </div>
           <Link className="primary" href={`/ranking${toQuery(selection)}`}>
             전체 랭킹 보기

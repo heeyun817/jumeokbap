@@ -53,8 +53,6 @@ nav a[aria-current]{font-weight:700;text-decoration:underline;text-decoration-co
 .workspace{margin-top:18px}
 .filters{display:flex;flex-wrap:wrap;align-items:center;gap:12px 36px;margin-bottom:28px}
 .filters h2,.sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
-.group{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
-.group-title{font-size:13px;color:var(--muted)}
 .choices,.guide-tabs{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
 .choices a,.guide-tabs a,.primary,.more,.text-link,.nav,.guide-link,.source-link{
   display:inline-flex;align-items:center;justify-content:center;min-width:var(--target);min-height:var(--target);
@@ -156,7 +154,7 @@ footer{margin-top:52px;border-top:1px solid var(--line);padding-top:14px}
   .heading-line h1{max-width:72%;font-size:26px}
   .product-layout,.guide-layout{grid-template-columns:minmax(0,1fr);gap:20px}
   .workspace{margin-top:10px}
-  .filters{display:grid;gap:10px;margin-bottom:20px}.group{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px}
+  .filters{display:grid;gap:10px;margin-bottom:20px}
   .choices a,.guide-tabs a{padding-inline:12px}
   .primary{margin:0;width:100%}
   .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
