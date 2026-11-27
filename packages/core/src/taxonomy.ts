@@ -7,6 +7,7 @@ export const STORE_TYPES = {
   convenience: '편의점',
   cafe: '카페',
   burger: '버거',
+  restaurant: '식당',
 } as const;
 export type StoreType = keyof typeof STORE_TYPES;
 
@@ -33,6 +34,9 @@ export const BRANDS = [
   { id: 'lotteria', name: '롯데리아', storeType: 'burger' },
   { id: 'momstouch', name: '맘스터치', storeType: 'burger' },
   { id: 'kfc', name: 'KFC', storeType: 'burger' },
+  { id: 'nobrand', name: '노브랜드버거', storeType: 'burger' },
+  { id: 'frank', name: '프랭크버거', storeType: 'burger' },
+  { id: 'subway', name: '서브웨이', storeType: 'restaurant' },
 ] as const satisfies readonly Brand[];
 
 export type BrandId = (typeof BRANDS)[number]['id'];

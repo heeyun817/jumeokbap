@@ -2,15 +2,18 @@ import { CATEGORIES, KINDS, brandsOfStoreType, getKind, kindOf, rankProducts, ty
 import { catalog, ranking } from '@/lib/data';
 import { kindParam, parseSelection, toQuery, type SearchParams, type Selection } from '@/lib/selection';
 
-/** Menus for cafes and burger stores. Convenience stores sell too many kinds of goods for a
- * fixed list, so their menu is the product kinds they actually have (프로틴 음료, 요거트...). */
-const menus: Record<Exclude<StoreType, 'convenience'>, string[]> = {
+/** Store types whose menu is the product kinds they actually have (프로틴 음료, 요거트, 샐러드...):
+ * convenience stores sell too many kinds of goods for a fixed list, restaurants vary by brand. */
+const BY_KIND: ReadonlySet<StoreType> = new Set(['convenience', 'restaurant']);
+
+/** Fixed menus for cafes and burger stores. */
+const menus: Record<'cafe' | 'burger', string[]> = {
   cafe: ['음료', '음식'],
   burger: ['버거', '사이드', '디저트', '음료', '랩'],
 };
 
 export function productMenu(product: Product, store: StoreType): string {
-  if (store === 'convenience') return getKind(kindOf(product)).name;
+  if (BY_KIND.has(store)) return getKind(kindOf(product)).name;
   if (product.category === '음료') return '음료';
   if (store === 'cafe') return '음식';
   if (store === 'burger') {
@@ -55,14 +58,14 @@ export function browse(params: SearchParams) {
 
   const brandsInStore = new Set(brandsOfStoreType(store).map((brand) => brand.id));
   const inStore = (product: Product) => product.stores.some((brand) => brandsInStore.has(brand) && (selection.brand === 'all' || brand === selection.brand));
-  const menuOf = (product: Product) => (store === 'convenience' ? getKind(data.kinds.get(product.id)!).name : productMenu(product, store));
+  const menuOf = (product: Product) => (BY_KIND.has(store) ? getKind(data.kinds.get(product.id)!).name : productMenu(product, store));
   const options =
-    store === 'convenience'
+    BY_KIND.has(store)
       ? (() => {
           const present = new Set(data.products.filter(inStore).map(menuOf));
           return KINDS.map((k) => k.name).filter((name) => present.has(name));
         })()
-      : menus[store];
+      : menus[store as 'cafe' | 'burger'];
   const requested = Array.isArray(params.menu) ? params.menu[0] : params.menu;
   // Old shared links can specify a broad scoring category, such as convenience + 식사.
   const menu = requested && options.includes(requested) ? requested
