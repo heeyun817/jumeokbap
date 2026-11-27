@@ -19,9 +19,12 @@ export function ProductCard({ ranked, goal, tied, showRank, endorsements }: Prop
   return (
     <Link className="product" href={`/product/${product.id}?goal=${goal}`}>
       <div className="picture" data-brand={product.stores[0]}><ProductImage src={product.image} fallbackBrand={product.stores[0]} /></div>
+      <div className="promo-tags">
+        {showRank && rank !== null ? <span className="position">{position}</span> : <span className="sr-only">{position}</span>}
+        <EndorsementBadge endorsements={endorsements} />
+      </div>
       <div className="product-copy">
         <div className="identity">
-          {showRank && rank !== null ? <span className="position">{position}</span> : <span className="sr-only">{position}</span>}
           <span>{brandName(product.stores[0]!)}</span>
         </div>
         <h3>{product.name}</h3>
@@ -33,7 +36,6 @@ export function ProductCard({ ranked, goal, tied, showRank, endorsements }: Prop
           <span>{nutrientText(product, GOAL_METRIC[goal])}</span>
           {result.scored ? <b>{result.score}<span className="unit">점</span></b> : <span>산정 전</span>}
         </div>
-        <EndorsementBadge endorsements={endorsements} />
       </div>
     </Link>
   );

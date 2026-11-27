@@ -33,8 +33,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
       {brands.length > 0 && (
         <nav className="brand-list" aria-label="브랜드">
           <Link className="all" href={`/${toQuery(selection, { brand: 'all' })}`} aria-current={selection.brand === 'all' ? 'true' : undefined}>
-
-            <span>전체</span>
+            <i aria-hidden="true">ALL</i><span>전체</span>
           </Link>
           {brands.map((brand) => {
             const count = productCount(brand.id as (typeof BRANDS)[number]['id'], data);
