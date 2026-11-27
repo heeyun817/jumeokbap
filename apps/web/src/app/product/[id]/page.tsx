@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { DAILY_VALUES, GOALS, describeProduct, formatNumber, getBrand, scoreProduct, servingText, type BrandId, type GoalId } from '@jumeokbap/core';
 import { ProductImage } from '@/components/ProductImage';
 import { SiteHeader } from '@/components/SiteHeader';
+import { productMenu } from '../../_browse';
 import { catalog } from '@/lib/data';
 import type { SearchParams } from '@/lib/selection';
 import { NUTRIENT_ROWS, SOURCE_LABELS, bestReason, brandName, conversionNote, worstReason } from '@/lib/view';
@@ -31,20 +32,21 @@ export default async function ProductPage({ params, searchParams }: Props) {
   const brand = getBrand(product.stores[0] as BrandId);
   const endorsements = data.endorsements.get(product.id) ?? [];
   const missing = NUTRIENT_ROWS.filter((r) => product.nutrition[r.key] === null).map((r) => r.label);
-  const backQuery = `?brand=${brand.id}&category=${product.category}&goal=${goal}`;
+  const menu = productMenu(product, brand.storeType);
+  const backQuery = `?brand=${brand.id}&category=${product.category}&menu=${encodeURIComponent(menu)}&goal=${goal}`;
 
   return (
     <>
       <SiteHeader current="product" query={`?goal=${goal}`} />
       <Link className="nav" href={`/ranking${backQuery}`}>
-        {brand.name} {product.category} 랭킹
+        {brand.name} {menu} 랭킹
       </Link>
 
       <div className="product-layout">
         <div className="band">
           <div className="band-copy">
             <small>
-              {brandName(brand.id)} / {product.category}
+              {brandName(brand.id)} / {menu}
               {product.maker ? ` / ${product.maker}` : ''}
             </small>
             <h1>{product.name}</h1>

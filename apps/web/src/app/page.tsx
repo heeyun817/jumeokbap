@@ -1,30 +1,30 @@
 import Link from 'next/link';
-import { BRANDS, CATEGORIES, GOALS, STORE_TYPES, brandsOfStoreType, type StoreType } from '@jumeokbap/core';
+import { BRANDS,  GOALS, STORE_TYPES, brandsOfStoreType, type StoreType } from '@jumeokbap/core';
 import { ProductGrid } from '@/components/ProductGrid';
 import { SiteHeader } from '@/components/SiteHeader';
-import { catalog, productCount, ranking } from '@/lib/data';
-import { parseSelection, storeChange, toQuery, type SearchParams } from '@/lib/selection';
+import { productCount } from '@/lib/data';
+import { toQuery, type SearchParams } from '@/lib/selection';
 import { scopeLabel } from '@/lib/view';
+
+import { browse } from './_browse';
 
 const STORE_TABS: (StoreType | 'all')[] = ['all', 'cafe', 'convenience', 'burger'];
 const PICKS = 8;
 
 export default async function Home({ searchParams }: { searchParams: Promise<SearchParams> }) {
-  const selection = parseSelection(await searchParams);
-  const data = catalog();
-  const ranked = ranking(selection, data);
+  const { selection, data, ranked, menu, options, query } = browse(await searchParams);
   const picks = ranked.filter((r) => r.rank !== null).slice(0, PICKS);
   const brands = selection.store === 'all' ? [] : brandsOfStoreType(selection.store);
   const goalName = GOALS.find((g) => g.id === selection.goal)!.name;
 
   return (
     <>
-      <SiteHeader current="home" query={toQuery(selection)} />
+      <SiteHeader current="home" query={query()} />
       <h1 className="page-title">매장별 상품</h1>
 
       <nav className="store-tabs" aria-label="매장 종류">
         {STORE_TABS.map((store) => (
-          <Link key={store} href={`/${toQuery(selection, storeChange(selection, store))}`} aria-current={selection.store === store ? 'true' : undefined}>
+          <Link key={store} href={`/${toQuery(selection, { store, brand: 'all', categoryChosen: false })}`} aria-current={selection.store === store ? 'true' : undefined}>
             {store === 'all' ? '전체' : STORE_TYPES[store]}
           </Link>
         ))}
@@ -32,7 +32,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
 
       {brands.length > 0 && (
         <nav className="brand-list" aria-label="브랜드">
-          <Link className="all" href={`/${toQuery(selection, { brand: 'all' })}`} aria-current={selection.brand === 'all' ? 'true' : undefined}>
+          <Link className="all" href={`/${query({ brand: 'all' })}`} aria-current={selection.brand === 'all' ? 'true' : undefined}>
             <i aria-hidden="true">ALL</i><span>전체</span>
           </Link>
           {brands.map((brand) => {
@@ -41,7 +41,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
               <Link
                 key={brand.id}
                 className={count === 0 ? 'empty' : undefined}
-                href={`/${toQuery(selection, { brand: brand.id as (typeof BRANDS)[number]['id'] })}`}
+                href={`/${query({ brand: brand.id as (typeof BRANDS)[number]['id'] })}`}
                 aria-current={selection.brand === brand.id ? 'true' : undefined}
               >
                 <i aria-hidden="true">
@@ -62,20 +62,20 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
         <aside className="filters">
           <h2>탐색 조건</h2>
           <div className="choices" role="group" aria-label="카테고리 선택">
-            {CATEGORIES.map((category) => (
-              <Link key={category} href={`/${toQuery(selection, { category, categoryChosen: true })}`} aria-current={selection.category === category ? 'true' : undefined}>
+            {options.map((category) => (
+              <Link key={category} href={`/${selection.store === 'all' ? toQuery(selection, {}, { category }) : query({}, { menu: category })}`} aria-current={menu === category ? 'true' : undefined}>
                 {category}
               </Link>
             ))}
           </div>
           <div className="choices" role="group" aria-label="목적 선택">
             {GOALS.map((goal) => (
-              <Link key={goal.id} href={`/${toQuery(selection, { goal: goal.id })}`} aria-current={selection.goal === goal.id ? 'true' : undefined}>
+              <Link key={goal.id} href={`/${query({ goal: goal.id })}`} aria-current={selection.goal === goal.id ? 'true' : undefined}>
                 {goal.name}
               </Link>
             ))}
           </div>
-          <Link className="primary" href={`/ranking${toQuery(selection)}`}>
+          <Link className="primary" href={`/ranking${query()}`}>
             전체 랭킹 보기
           </Link>
         </aside>
@@ -83,7 +83,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
         <section aria-labelledby="picks-title">
           <div className="between">
             <h2 id="picks-title">
-              {selection.category} 상위 상품
+              {menu} 상위 상품
             </h2>
             <small>{scopeLabel(selection)} / {goalName} 기준</small>
           </div>

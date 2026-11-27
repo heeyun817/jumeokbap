@@ -3,8 +3,8 @@ import Link from 'next/link';
 import { GOALS, formatNumber } from '@jumeokbap/core';
 import { ProductGrid } from '@/components/ProductGrid';
 import { SiteHeader } from '@/components/SiteHeader';
-import { catalog, ranking } from '@/lib/data';
-import { parseSelection, toQuery, type SearchParams } from '@/lib/selection';
+import { browse } from '../_browse';
+import { type SearchParams } from '@/lib/selection';
 import { scopeLabel } from '@/lib/view';
 
 export const metadata: Metadata = { title: '영양 랭킹' };
@@ -13,26 +13,24 @@ const PAGE = 50;
 
 export default async function RankingPage({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const params = await searchParams;
-  const selection = parseSelection(params);
+  const { selection, data, ranked, menu, query: browseQuery } = browse(params);
   const limit = Math.max(PAGE, Number(params.limit) || PAGE);
-  const data = catalog();
-  const ranked = ranking(selection, data);
   const shown = ranked.slice(0, limit);
   const goalName = GOALS.find((g) => g.id === selection.goal)!.name;
-  const query = toQuery(selection);
+  const query = browseQuery();
 
   return (
     <>
       <SiteHeader current="ranking" query={query} />
       <div className="ranking-sheet">
         <div className="heading-line">
-          <h1>{scopeLabel(selection)} {selection.category} 랭킹</h1>
+          <h1>{scopeLabel(selection)} {menu} 랭킹</h1>
           <Link className="text-link" href={`/${query}`}>조건 바꾸기</Link>
         </div>
         <section>
           <nav className="guide-tabs" aria-label="목적">
             {GOALS.map((goal) => (
-              <Link key={goal.id} href={`/ranking${toQuery(selection, { goal: goal.id })}`} aria-current={goal.id === selection.goal ? 'true' : undefined}>
+              <Link key={goal.id} href={`/ranking${browseQuery({ goal: goal.id })}`} aria-current={goal.id === selection.goal ? 'true' : undefined}>
                 {goal.name}
               </Link>
             ))}
@@ -42,7 +40,7 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
               className="recommend-switch"
               role="switch"
               aria-checked={selection.recommendedOnly}
-              href={`/ranking${toQuery(selection, { recommendedOnly: !selection.recommendedOnly })}`}
+              href={`/ranking${browseQuery({ recommendedOnly: !selection.recommendedOnly })}`}
             >
               <span className="track" aria-hidden="true" />
               추천 상품만 보기
@@ -61,7 +59,7 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
           <ProductGrid visible={shown} ranking={ranked} goal={selection.goal} endorsements={data.endorsements} />
 
           {ranked.length > shown.length && (
-            <Link className="more" href={`/ranking${toQuery(selection, {}, { limit: String(limit + PAGE) })}`} scroll={false}>
+            <Link className="more" href={`/ranking${browseQuery({}, { limit: String(limit + PAGE) })}`} scroll={false}>
               더 보기 ({formatNumber(ranked.length - shown.length)}개 남음)
             </Link>
           )}
