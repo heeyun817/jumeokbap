@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "nobrand-00b4e77105",
+    "name": "그릴드불고기 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 164,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 426,
+      "protein": 16,
+      "sugar": 12,
+      "sodium": 699,
+      "satFat": 5,
+      "carbs": 39,
+      "fat": 23,
+      "transFat": 0.3,
+      "cholesterol": 39
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0006",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-00f603f7ef",
+    "name": "오리지널",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 189,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 438,
+      "protein": 17,
+      "sugar": 8,
+      "sodium": 643,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0029",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-02516b7f32",
+    "name": "스리라차치킨 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 218,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 521,
+      "protein": 25,
+      "sugar": 18,
+      "sodium": 1127,
+      "satFat": 5,
+      "carbs": 52,
+      "fat": 24,
+      "transFat": 0.2,
+      "cholesterol": 81
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0067",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-0895325540",
+    "name": "갈릭앤갈릭 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 175,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 487,
+      "protein": 16,
+      "sugar": 6,
+      "sodium": 733,
+      "satFat": 6,
+      "carbs": 42,
+      "fat": 28,
+      "transFat": 0.4,
+      "cholesterol": 39
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0152",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-0978cc0a7e",
+    "name": "더블 그릴드 불고기",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 231,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 578,
+      "protein": 28,
+      "sugar": 17,
+      "sodium": 991,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0004",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-0b02b80444",
+    "name": "콰트로 맥앤치즈 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 223,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 629,
+      "protein": 24,
+      "sugar": 6,
+      "sodium": 1280,
+      "satFat": 12,
+      "carbs": 46,
+      "fat": 38,
+      "transFat": 0.4,
+      "cholesterol": 86
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0224",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-0e56820994",
+    "name": "치플레핫치킨 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 195,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 456,
+      "protein": 18,
+      "sugar": 11,
+      "sodium": 1147,
+      "satFat": 4,
+      "carbs": 41,
+      "fat": 24,
+      "transFat": 0.1,
+      "cholesterol": 43
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0220",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-12d8c45017",
+    "name": "코울슬로치킨 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 218,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 556,
+      "protein": 24,
+      "sugar": 13,
+      "sodium": 1325,
+      "satFat": 6,
+      "carbs": 48,
+      "fat": 30,
+      "transFat": 0.2,
+      "cholesterol": 86
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0108",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-23a0e286e0",
+    "name": "치폴레 핫 치킨",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 195,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 456,
+      "protein": 18,
+      "sugar": 11,
+      "sodium": 1147,
+      "satFat": 4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0292",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-2ac99ebaee",
+    "name": "페퍼로니피자 치킨 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 247,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 593,
+      "protein": 30,
+      "sugar": 10,
+      "sodium": 1566,
+      "satFat": 8,
+      "carbs": 41,
+      "fat": 34,
+      "transFat": 0.3,
+      "cholesterol": 97
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0236",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-2bf1585ddf",
+    "name": "더블치즈 베이컨 시그니처 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 228,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 552,
+      "protein": 25,
+      "sugar": 7,
+      "sodium": 1484,
+      "satFat": 9,
+      "carbs": 38,
+      "fat": 33,
+      "transFat": 0.4,
+      "cholesterol": 95
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0166",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-32b01c8f87",
+    "name": "통마늘 베이컨",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 194,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 526,
+      "protein": 23,
+      "sugar": 7,
+      "sodium": 916,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0039",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-428675031a",
+    "name": "트리플 베이컨",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 255,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 645,
+      "protein": 33,
+      "sugar": 9,
+      "sodium": 1673,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0041",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-46c6b123e4",
+    "name": "스모키살사 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 215,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 449,
+      "protein": 19,
+      "sugar": 10,
+      "sodium": 1019,
+      "satFat": 7,
+      "carbs": 37,
+      "fat": 25,
+      "transFat": 0.3,
+      "cholesterol": 70
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0068",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-4ca6eac8bb",
+    "name": "투머치 베이컨 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 261,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 613,
+      "protein": 34,
+      "sugar": 9,
+      "sodium": 1869,
+      "satFat": 10,
+      "carbs": 35,
+      "fat": 37,
+      "transFat": 0.4,
+      "cholesterol": 130
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0230",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-4f0d0a04b1",
+    "name": "갈릭앤갈릭",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 175,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 487,
+      "protein": 16,
+      "sugar": 6,
+      "sodium": 733,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0002",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-50af7d7d4d",
+    "name": "NBB 어메이징 더블 업",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 282,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 725,
+      "protein": 32,
+      "sugar": 9,
+      "sodium": 1433,
+      "satFat": 15,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-52b1a79fe9",
+    "name": "산체스 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 233,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 424,
+      "protein": 19,
+      "sugar": 10,
+      "sodium": 976,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0059",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-59a02d1c9d",
+    "name": "NBB 어메이징 감바스",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 187,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 439,
+      "protein": 16,
+      "sugar": 9,
+      "sodium": 1090,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0243",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-5ea5cd5fd6",
+    "name": "NBB 어메이징 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 282,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 725,
+      "protein": 32,
+      "sugar": 9,
+      "sodium": 1433,
+      "satFat": 15,
+      "carbs": 37,
+      "fat": 50,
+      "transFat": 0.5,
+      "cholesterol": 134
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0003",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-6a9dd0d9f6",
+    "name": "미트 마니아",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 305,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 750,
+      "protein": 37,
+      "sugar": 9,
+      "sodium": 1796,
+      "satFat": 13,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0010",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-7dc274079b",
+    "name": "메가바이트 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 216,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 657,
+      "protein": 19,
+      "sugar": 7,
+      "sodium": 989,
+      "satFat": 7,
+      "carbs": 47,
+      "fat": 44,
+      "transFat": 0.3,
+      "cholesterol": 70
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0029",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-89f9934d14",
+    "name": "비스크 치즈 새우",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 183,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 425,
+      "protein": 15,
+      "sugar": 7,
+      "sodium": 1146,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0260",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-8b1be306c9",
+    "name": "NBB 어메이징 더블",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 204,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 555,
+      "protein": 24,
+      "sugar": 8,
+      "sodium": 1104,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0001",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-92b21f0585",
+    "name": "페퍼로니 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 193,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 490,
+      "protein": 22,
+      "sugar": 9,
+      "sodium": 1249,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0122",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-98f0fb1c19",
+    "name": "시그니처",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 213,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 530,
+      "protein": 21,
+      "sugar": 9,
+      "sodium": 1137,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0016",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-9affa6e17d",
+    "name": "멕시칸 칠리 치즈",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 200,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 528,
+      "protein": 26,
+      "sugar": 9,
+      "sodium": 1246,
+      "satFat": 10,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0006",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-9c71e6d92a",
+    "name": "미트마니아 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 305,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 750,
+      "protein": 37,
+      "sugar": 9,
+      "sodium": 1796,
+      "satFat": 13,
+      "carbs": 42,
+      "fat": 48,
+      "transFat": 0.6,
+      "cholesterol": 125
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0032",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-9db48e7a22",
+    "name": "데리마요 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 206,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 449,
+      "protein": 19,
+      "sugar": 11,
+      "sodium": 908,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0022",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-a2c5cc1ad4",
+    "name": "NBB 시그니처 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 213,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 530,
+      "protein": 21,
+      "sugar": 9,
+      "sodium": 1137,
+      "satFat": 9,
+      "carbs": 37,
+      "fat": 33,
+      "transFat": 0.4,
+      "cholesterol": 80
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0002",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-a66ca02ab4",
+    "name": "NBB 어메이징 감바스 새우",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 194,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 473,
+      "protein": 20,
+      "sugar": 10,
+      "sodium": 1150,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0244",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-a958cee422",
+    "name": "NBB 오리지널 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 189,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 438,
+      "protein": 17,
+      "sugar": 8,
+      "sodium": 643,
+      "satFat": 6,
+      "carbs": 35,
+      "fat": 26,
+      "transFat": 0.3,
+      "cholesterol": 44
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0004",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-b9e7c8d39f",
+    "name": "메가바이트",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 216,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 657,
+      "protein": 19,
+      "sugar": 7,
+      "sodium": 989,
+      "satFat": 7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0012",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-c645a0286d",
+    "name": "페퍼로니치킨 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 189,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 482,
+      "protein": 22,
+      "sugar": 9,
+      "sodium": 1145,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0123",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-d48af8f556",
+    "name": "더블치즈 베이컨 시그니처",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 228,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 552,
+      "protein": 25,
+      "sugar": 7,
+      "sodium": 1484,
+      "satFat": 9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0004",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-d9c925c4df",
+    "name": "그릴드 불고기",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 164,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 426,
+      "protein": 16,
+      "sugar": 12,
+      "sodium": 699,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123170000-0002",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-dbae56c74c",
+    "name": "오리지널 새우",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 176,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 429,
+      "protein": 13,
+      "sugar": 9,
+      "sodium": 926,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0273",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-dd727921ce",
+    "name": "코울슬로 치킨",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 218,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 530,
+      "protein": 27,
+      "sugar": 9,
+      "sodium": 1308,
+      "satFat": 6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-091000000-0297",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-e0acca3290",
+    "name": "클럽 샌드위치 버거",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 242,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 479,
+      "protein": 25,
+      "sugar": 9,
+      "sodium": 1948,
+      "satFat": 12,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123000000-0037",
+      "checkedAt": "2026-10-13"
+    }
+  },
+  {
+    "id": "nobrand-fb1cf8c115",
+    "name": "치즈",
+    "category": "식사",
+    "stores": [
+      "nobrand"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 140,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 423,
+      "protein": 14,
+      "sugar": 7,
+      "sodium": 816,
+      "satFat": 8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "source": {
+      "type": "mfds-nutrition-db",
+      "ref": "D202-123320000-0017",
+      "checkedAt": "2026-10-13"
+    }
+  }
+]

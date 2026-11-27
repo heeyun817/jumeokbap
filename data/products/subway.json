@@ -1,0 +1,1826 @@
+[
+  {
+    "id": "subway-027e44013c",
+    "name": "로티세리 바비큐 치킨",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 249,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 327,
+      "protein": 29.1,
+      "sugar": 7.8,
+      "sodium": 542,
+      "satFat": 2.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Rotisserie-Barbecue-Chicken_20211231023137878.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1406",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-04f64e38ed",
+    "name": "그린 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 214,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 91.8,
+      "protein": 4.8,
+      "sugar": 5.1,
+      "sodium": 111,
+      "satFat": 2.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780054599695_Smoqn0.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1579",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-0768d9b5f9",
+    "name": "쉬림프 아보카도 그레인 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 350,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 327,
+      "protein": 16.5,
+      "sugar": 6.2,
+      "sodium": 411,
+      "satFat": 3.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1781490060879_VpDzDc.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1591",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-077501089a",
+    "name": "램 & 후무스",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 241,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 406,
+      "protein": 21,
+      "sugar": 6.5,
+      "sodium": 680,
+      "satFat": 3.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1791792537590_jNhWrL.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1615",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-152c66073a",
+    "name": "풀드포크 바비큐",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 235,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 327,
+      "protein": 24.8,
+      "sugar": 7.8,
+      "sodium": 689,
+      "satFat": 2.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Pulled-Pork+cheese_20211231095012512.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1524",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-174eea7efb",
+    "name": "그린 그레인 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 274,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 237,
+      "protein": 8.6,
+      "sugar": 5.5,
+      "sodium": 165,
+      "satFat": 2.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780246369197_6hSKF4.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1596",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-20586f94dc",
+    "name": "램",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 226,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 349,
+      "protein": 22.7,
+      "sugar": 5.7,
+      "sodium": 700,
+      "satFat": 3.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1791792321367_fCUKeS.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1614",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-2400a73277",
+    "name": "에그마요",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 238,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 416,
+      "protein": 16.4,
+      "sugar": 7.7,
+      "sodium": 554,
+      "satFat": 4.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Egg-Mayo_20211231094817112.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1530",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-25ca93e65c",
+    "name": "써브웨이 클럽",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 216,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 299,
+      "protein": 19.8,
+      "sugar": 8.53,
+      "sodium": 853,
+      "satFat": 2.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/%EC%8D%A8%EB%B8%8C%EC%9B%A8%EC%9D%B4%20%ED%81%B4%EB%9F%BD(%EC%B9%98%ED%82%A8)_20241107120457089.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1511",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-25fe3df563",
+    "name": "스파이시 이탈리안",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 224,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 464,
+      "protein": 20.7,
+      "sugar": 8.7,
+      "sodium": 1250,
+      "satFat": 9.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/spicy_italian_20211231095435532.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1522",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-368debf2c8",
+    "name": "로티세리 치킨 더블치즈 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 318,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 294,
+      "protein": 30.4,
+      "sugar": 5.3,
+      "sodium": 640,
+      "satFat": 6.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780054312268_XvxurJ.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1582",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-3715b12f6f",
+    "name": "풀드포크 타코 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 526,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 820,
+      "protein": 35.9,
+      "sugar": 12.5,
+      "sodium": 1947,
+      "satFat": 15.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780245800755_EKmpXa.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1587",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-41936340d5",
+    "name": "로티세리 치킨 타코 그레인 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 606,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 951,
+      "protein": 41.8,
+      "sugar": 13.2,
+      "sodium": 1937,
+      "satFat": 14.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780247409860_8i3Db9.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1598",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-4381cf996a",
+    "name": "풀드포크 타코 그레인 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 606,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 968,
+      "protein": 39.9,
+      "sugar": 13.3,
+      "sodium": 2003,
+      "satFat": 16.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780247327402_DgoO1R.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1599",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-4677b8b346",
+    "name": "이탈리안 비엠티",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 228,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 388,
+      "protein": 21,
+      "sugar": 8.6,
+      "sodium": 1064,
+      "satFat": 5.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Italian_B.M.T_20211231094910899.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1528",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-46c814fce6",
+    "name": "비엘티",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 182,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 300,
+      "protein": 15.9,
+      "sugar": 7.9,
+      "sodium": 666,
+      "satFat": 3.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/B.L.T_20211231094744175.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1529",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-4caa498d59",
+    "name": "에그마요 베이컨 그레인 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 359,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 497,
+      "protein": 19.3,
+      "sugar": 5.8,
+      "sodium": 683,
+      "satFat": 8.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780246974321_HcYRnL.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1592",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-4fc4223025",
+    "name": "포테이토 베이컨 수프",
+    "category": "간식",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 114,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 80,
+      "protein": 2.3,
+      "sugar": 3.4,
+      "sodium": 355,
+      "satFat": 3.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1763518099882_7YKwTk.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1565",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-58e8333ecc",
+    "name": "치킨 데리야끼",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 255,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 314,
+      "protein": 26.5,
+      "sugar": 10.1,
+      "sodium": 698,
+      "satFat": 1.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Chicken-Teriyaki_20211231094803381.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1521",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-63a257c986",
+    "name": "머쉬룸 수프",
+    "category": "간식",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 118,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 64,
+      "protein": 1.5,
+      "sugar": 2.2,
+      "sodium": 336,
+      "satFat": 2.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Mushroom-soup_20231204012446176.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1317",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-66642faf6e",
+    "name": "잠봉 플러스",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 251,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 475,
+      "protein": 24.3,
+      "sugar": 6.4,
+      "sodium": 828,
+      "satFat": 7.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1775028694110_UEczXJ.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1571",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-6a8e7c5c73",
+    "name": "잠봉, 에그 & 치즈 랩",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 171,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 288,
+      "protein": 8,
+      "sugar": 6,
+      "sodium": 667,
+      "satFat": 1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/ham_egg_n_cheese_wrap_20210315010301754.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1335",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-6c42849181",
+    "name": "콘 수프",
+    "category": "간식",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 118,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 81,
+      "protein": 2.5,
+      "sugar": 5.3,
+      "sodium": 283,
+      "satFat": 1.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/corn-soup_20231204124355500.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1465",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-6fd1d3dca1",
+    "name": "로스트 치킨 베이컨 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 296,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 216,
+      "protein": 22.5,
+      "sugar": 5.8,
+      "sodium": 704,
+      "satFat": 4.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780054181135_F8I2en.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1583",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-70891c6875",
+    "name": "스테이크 & 치즈",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 245,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 355,
+      "protein": 28.1,
+      "sugar": 8.8,
+      "sodium": 780,
+      "satFat": 4.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Steak-&amp;-Cheese_20211231095455613.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1519",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-721fb09f12",
+    "name": "웨스턴, 에그 & 치즈",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 208,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 315,
+      "protein": 18.2,
+      "sugar": 7.8,
+      "sodium": 849,
+      "satFat": 3.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/%EC%9B%A8%EC%8A%A4%ED%84%B4,%20%EC%97%90%EA%B7%B8%20&amp;%20%EC%B9%98%EC%A6%88%20%EB%8B%A8%ED%92%88_20220407064319864.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1340",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-726bca9884",
+    "name": "참치 아보카도 그레인 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 379,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 400,
+      "protein": 26.9,
+      "sugar": 5.9,
+      "sodium": 550,
+      "satFat": 4.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780246705509_nO9R10.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1595",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-7e9f10f51e",
+    "name": "스파이시 쉬림프 타코 그레인 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 600,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 861,
+      "protein": 31.4,
+      "sugar": 16.4,
+      "sodium": 2136,
+      "satFat": 14,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780247474536_coGrkI.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1597",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-7eba4bd9d4",
+    "name": "안창 비프&머쉬룸",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 235,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 292,
+      "protein": 16.5,
+      "sugar": 8,
+      "sodium": 598,
+      "satFat": 2.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/%EC%95%88%EC%B0%BD-%EB%B9%84%ED%94%84&amp;%EB%A8%B8%EC%89%AC%EB%A3%B8_20240912031749239.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1514",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-811f40df64",
+    "name": "치킨 슬라이스",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 221,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 265,
+      "protein": 18.6,
+      "sugar": 8.7,
+      "sodium": 751,
+      "satFat": 0.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1775029900211_BC6sgL.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1449",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-81aab0b614",
+    "name": "초코칩",
+    "category": "간식",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 45,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 228,
+      "protein": 2.1,
+      "sugar": 19.3,
+      "sodium": 165,
+      "satFat": 5.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/chocolate_chip_20210315021446423.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1308",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-828156ddb3",
+    "name": "쉬림프 아보카도 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 290,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 182,
+      "protein": 12.6,
+      "sugar": 5.8,
+      "sodium": 357,
+      "satFat": 3.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780053990778_UPYE2R.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1584",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-8665b7d52f",
+    "name": "치킨 베이컨 아보카도",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 246,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 355,
+      "protein": 20.2,
+      "sugar": 9,
+      "sodium": 940,
+      "satFat": 3.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1775029949721_F6B8G2.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1448",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-87ced2abac",
+    "name": "미니 로티세리 치킨 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 94,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 42,
+      "protein": 5.3,
+      "sugar": 3,
+      "sodium": 72,
+      "satFat": 0.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/%EB%AF%B8%EB%8B%88%20%EB%A1%9C%ED%8B%B0%EC%84%B8%EB%A6%AC%20%EC%B9%98%ED%82%A8%20%EC%83%90%EB%9F%AC%EB%93%9C_20240415094842327.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1473",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-9a3f8fa2d0",
+    "name": "스테이크 & 머쉬룸 그레인 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 374,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 338,
+      "protein": 24,
+      "sugar": 6.2,
+      "sodium": 568,
+      "satFat": 4.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780247247143_ct1BTq.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1590",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-9d1b230ede",
+    "name": "웨지 포테이토",
+    "category": "간식",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 100,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 140,
+      "protein": 2.5,
+      "sugar": 0.7,
+      "sodium": 369,
+      "satFat": 1.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/%EC%9B%A8%EC%A7%80%ED%8F%AC%ED%85%8C%EC%9D%B4%ED%86%A0_20220916104739353.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1321",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-9d438870b1",
+    "name": "쉬림프",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 209,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 241,
+      "protein": 16.3,
+      "sugar": 7.9,
+      "sodium": 415,
+      "satFat": 0.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Shrimp_front_20230703123439107.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1520",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-a2bc2a5ae5",
+    "name": "로티세리 치킨 더블치즈 그레인 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 378,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 439,
+      "protein": 34.2,
+      "sugar": 5.7,
+      "sodium": 694,
+      "satFat": 6.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780246803058_9tvYFJ.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1594",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-a94f995188",
+    "name": "잠봉, 에그&치즈",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 181,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 319,
+      "protein": 20.3,
+      "sugar": 6.5,
+      "sodium": 951,
+      "satFat": 3.2,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/%ED%96%84,%20%EC%97%90%EA%B7%B8&amp;%EC%B9%98%EC%A6%88%20%EB%8B%A8%ED%92%88_20220407064307837.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1339",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-abd0155d30",
+    "name": "Cheesy 웨지 포테이토",
+    "category": "간식",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 114,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 194,
+      "protein": 5.8,
+      "sugar": 0.8,
+      "sodium": 454,
+      "satFat": 3.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/%EC%B9%98%EC%A7%80%EC%9B%A8%EC%A7%80%ED%8F%AC%ED%85%8C%EC%9D%B4%ED%86%A0_20220916104711296.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1322",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-aee320660a",
+    "name": "스테이크 & 머쉬룸 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 314,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 193,
+      "protein": 20.2,
+      "sugar": 5.8,
+      "sodium": 514,
+      "satFat": 4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780053845700_O4gV5S.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1585",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-c054f7d3a2",
+    "name": "에그마요 베이컨 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 299,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 352,
+      "protein": 15.5,
+      "sugar": 5.4,
+      "sodium": 629,
+      "satFat": 8.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780054419393_n9ZR4X.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1581",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-d7ba051e20",
+    "name": "로스트 치킨",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 237,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 300,
+      "protein": 26,
+      "sugar": 8.7,
+      "sodium": 605,
+      "satFat": 1.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Roasted-Chicken_20211231095032718.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1401",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-d7fd3c429c",
+    "name": "더블 초코칩",
+    "category": "간식",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 45,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 212,
+      "protein": 2,
+      "sugar": 19.9,
+      "sodium": 165,
+      "satFat": 5.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/double_chocolate_chip_20210315021500386.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1307",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-d9b1d0776a",
+    "name": "스파이시 쉬림프",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 213,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 245,
+      "protein": 16.5,
+      "sugar": 9.1,
+      "sodium": 570,
+      "satFat": 0.9,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Spicy_Shrimp_front_20230703125534663.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1518",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-db360c54ba",
+    "name": "베지",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 164,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 209,
+      "protein": 9.2,
+      "sugar": 7.6,
+      "sodium": 262,
+      "satFat": 0.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Veggie-Delite_20211231095658375.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1403",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-db5297adb2",
+    "name": "안창 비프",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 235,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 342,
+      "protein": 21.6,
+      "sugar": 8.3,
+      "sodium": 830,
+      "satFat": 4.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/%EC%95%88%EC%B0%BD-%EB%B9%84%ED%94%84_20240912031758775.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1515",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-dcbdbf447c",
+    "name": "스파이시 쉬림프 타코 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 520,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 713,
+      "protein": 27.4,
+      "sugar": 15.6,
+      "sodium": 1841,
+      "satFat": 13.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780245593336_L9IxX5.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1589",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-deb3139aa6",
+    "name": "참치",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 238,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 316,
+      "protein": 26.9,
+      "sugar": 7.6,
+      "sodium": 535,
+      "satFat": 1.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/Tuna_20211231095535268.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1532",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-e041dc8750",
+    "name": "참치 아보카도 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 319,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 255,
+      "protein": 23,
+      "sugar": 5.5,
+      "sodium": 496,
+      "satFat": 4.1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780054522284_QUZRYs.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1580",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-e2d9cd0b91",
+    "name": "화이트 초코 마카다미아",
+    "category": "간식",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 45,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 245,
+      "protein": 2.1,
+      "sugar": 18.9,
+      "sodium": 178,
+      "satFat": 5.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/white_choco_macadamia_20210315021402115.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1311",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-e8a3373bd4",
+    "name": "웨스턴, 에그 & 치즈 랩",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 198,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 298,
+      "protein": 8,
+      "sugar": 7,
+      "sodium": 669,
+      "satFat": 1,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/western_egg_n_cheese_wrap_20210315125949618.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1336",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-eb3fd4c626",
+    "name": "로스트 치킨 베이컨 그레인 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 356,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 362,
+      "protein": 26.3,
+      "sugar": 6.2,
+      "sodium": 758,
+      "satFat": 4.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1780246887800_yVSmx5.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1593",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-eb68eb3b28",
+    "name": "오트밀 레이즌",
+    "category": "간식",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 45,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 200,
+      "protein": 2.4,
+      "sugar": 15.8,
+      "sodium": 130,
+      "satFat": 3.8,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/oatmeal_rasin_20210315021428482.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1309",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-f2097fe390",
+    "name": "잠봉",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 215,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 376,
+      "protein": 18.3,
+      "sugar": 6,
+      "sodium": 621,
+      "satFat": 4.7,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1775028649948_aR4ERo.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1570",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-f3fd407b99",
+    "name": "피자썹",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 205,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 551,
+      "protein": 22.9,
+      "sugar": 5.9,
+      "sodium": 1183,
+      "satFat": 9.5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1781152604561_TA6XRx.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1611",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-f4a2d7d91f",
+    "name": "로티세리 치킨 타코 샐러드",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 526,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 802,
+      "protein": 37.8,
+      "sugar": 12.4,
+      "sodium": 1881,
+      "satFat": 14.4,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1781526219541_vmWvWu.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1588",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-f52f306f50",
+    "name": "Bacon Cheesy 웨지 포테이토",
+    "category": "간식",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 124,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 247,
+      "protein": 9.3,
+      "sugar": 0.9,
+      "sodium": 679,
+      "satFat": 5.3,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/%EB%B2%A0%EC%9D%B4%EC%BB%A8%EC%B9%98%EC%A7%80%EC%9B%A8%EC%A7%80%ED%8F%AC%ED%85%8C%EC%9D%B4%ED%86%A0_20220916104811767.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1323",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-f8a79a1572",
+    "name": "머쉬룸",
+    "variant": "15cm",
+    "category": "식사",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 235,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 245,
+      "protein": 11.8,
+      "sugar": 7.7,
+      "sodium": 376,
+      "satFat": 0.6,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/1757375591323_zQLUtM.png",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1526",
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": "subway-faac5674bb",
+    "name": "라즈베리 치즈케익",
+    "category": "간식",
+    "stores": [
+      "subway"
+    ],
+    "serving": {
+      "label": "1개",
+      "amount": 45,
+      "unit": "g"
+    },
+    "nutrition": {
+      "kcal": 204,
+      "protein": 2,
+      "sugar": 15.8,
+      "sodium": 176,
+      "satFat": 5,
+      "carbs": null,
+      "fat": null,
+      "transFat": null,
+      "cholesterol": null
+    },
+    "image": "https://www.subway.co.kr/upload/menu/raspberry_cheese_cake_20210315021413854.jpg",
+    "source": {
+      "type": "brand-site",
+      "ref": "subway:1310",
+      "checkedAt": "2026-11-27"
+    }
+  }
+]
