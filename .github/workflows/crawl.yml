@@ -1,6 +1,6 @@
-# Daily crawl. When product data changes, opens (or updates) a PR for review.
-# Needs: repository secret DATA_GO_KR_SERVICE_KEY, and Settings → Actions →
-# General → "Allow GitHub Actions to create and approve pull requests".
+# Daily crawl. Writes products straight to the Supabase products table; the report of
+# what changed is saved in the crawl_runs table and shown on this run's summary page.
+# Needs repository secrets: DATA_GO_KR_SERVICE_KEY, SUPABASE_DB_URL (session pooler URI).
 name: Crawl products
 
 on:
@@ -9,8 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 concurrency:
   group: crawl
@@ -42,12 +41,4 @@ jobs:
         run: npm run crawl
         env:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
-      - name: Open or update the review PR
-        uses: peter-evans/create-pull-request@v8
-        with:
-          branch: data/daily-crawl
-          add-paths: data/products
-          commit-message: Update product data from the daily crawl
-          title: 상품 데이터 갱신
-          body-path: data/raw/crawl-report.md
-          delete-branch: true
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}

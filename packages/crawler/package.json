@@ -6,10 +6,12 @@
   "scripts": {
     "crawl": "tsx src/main.ts",
     "test": "vitest run --passWithNoTests",
-    "typecheck": "tsc -p tsconfig.json"
+    "typecheck": "tsc -p tsconfig.json",
+    "db:migrate": "tsx src/migrate.ts"
   },
   "dependencies": {
-    "@jumeokbap/core": "*"
+    "@jumeokbap/core": "*",
+    "postgres": "^3.4.9"
   },
   "devDependencies": {
     "tsx": "^4.23.15"

@@ -1,29 +1,11 @@
-// Reading and writing data/products/<brand>.json, and comparing runs.
+// Comparing one crawl's products with the last one stored (the products table, see db.ts).
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { ProductFileSchema, type Product } from '@jumeokbap/core';
-import { ROOT } from './env';
 
-export const PRODUCTS_DIR = `${ROOT}data/products/`;
-
-export function productFile(brand: string): string {
-  return `${PRODUCTS_DIR}${brand}.json`;
-}
-
-export function readProducts(brand: string): Product[] {
-  const file = productFile(brand);
-  return existsSync(file) ? ProductFileSchema.parse(JSON.parse(readFileSync(file, 'utf8'))) : [];
-}
-
-/** Sorted by id with fixed key order, so a re-run with the same data writes the same bytes. */
+/** Sorted by id with fixed key order, so the same data always compares equal. */
 export function serializeProducts(products: readonly Product[]): string {
   const sorted = [...products].sort((a, b) => a.id.localeCompare(b.id));
   return `${JSON.stringify(ProductFileSchema.parse(sorted), null, 2)}\n`;
-}
-
-export function writeProducts(brand: string, products: readonly Product[]): void {
-  mkdirSync(PRODUCTS_DIR, { recursive: true });
-  writeFileSync(productFile(brand), serializeProducts(products));
 }
 
 export interface ProductChange {
