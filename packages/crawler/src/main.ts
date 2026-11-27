@@ -18,6 +18,7 @@ import { attachPhotos, keepPreviousPhotos, type PhotoEntry } from './photos/matc
 import { buildReport, type BrandResult, type PhotoStatus } from './report';
 import { keepCheckedDates } from './sites/common';
 import { SITE_SOURCES } from './sites/index';
+import { fetchConvenienceGoods } from './sources/convenience';
 import { fetchCuProducts } from './sources/cu';
 import { MFDS_BRANDS, fetchBrand } from './sources/mfds';
 import { PRODUCTS_DIR, diffProducts, looksBroken, readProducts, serializeProducts, writeProducts } from './store';
@@ -43,6 +44,8 @@ function jobs(key: string): Job[] {
       };
     }),
     { brand: 'cu', collect: () => fetchCuProducts(key) },
+    // Packaged goods at CU, 세븐일레븐, 이마트24, one file because one product is sold at several stores.
+    { brand: 'convenience', collect: () => fetchConvenienceGoods(key) },
   ];
 }
 

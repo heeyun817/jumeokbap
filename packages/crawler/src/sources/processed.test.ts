@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ProcessedFoodIndex, coverage, makerMatches, matchProcessedFood, parseStoreName, type ProcessedFood } from './processed';
+import { ProcessedFoodIndex, coverage, makerMatches, matchProcessedFood, missingLetters, otherBrand, parseStoreName, type ProcessedFood } from './processed';
 
 const food = (name: string, maker: string, extra: Partial<ProcessedFood> = {}): ProcessedFood => ({
   FOOD_CD: `P-${name}`,
@@ -52,5 +52,21 @@ describe('name matching', () => {
   it('links nothing when two DB products fit about equally or nothing fits', () => {
     expect(matchProcessedFood('매일)셀렉스프로틴', index)).toBeNull();
     expect(matchProcessedFood('롯데)칸쵸', index)).toBeNull();
+  });
+});
+
+describe('letters and brands that rule out a match', () => {
+  it('rejects a DB name missing a letter of the store name, but allows one pack letter', () => {
+    expect(missingLetters('오징어채', '비비고 오징어튀김')).toEqual(['채']);
+    expect(missingLetters('녹차미니컵', '녹차미니롤')).toEqual(['컵']);
+    expect(missingLetters('솔의눈P', '솔의눈 PinebudDrink')).toEqual([]);
+    expect(missingLetters('바이오드링킹블루', '바이오 프로바이오틱 드링킹요거트 블루베리')).toEqual([]);
+    expect(missingLetters('OYO사과', 'ICYOO 사과망고')).toEqual(['oyo']);
+  });
+
+  it('rejects another company brand in the DB name', () => {
+    expect(otherBrand('매일', '빙그레 프로틴 스트링치즈')).toBe(true);
+    expect(otherBrand('매일', '매일 바이오 드링킹요거트')).toBe(false);
+    expect(otherBrand(null, '빙그레 바나나맛우유')).toBe(false);
   });
 });

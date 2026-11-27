@@ -19,7 +19,8 @@ concurrency:
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # The processed-food DB download (about 12 minutes) happens once a week; store lists take ~10.
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -28,6 +29,15 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+      - name: ISO week, for the processed-food DB cache
+        id: week
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      # The MFDS processed-food DB (~160 MB, ~320,000 rows) used to match convenience-store
+      # goods by name. Kept for a week instead of downloading it every day.
+      - uses: actions/cache@v4
+        with:
+          path: data/raw/processed-foods.json
+          key: processed-foods-${{ steps.week.outputs.week }}
       - name: Crawl
         run: npm run crawl
         env:

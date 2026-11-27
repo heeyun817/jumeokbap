@@ -156,11 +156,39 @@ export function matchProcessedFood(raw: string, index: ProcessedFoodIndex): Matc
     const prev = byName.get(key);
     if (!prev || s.score > prev.score || (s.score === prev.score && (s.food.UPDATE_DATE ?? '') > (prev.food.UPDATE_DATE ?? ''))) byName.set(key, s);
   }
-  const ranked = [...byName.values()].sort((a, b) => b.score - a.score);
+  const ranked = [...byName.values()]
+    .filter((s) => missingLetters(store.name, s.food.FOOD_NM_KR).length === 0 && !otherBrand(store.maker, s.food.FOOD_NM_KR))
+    .sort((a, b) => b.score - a.score);
   const [best, second] = ranked;
   if (!best || best.cover < MIN_COVERAGE) return null;
   if (second && best.score - second.score < MIN_MARGIN) return null;
   return { food: best.food, score: best.score };
+}
+
+/** Letters a store adds for the pack, not the food: 봉, 2입, 캔, "솔의눈P". (컵 is not one: "녹차미니컵" ≠ "녹차미니롤".) */
+const PACK_LETTERS = new Set([...'봉입개팩캔병소대중p']);
+
+/**
+ * Letters of the store name that the DB name lacks. Store names shorten words but do not
+ * add new ones, so a missing letter usually means another product: "오징어채" is not
+ * "오징어튀김", "녹차미니컵" is not "녹차미니롤". One pack letter may be missing.
+ */
+export function missingLetters(storeName: string, dbName: string): string[] {
+  // Latin words must appear whole: "OYO" is not in "ICYOO" even though its letters are.
+  const latin = (storeName.toLowerCase().match(/[a-z]{2,}/g) ?? []).filter((w) => !compact(dbName).includes(w));
+  if (latin.length) return latin;
+  const have = new Set([...compact(dbName)]);
+  const missing = [...new Set([...compact(storeName).replace(/\d+/g, '')])].filter((ch) => !have.has(ch));
+  const notPack = missing.filter((ch) => !PACK_LETTERS.has(ch));
+  return notPack.length === 0 && missing.length <= 1 ? [] : missing;
+}
+
+/** Brand words that mark a DB product as another company's ("빙그레 프로틴 스트링치즈" for a 매일 product). */
+const BRAND_WORDS: Record<string, string> = { 빙그레: '빙그레', 매일: '매일', 남양: '남양', 서울우유: '서울', 비비고: 'CJ', 햇반: 'CJ', 오뚜기: '오뚜기', 농심: '농심', 풀무원: '풀무원', 동원: '동원', 롯데: '롯데', 해태: '해태', 오리온: '오리온', 하림: '하림' };
+
+export function otherBrand(storeMaker: string | null, dbName: string): boolean {
+  if (!storeMaker) return false;
+  return Object.entries(BRAND_WORDS).some(([word, maker]) => dbName.includes(word) && maker !== storeMaker && !dbName.includes(storeMaker));
 }
 
 /** Store categories this module reads, and what they hold. */
@@ -200,7 +228,9 @@ export function processedProduct(item: StoreProduct, food: ProcessedFood): Produ
   for (const [key, field] of Object.entries(NUTRIENT_FIELDS) as [NutrientKey, string][]) {
     nutrition[key] = roundNutrient(key, per100ToServing(parseAmount(food[field as `AMT_NUM${number}`]), size.amount));
   }
-  const category = categoryOf(item.section, store.name, food);
+  // Dairy sold by weight (그릭요거트 100g, 스트링치즈) is eaten, not drunk; by volume it is a drink.
+  const dairy = /우유|발효유|두유|치즈/.test(food.FOOD_REF_NM ?? '');
+  const category = dairy && item.section !== 'meal' ? (size.unit === 'mL' ? '음료' : '간식') : categoryOf(item.section, store.name, food);
   return {
     // By barcode, so the same product sold at several stores becomes one product.
     id: item.barcode ? `bc-${item.barcode}` : productId(item.brand, store.name),
