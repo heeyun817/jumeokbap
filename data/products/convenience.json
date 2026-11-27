@@ -928,7 +928,7 @@
     "maker": "프레페레",
     "foodType": "아이스크림",
     "serving": {
-      "label": "1회 제공량",
+      "label": "1개",
       "amount": 100,
       "unit": "mL"
     },
@@ -1380,39 +1380,6 @@
     }
   },
   {
-    "id": "bc-4897036693728",
-    "name": "몬스터에너지제로슈거캔",
-    "category": "음료",
-    "stores": [
-      "emart24"
-    ],
-    "maker": "해태에이치티비주식회사",
-    "foodType": "탄산음료",
-    "serving": {
-      "label": "1개",
-      "amount": 355,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 18,
-      "protein": 1,
-      "sugar": 0,
-      "sodium": 273,
-      "satFat": 0,
-      "carbs": 3,
-      "fat": 0,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "price": 2300,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/4897036693728.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-401040100-2315",
-      "checkedAt": "2026-05-14"
-    }
-  },
-  {
     "id": "bc-4897036694565",
     "name": "몬스터에너지피치킨캔",
     "category": "음료",
@@ -1544,39 +1511,6 @@
       "type": "mfds-nutrition-db",
       "ref": "P109-401040100-1007",
       "checkedAt": "2026-05-07"
-    }
-  },
-  {
-    "id": "bc-4897036695968",
-    "name": "몬스터에너지바이올렛캔",
-    "category": "음료",
-    "stores": [
-      "emart24"
-    ],
-    "maker": "해태에이치티비주식회사",
-    "foodType": "탄산음료",
-    "serving": {
-      "label": "1개",
-      "amount": 355,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 14,
-      "protein": 1.4,
-      "sugar": 0,
-      "sodium": 259,
-      "satFat": 0,
-      "carbs": 4,
-      "fat": 0,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "price": 2300,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/4897036695968.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-401040100-2616",
-      "checkedAt": "2026-07-22"
     }
   },
   {
@@ -3238,7 +3172,7 @@
     "maker": "GARCIACARRION1890,S.L.",
     "foodType": "과·채주스",
     "serving": {
-      "label": "1회 제공량",
+      "label": "1개",
       "amount": 200,
       "unit": "mL"
     },
@@ -3994,17 +3928,17 @@
     "maker": "(주)바이오포트코리아",
     "foodType": "과·채음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 230,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 130,
-      "protein": 0.5,
-      "sugar": 27.6,
-      "sodium": 12,
+      "kcal": 150,
+      "protein": 0.6,
+      "sugar": 31.7,
+      "sodium": 14,
       "satFat": 0,
-      "carbs": 32,
+      "carbs": 36.8,
       "fat": 0.1,
       "transFat": 0,
       "cholesterol": 0
@@ -4192,18 +4126,18 @@
     "maker": "튤립인터내셔널(주)",
     "foodType": "탄산음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 500,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 6,
-      "protein": 0.1,
+      "kcal": 15,
+      "protein": 0.3,
       "sugar": 0,
-      "sodium": 18,
-      "satFat": 0.1,
-      "carbs": 1.1,
-      "fat": 0.1,
+      "sodium": 45,
+      "satFat": 0.2,
+      "carbs": 2.8,
+      "fat": 0.3,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -4212,39 +4146,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "P109-401040100-2107",
-      "checkedAt": "2026-05-07"
-    }
-  },
-  {
-    "id": "bc-8800261387450",
-    "name": "프로틴퍼펙트초코",
-    "category": "음료",
-    "stores": [
-      "emart24"
-    ],
-    "maker": "(주)삼양패키징 광혜원공장",
-    "foodType": "액상음료",
-    "serving": {
-      "label": "1개",
-      "amount": 350,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 140,
-      "protein": 29.3,
-      "sugar": 0,
-      "sodium": 508,
-      "satFat": 0.2,
-      "carbs": 4.7,
-      "fat": 0.6,
-      "transFat": 0,
-      "cholesterol": 9
-    },
-    "price": 3800,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800261387450.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-801080100-5570",
       "checkedAt": "2026-05-07"
     }
   },
@@ -4278,39 +4179,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "P109-801080100-5568",
-      "checkedAt": "2026-05-07"
-    }
-  },
-  {
-    "id": "bc-8800261387474",
-    "name": "프로틴퍼펙트바나나",
-    "category": "음료",
-    "stores": [
-      "emart24"
-    ],
-    "maker": "(주)삼양패키징 광혜원공장",
-    "foodType": "액상음료",
-    "serving": {
-      "label": "1개",
-      "amount": 350,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 130,
-      "protein": 27.4,
-      "sugar": 0,
-      "sodium": 368,
-      "satFat": 0.2,
-      "carbs": 3.2,
-      "fat": 0.7,
-      "transFat": 0,
-      "cholesterol": 13
-    },
-    "price": 3800,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800261387474.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-801080100-5569",
       "checkedAt": "2026-05-07"
     }
   },
@@ -10638,23 +10506,24 @@
     "name": "베지밀바나나땅콩",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "emart24"
     ],
     "maker": "(주)삼양패키징 광혜원공장",
     "foodType": "두유",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 240,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 104,
-      "protein": 5.8,
-      "sugar": 2.3,
-      "sodium": 134,
-      "satFat": 0.8,
-      "carbs": 9.2,
-      "fat": 5,
+      "kcal": 125,
+      "protein": 7,
+      "sugar": 2.7,
+      "sodium": 161,
+      "satFat": 0.9,
+      "carbs": 11,
+      "fat": 6,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -13298,7 +13167,7 @@
     "maker": "(주)농심",
     "foodType": "과·채음료",
     "serving": {
-      "label": "1회 제공량",
+      "label": "1개",
       "amount": 200,
       "unit": "mL"
     },
@@ -14465,20 +14334,20 @@
     "maker": "(주)자연과사람들",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 108,
-      "protein": 16.8,
-      "sugar": 0.5,
-      "sodium": 72,
-      "satFat": 0.6,
-      "carbs": 7.2,
-      "fat": 1.1,
+      "kcal": 135,
+      "protein": 21,
+      "sugar": 0.6,
+      "sodium": 90,
+      "satFat": 0.8,
+      "carbs": 9,
+      "fat": 1.4,
       "transFat": 0,
-      "cholesterol": 12
+      "cholesterol": 15
     },
     "price": 2900,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801045487717.jpg",
@@ -14729,20 +14598,20 @@
     "maker": "(주)자연과사람들",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 100,
-      "protein": 16.8,
-      "sugar": 0.7,
-      "sodium": 192,
-      "satFat": 0.5,
-      "carbs": 7.2,
-      "fat": 0.6,
+      "kcal": 125,
+      "protein": 21,
+      "sugar": 0.9,
+      "sodium": 240,
+      "satFat": 0.6,
+      "carbs": 9,
+      "fat": 0.8,
       "transFat": 0,
-      "cholesterol": 12
+      "cholesterol": 15
     },
     "price": 2900,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801045552132.jpg",
@@ -17002,18 +16871,18 @@
     "maker": "동원시스템즈㈜ 횡성공장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 500,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 2,
+      "kcal": 5,
       "protein": 0,
       "sugar": 0,
-      "sodium": 6,
+      "sodium": 15,
       "satFat": 0,
-      "carbs": 0.4,
-      "fat": 0,
+      "carbs": 1.1,
+      "fat": 0.1,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -17800,25 +17669,26 @@
     "name": "칸타타프리미엄라떼275",
     "category": "음료",
     "stores": [
-      "seven-eleven"
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "롯데칠성음료(주)",
     "foodType": "액상커피",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 240,
+      "label": "1개",
+      "amount": 275,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 113,
-      "protein": 2.5,
-      "sugar": 20.5,
-      "sodium": 149,
-      "satFat": 1.2,
-      "carbs": 21.3,
-      "fat": 2,
-      "transFat": 0,
-      "cholesterol": 6
+      "kcal": 129,
+      "protein": 2.9,
+      "sugar": 23.5,
+      "sodium": 171,
+      "satFat": 1.4,
+      "carbs": 24.4,
+      "fat": 2.3,
+      "transFat": 0.1,
+      "cholesterol": 7
     },
     "price": 2800,
     "image": "https://www.7-eleven.co.kr/upload/product/8801056/018948.1.jpg",
@@ -18893,39 +18763,6 @@
     }
   },
   {
-    "id": "bc-8801056249076",
-    "name": "오트몬드프로틴쿠앤크",
-    "category": "음료",
-    "stores": [
-      "emart24"
-    ],
-    "maker": "(주)자연과사람들",
-    "foodType": "액상음료",
-    "serving": {
-      "label": "1개",
-      "amount": 250,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 113,
-      "protein": 22.5,
-      "sugar": 0,
-      "sodium": 375,
-      "satFat": 1,
-      "carbs": 2.5,
-      "fat": 2,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "price": 2900,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801056249076.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-801080100-3830",
-      "checkedAt": "2026-05-07"
-    }
-  },
-  {
     "id": "bc-8801056716011",
     "name": "마운틴듀캔",
     "category": "음료",
@@ -19805,20 +19642,20 @@
     "maker": "롯데제과(주)",
     "foodType": "아이스밀크",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 210,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 90,
-      "protein": 1,
-      "sugar": 14.8,
-      "sodium": 31,
-      "satFat": 1.4,
-      "carbs": 16.7,
-      "fat": 2.2,
-      "transFat": 0.2,
-      "cholesterol": 7
+      "kcal": 189,
+      "protein": 2,
+      "sugar": 31,
+      "sodium": 65,
+      "satFat": 3,
+      "carbs": 35,
+      "fat": 4.6,
+      "transFat": 0.5,
+      "cholesterol": 15
     },
     "price": 2500,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801062623488.jpg",
@@ -22892,20 +22729,20 @@
     "maker": "남양유업(주) 나주공장",
     "foodType": "가공우유",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 300,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 124,
-      "protein": 3.3,
-      "sugar": 20,
-      "sodium": 98,
-      "satFat": 1.3,
-      "carbs": 23.3,
-      "fat": 2,
+      "kcal": 186,
+      "protein": 5,
+      "sugar": 30,
+      "sodium": 147,
+      "satFat": 2,
+      "carbs": 35,
+      "fat": 3,
       "transFat": 0,
-      "cholesterol": 7
+      "cholesterol": 10
     },
     "price": 990,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801069423425.jpg",
@@ -22925,20 +22762,20 @@
     "maker": "동원시스템즈 횡성사업장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 350,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 116,
-      "protein": 26.9,
-      "sugar": 0.7,
-      "sodium": 162,
-      "satFat": 0.4,
-      "carbs": 0.9,
-      "fat": 0.6,
+      "kcal": 203,
+      "protein": 47,
+      "sugar": 1.2,
+      "sodium": 284,
+      "satFat": 0.7,
+      "carbs": 1.5,
+      "fat": 1.1,
       "transFat": 0,
-      "cholesterol": 13
+      "cholesterol": 22
     },
     "price": 3900,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801069424095.jpg",
@@ -24579,15 +24416,15 @@
     "maker": "코카콜라음료(주)",
     "foodType": "탄산음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 350,
       "unit": "mL"
     },
     "nutrition": {
       "kcal": 0,
       "protein": 0,
       "sugar": 0,
-      "sodium": 16,
+      "sodium": 28,
       "satFat": 0,
       "carbs": 0,
       "fat": 0,
@@ -24612,15 +24449,15 @@
     "maker": "코카콜라음료(주)",
     "foodType": "탄산음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 350,
       "unit": "mL"
     },
     "nutrition": {
       "kcal": 0,
       "protein": 0,
       "sugar": 0,
-      "sodium": 12,
+      "sodium": 21,
       "satFat": 0,
       "carbs": 0,
       "fat": 0,
@@ -24976,17 +24813,17 @@
     "maker": "건강한사람들 주식회사 2사업장",
     "foodType": "탄산음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 500,
       "unit": "mL"
     },
     "nutrition": {
       "kcal": 0,
       "protein": 0,
       "sugar": 0,
-      "sodium": 42,
+      "sodium": 105,
       "satFat": 0,
-      "carbs": 0.6,
+      "carbs": 1.5,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -25543,18 +25380,18 @@
     "maker": "(주)빙그레김해공장",
     "foodType": "아이스크림",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 150,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 147,
-      "protein": 1.3,
-      "sugar": 16,
-      "sodium": 53,
-      "satFat": 4,
-      "carbs": 24.7,
-      "fat": 4.7,
+      "kcal": 221,
+      "protein": 2,
+      "sugar": 24,
+      "sodium": 80,
+      "satFat": 6,
+      "carbs": 37,
+      "fat": 7,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -25576,20 +25413,20 @@
     "maker": "(주)동양아이스",
     "foodType": "아이스밀크",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 180,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 111,
-      "protein": 1.7,
-      "sugar": 12.8,
-      "sodium": 83,
-      "satFat": 2.8,
-      "carbs": 18.9,
-      "fat": 3.3,
+      "kcal": 200,
+      "protein": 3,
+      "sugar": 23,
+      "sodium": 149,
+      "satFat": 5,
+      "carbs": 34,
+      "fat": 6,
       "transFat": 0,
-      "cholesterol": 17
+      "cholesterol": 30
     },
     "price": 2500,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801104307048.jpg",
@@ -25943,20 +25780,20 @@
     "maker": "(주)빙그레",
     "foodType": "액상커피",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 240,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 106,
-      "protein": 19.2,
+      "kcal": 110,
+      "protein": 20,
       "sugar": 0.9,
-      "sodium": 58,
+      "sodium": 60,
       "satFat": 0.4,
-      "carbs": 6.7,
+      "carbs": 7,
       "fat": 1,
       "transFat": 0,
-      "cholesterol": 14
+      "cholesterol": 15
     },
     "price": 2900,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801104673211.png",
@@ -26070,25 +25907,26 @@
     "name": "호두붕어싸만코",
     "category": "간식",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven"
     ],
     "maker": "(주)빙그레",
     "foodType": "아이스크림",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 150,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 150,
-      "protein": 2,
-      "sugar": 16,
-      "sodium": 50,
-      "satFat": 4,
-      "carbs": 23.3,
-      "fat": 5.3,
+      "kcal": 225,
+      "protein": 3,
+      "sugar": 24,
+      "sodium": 75,
+      "satFat": 6,
+      "carbs": 35,
+      "fat": 8,
       "transFat": 0,
-      "cholesterol": 7
+      "cholesterol": 10
     },
     "price": 2500,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801104675444.jpg",
@@ -26273,20 +26111,20 @@
     "maker": "(주)자연과사람들",
     "foodType": "가공우유",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 84,
-      "protein": 16,
-      "sugar": 1.3,
-      "sodium": 20,
+      "kcal": 105,
+      "protein": 20,
+      "sugar": 1.6,
+      "sodium": 25,
       "satFat": 0.2,
-      "carbs": 5.2,
-      "fat": 0.5,
+      "carbs": 6.5,
+      "fat": 0.6,
       "transFat": 0,
-      "cholesterol": 16
+      "cholesterol": 20
     },
     "price": 2900,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801104942935.png",
@@ -26307,18 +26145,18 @@
     "maker": "(주)삼양패키징 광혜원공장",
     "foodType": "액상커피",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 240,
+      "label": "1개",
+      "amount": 600,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 7,
-      "protein": 0.4,
+      "kcal": 18,
+      "protein": 1,
       "sugar": 0,
-      "sodium": 55,
+      "sodium": 138,
       "satFat": 0,
-      "carbs": 1,
-      "fat": 0.2,
+      "carbs": 2.5,
+      "fat": 0.5,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -26340,18 +26178,18 @@
     "maker": "(주)삼양패키징 광혜원공장",
     "foodType": "액상커피",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 240,
+      "label": "1개",
+      "amount": 600,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 55,
-      "protein": 0.3,
-      "sugar": 12,
-      "sodium": 55,
+      "kcal": 138,
+      "protein": 0.8,
+      "sugar": 30,
+      "sodium": 138,
       "satFat": 0,
-      "carbs": 12.8,
-      "fat": 0.2,
+      "carbs": 32,
+      "fat": 0.5,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -26373,20 +26211,20 @@
     "maker": "(주)빙그레김해공장",
     "foodType": "가공우유",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 88,
-      "protein": 16,
-      "sugar": 0.7,
-      "sodium": 18,
+      "kcal": 110,
+      "protein": 20,
+      "sugar": 0.9,
+      "sodium": 23,
       "satFat": 0.1,
-      "carbs": 4.6,
-      "fat": 0.6,
+      "carbs": 5.7,
+      "fat": 0.7,
       "transFat": 0,
-      "cholesterol": 12
+      "cholesterol": 15
     },
     "price": 2900,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801104946179.png",
@@ -26406,20 +26244,20 @@
     "maker": "(주)빙그레",
     "foodType": "우유",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 300,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 112,
-      "protein": 3,
-      "sugar": 17.3,
-      "sodium": 54,
-      "satFat": 1.3,
-      "carbs": 22,
-      "fat": 1.3,
+      "kcal": 168,
+      "protein": 4.5,
+      "sugar": 26,
+      "sodium": 81,
+      "satFat": 1.9,
+      "carbs": 33,
+      "fat": 2,
       "transFat": 0,
-      "cholesterol": 3
+      "cholesterol": 4
     },
     "price": 990,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801104946926.jpg",
@@ -26439,20 +26277,20 @@
     "maker": "(주)빙그레김해공장",
     "foodType": "우유",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 300,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 136,
-      "protein": 3.6,
-      "sugar": 18.7,
-      "sodium": 82,
-      "satFat": 2.3,
-      "carbs": 24.7,
-      "fat": 2.5,
+      "kcal": 204,
+      "protein": 5.4,
+      "sugar": 28,
+      "sodium": 123,
+      "satFat": 3.4,
+      "carbs": 37,
+      "fat": 3.8,
       "transFat": 0,
-      "cholesterol": 5
+      "cholesterol": 7
     },
     "price": 990,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801104946933.jpg",
@@ -26505,20 +26343,20 @@
     "maker": "(주)빙그레",
     "foodType": "가공우유",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 240,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 104,
-      "protein": 5,
-      "sugar": 7.5,
-      "sodium": 66,
-      "satFat": 4.2,
-      "carbs": 7.5,
-      "fat": 5.8,
+      "kcal": 125,
+      "protein": 6,
+      "sugar": 9,
+      "sodium": 79,
+      "satFat": 5,
+      "carbs": 9,
+      "fat": 7,
       "transFat": 0,
-      "cholesterol": 25
+      "cholesterol": 30
     },
     "price": 1800,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801104948272.jpg",
@@ -26639,20 +26477,20 @@
     "maker": "(주)동양아이스",
     "foodType": "아이스밀크",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 180,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 117,
-      "protein": 1.7,
-      "sugar": 13.3,
-      "sodium": 111,
-      "satFat": 1.9,
-      "carbs": 20,
-      "fat": 3.3,
-      "transFat": 0.3,
-      "cholesterol": 14
+      "kcal": 211,
+      "protein": 3,
+      "sugar": 24,
+      "sodium": 200,
+      "satFat": 3.4,
+      "carbs": 36,
+      "fat": 6,
+      "transFat": 0.5,
+      "cholesterol": 25
     },
     "price": 2500,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801104952774.jpg",
@@ -30918,20 +30756,20 @@
     "maker": "롯데푸드㈜",
     "foodType": "아이스밀크",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 185,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 100,
-      "protein": 2.2,
-      "sugar": 9.2,
-      "sodium": 35,
-      "satFat": 2.2,
-      "carbs": 13,
-      "fat": 4.3,
+      "kcal": 185,
+      "protein": 4,
+      "sugar": 17,
+      "sodium": 65,
+      "satFat": 4.1,
+      "carbs": 24,
+      "fat": 8,
       "transFat": 0,
-      "cholesterol": 3
+      "cholesterol": 5
     },
     "price": 2500,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801118251306.jpg",
@@ -31417,17 +31255,17 @@
     "maker": "매일유업(주) 광주공장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 330,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 54,
-      "protein": 12.1,
+      "kcal": 89,
+      "protein": 20,
       "sugar": 0,
-      "sodium": 176,
+      "sodium": 290,
       "satFat": 0,
-      "carbs": 2.7,
+      "carbs": 4.5,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -31753,17 +31591,17 @@
     "maker": "매일유업(주) 광주공장",
     "foodType": "과·채음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 240,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 66,
+      "kcal": 79,
       "protein": 0,
-      "sugar": 14.2,
-      "sodium": 58,
+      "sugar": 17,
+      "sodium": 70,
       "satFat": 0,
-      "carbs": 16.7,
+      "carbs": 20,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -31946,25 +31784,26 @@
     "name": "커피속에모카치노",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven"
     ],
     "maker": "매일유업(주) 청양공장",
     "foodType": "액상커피",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 240,
+      "label": "1개",
+      "amount": 300,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 163,
-      "protein": 4.8,
-      "sugar": 20,
-      "sodium": 127,
-      "satFat": 4.2,
-      "carbs": 24,
-      "fat": 5.5,
+      "kcal": 204,
+      "protein": 6,
+      "sugar": 25,
+      "sodium": 159,
+      "satFat": 5.2,
+      "carbs": 30,
+      "fat": 6.9,
       "transFat": 0.1,
-      "cholesterol": 20
+      "cholesterol": 25
     },
     "price": 2000,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801121130568.png",
@@ -32654,17 +32493,17 @@
     "maker": "(주)삼양패키징 광혜원공장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 230,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 52,
+      "kcal": 60,
       "protein": 0,
       "sugar": 0,
-      "sodium": 20,
+      "sodium": 23,
       "satFat": 0,
-      "carbs": 20,
+      "carbs": 23,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -33145,25 +32984,27 @@
     "name": "덴마크미숫미숫우유",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "(주)동원F&B(에프앤비) 정읍공장",
     "foodType": "가공우유",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 300,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 126,
-      "protein": 3.3,
-      "sugar": 10.5,
-      "sodium": 174,
-      "satFat": 1.1,
-      "carbs": 22.7,
-      "fat": 2.5,
+      "kcal": 189,
+      "protein": 5,
+      "sugar": 15.7,
+      "sodium": 261,
+      "satFat": 1.7,
+      "carbs": 34,
+      "fat": 3.7,
       "transFat": 0,
-      "cholesterol": 3
+      "cholesterol": 5
     },
     "price": 2200,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801155000516.jpg",
@@ -33280,25 +33121,27 @@
     "name": "덴마크초코초코우유",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "(주)동원F&B(에프앤비) 정읍공장",
     "foodType": "가공우유",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 300,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 186,
-      "protein": 4.7,
-      "sugar": 14.5,
-      "sodium": 126,
-      "satFat": 4.7,
-      "carbs": 30.7,
-      "fat": 5.1,
+      "kcal": 279,
+      "protein": 7,
+      "sugar": 21.8,
+      "sodium": 189,
+      "satFat": 7,
+      "carbs": 46,
+      "fat": 7.6,
       "transFat": 0,
-      "cholesterol": 3
+      "cholesterol": 5
     },
     "price": 2200,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801155731625.png",
@@ -33313,25 +33156,26 @@
     "name": "덴마크딸기딸기우유",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "emart24"
     ],
     "maker": "(주)동원F&B(에프앤비) 정읍공장",
     "foodType": "가공우유",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 300,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 164,
-      "protein": 4,
-      "sugar": 14.5,
-      "sodium": 100,
-      "satFat": 3.6,
-      "carbs": 28,
-      "fat": 3.9,
+      "kcal": 246,
+      "protein": 6,
+      "sugar": 21.8,
+      "sodium": 150,
+      "satFat": 5.4,
+      "carbs": 42,
+      "fat": 5.9,
       "transFat": 0,
-      "cholesterol": 7
+      "cholesterol": 10
     },
     "price": 2200,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801155731632.png",
@@ -33346,25 +33190,26 @@
     "name": "덴마크바나바나우유",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "emart24"
     ],
     "maker": "(주)동원F&B(에프앤비) 정읍공장",
     "foodType": "우유",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 300,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 154,
-      "protein": 3.3,
-      "sugar": 14.5,
-      "sodium": 80,
-      "satFat": 3.5,
-      "carbs": 26.7,
-      "fat": 3.7,
+      "kcal": 231,
+      "protein": 5,
+      "sugar": 21.8,
+      "sodium": 120,
+      "satFat": 5.2,
+      "carbs": 40,
+      "fat": 5.6,
       "transFat": 0,
-      "cholesterol": 3
+      "cholesterol": 5
     },
     "price": 2200,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801155731830.png",
@@ -33384,18 +33229,18 @@
     "maker": "(주)동원에프앤비",
     "foodType": "유산균음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 44,
+      "kcal": 110,
       "protein": 0,
-      "sugar": 8.8,
-      "sodium": 30,
+      "sugar": 22,
+      "sodium": 75,
       "satFat": 0,
-      "carbs": 10.4,
-      "fat": 0.4,
+      "carbs": 26,
+      "fat": 1,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -33450,18 +33295,18 @@
     "maker": "(주)동원에프앤비",
     "foodType": "유산균음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 50,
-      "protein": 0.3,
-      "sugar": 8.8,
-      "sodium": 38,
+      "kcal": 125,
+      "protein": 0.7,
+      "sugar": 22,
+      "sodium": 95,
       "satFat": 0,
-      "carbs": 10.8,
-      "fat": 0.6,
+      "carbs": 27,
+      "fat": 1.6,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -33610,23 +33455,25 @@
     "name": "쿨피스에이드복숭아",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "(주)동원F&B수원공장",
     "foodType": "유산균음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 300,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 30,
-      "protein": 0.2,
-      "sugar": 6,
-      "sodium": 35,
-      "satFat": 0.3,
-      "carbs": 6.3,
-      "fat": 0.3,
+      "kcal": 90,
+      "protein": 0.5,
+      "sugar": 18,
+      "sodium": 105,
+      "satFat": 0.9,
+      "carbs": 19,
+      "fat": 1,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -33643,23 +33490,25 @@
     "name": "쿨피스에이드자두",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "(주)동원F&B수원공장",
     "foodType": "유산균음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 300,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 30,
-      "protein": 0.2,
-      "sugar": 6,
-      "sodium": 43,
-      "satFat": 0.3,
-      "carbs": 6.3,
-      "fat": 0.3,
+      "kcal": 90,
+      "protein": 0.7,
+      "sugar": 18,
+      "sodium": 129,
+      "satFat": 0.9,
+      "carbs": 19,
+      "fat": 1,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -33709,23 +33558,24 @@
     "name": "소화잘되는카페라떼",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "emart24"
     ],
     "maker": "(주)동원F&B수원공장",
     "foodType": "액상커피",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 240,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 182,
-      "protein": 3.4,
-      "sugar": 19.2,
-      "sodium": 154,
-      "satFat": 5.8,
-      "carbs": 26.9,
-      "fat": 6.7,
+      "kcal": 190,
+      "protein": 3.5,
+      "sugar": 20,
+      "sodium": 160,
+      "satFat": 6,
+      "carbs": 28,
+      "fat": 7,
       "transFat": 0,
       "cholesterol": 10
     },
@@ -33738,10 +33588,12 @@
     }
   },
   {
-    "id": "bc-8801155745004",
-    "name": "소화가잘되는바닐라라떼",
+    "id": "bc-8801155745929",
+    "name": "소화잘되는카라멜",
     "category": "음료",
     "stores": [
+      "cu",
+      "seven-eleven",
       "emart24"
     ],
     "maker": "(주)동원F&B수원공장",
@@ -33752,47 +33604,13 @@
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 180,
+      "kcal": 205,
       "protein": 3,
       "sugar": 22,
       "sodium": 170,
-      "satFat": 5,
-      "carbs": 28,
-      "fat": 6,
-      "transFat": 0,
-      "cholesterol": 10
-    },
-    "price": 2800,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801155745004.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-201020000-1745",
-      "checkedAt": "2026-05-07"
-    }
-  },
-  {
-    "id": "bc-8801155745929",
-    "name": "소화잘되는카라멜",
-    "category": "음료",
-    "stores": [
-      "cu",
-      "seven-eleven"
-    ],
-    "maker": "(주)동원F&B수원공장",
-    "foodType": "액상커피",
-    "serving": {
-      "label": "1회 제공량",
-      "amount": 240,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 197,
-      "protein": 2.9,
-      "sugar": 21.1,
-      "sodium": 163,
-      "satFat": 4.7,
-      "carbs": 25,
-      "fat": 9.6,
+      "satFat": 4.9,
+      "carbs": 26,
+      "fat": 10,
       "transFat": 0,
       "cholesterol": 10
     },
@@ -34177,20 +33995,20 @@
     "maker": "(주)서주",
     "foodType": "아이스크림",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 160,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 113,
-      "protein": 1.9,
-      "sugar": 12.5,
-      "sodium": 81,
-      "satFat": 1.6,
-      "carbs": 17.5,
-      "fat": 3.8,
+      "kcal": 181,
+      "protein": 3,
+      "sugar": 20,
+      "sodium": 130,
+      "satFat": 2.6,
+      "carbs": 28,
+      "fat": 6,
       "transFat": 0,
-      "cholesterol": 38
+      "cholesterol": 60
     },
     "price": 3900,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801206006108.jpg",
@@ -34243,20 +34061,20 @@
     "maker": "(주)서주",
     "foodType": "아이스밀크",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 150,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 147,
-      "protein": 2,
-      "sugar": 20,
-      "sodium": 47,
-      "satFat": 2.1,
-      "carbs": 24,
-      "fat": 4.7,
+      "kcal": 221,
+      "protein": 3,
+      "sugar": 30,
+      "sodium": 71,
+      "satFat": 3.2,
+      "carbs": 36,
+      "fat": 7,
       "transFat": 0,
-      "cholesterol": 3
+      "cholesterol": 5
     },
     "price": 4500,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801206006245.jpg",
@@ -35869,23 +35687,24 @@
     "name": "얼티브프로틴바나나",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven"
     ],
     "maker": "(주)자연과사람들",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 92,
-      "protein": 16.8,
+      "kcal": 115,
+      "protein": 21,
       "sugar": 0,
-      "sodium": 328,
-      "satFat": 0.7,
+      "sodium": 410,
+      "satFat": 0.9,
       "carbs": 0,
-      "fat": 2.9,
+      "fat": 3.6,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -36598,23 +36417,24 @@
     "name": "햇반레드빈호박차500",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven"
     ],
     "maker": "(주)삼양패키징 광혜원공장",
     "foodType": "액상차",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 500,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 2,
-      "protein": 0.1,
+      "kcal": 5,
+      "protein": 0.2,
       "sugar": 0,
-      "sodium": 20,
+      "sodium": 50,
       "satFat": 0,
-      "carbs": 0.3,
-      "fat": 0,
+      "carbs": 0.9,
+      "fat": 0.1,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -36702,7 +36522,7 @@
     "maker": "주식회사 서주",
     "foodType": "아이스크림",
     "serving": {
-      "label": "1회 제공량",
+      "label": "1개",
       "amount": 100,
       "unit": "mL"
     },
@@ -40763,22 +40583,23 @@
     "name": "썬키스트허니유자280",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven"
     ],
     "maker": "해태에이치티비주식회사",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 280,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 100,
+      "kcal": 140,
       "protein": 0,
-      "sugar": 24.3,
-      "sodium": 110,
+      "sugar": 34,
+      "sodium": 154,
       "satFat": 0,
-      "carbs": 25,
+      "carbs": 35,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -40796,22 +40617,23 @@
     "name": "썬키스트모과생강280",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven"
     ],
     "maker": "해태에이치티비주식회사",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 280,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 108,
+      "kcal": 151,
       "protein": 0,
-      "sugar": 26.4,
-      "sodium": 90,
+      "sugar": 37,
+      "sodium": 126,
       "satFat": 0,
-      "carbs": 27.1,
+      "carbs": 38,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -41364,17 +41186,17 @@
     "maker": "㈜푸르밀",
     "foodType": "과·채음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 88,
+      "kcal": 110,
       "protein": 0,
-      "sugar": 21.6,
-      "sodium": 4,
+      "sugar": 27,
+      "sodium": 5,
       "satFat": 0,
-      "carbs": 21.6,
+      "carbs": 27,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -41397,17 +41219,17 @@
     "maker": "㈜푸르밀",
     "foodType": "과·채음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 92,
+      "kcal": 115,
       "protein": 0,
-      "sugar": 22.4,
-      "sodium": 4,
+      "sugar": 28,
+      "sodium": 5,
       "satFat": 0,
-      "carbs": 22.4,
+      "carbs": 28,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -41628,20 +41450,20 @@
     "maker": "동그린(주)",
     "foodType": "아이스밀크",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 220,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 143,
-      "protein": 1.7,
-      "sugar": 18.2,
-      "sodium": 20,
-      "satFat": 3.4,
-      "carbs": 23.6,
-      "fat": 4.6,
+      "kcal": 315,
+      "protein": 3.7,
+      "sugar": 40,
+      "sodium": 44,
+      "satFat": 7.4,
+      "carbs": 52,
+      "fat": 10,
       "transFat": 0,
-      "cholesterol": 5
+      "cholesterol": 10
     },
     "price": 3500,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8807203003096.jpg",
@@ -43146,15 +42968,15 @@
     "maker": "NAM VIET FOODS AND BEVERAGE JSC",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 320,
       "unit": "mL"
     },
     "nutrition": {
       "kcal": 0,
       "protein": 0,
       "sugar": 0,
-      "sodium": 78,
+      "sodium": 125,
       "satFat": 0,
       "carbs": 0,
       "fat": 0,
@@ -44433,17 +44255,17 @@
     "maker": "KNISPEL BROS PTY LTD",
     "foodType": "과·채주스",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 215,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 74,
-      "protein": 1.4,
-      "sugar": 14,
+      "kcal": 80,
+      "protein": 1.5,
+      "sugar": 15,
       "sodium": 6,
       "satFat": 0,
-      "carbs": 17,
+      "carbs": 18.3,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -44466,20 +44288,20 @@
     "maker": "(주)삼우냉동",
     "foodType": "아이스밀크",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 150,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 143,
-      "protein": 2,
-      "sugar": 11.3,
-      "sodium": 24,
-      "satFat": 3.3,
-      "carbs": 23.3,
-      "fat": 4.7,
-      "transFat": 0,
-      "cholesterol": 3
+      "kcal": 215,
+      "protein": 3,
+      "sugar": 17,
+      "sodium": 36,
+      "satFat": 4.9,
+      "carbs": 35,
+      "fat": 7,
+      "transFat": 0.1,
+      "cholesterol": 5
     },
     "price": 1000,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809194495492.jpg",
@@ -44499,20 +44321,20 @@
     "maker": "(주)삼우냉동",
     "foodType": "아이스밀크",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 140,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 148,
-      "protein": 1.4,
-      "sugar": 12.9,
-      "sodium": 28,
-      "satFat": 3.5,
-      "carbs": 24.3,
-      "fat": 5,
+      "kcal": 207,
+      "protein": 2,
+      "sugar": 18,
+      "sodium": 39,
+      "satFat": 4.9,
+      "carbs": 34,
+      "fat": 7,
       "transFat": 0,
-      "cholesterol": 6
+      "cholesterol": 9
     },
     "price": 1000,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809194495607.jpg",
@@ -46186,20 +46008,20 @@
     "maker": "(주)서주",
     "foodType": "아이스크림",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 140,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 149,
-      "protein": 2.9,
-      "sugar": 11.4,
-      "sodium": 36,
-      "satFat": 3.5,
-      "carbs": 21.4,
-      "fat": 5.7,
-      "transFat": 0.3,
-      "cholesterol": 11
+      "kcal": 209,
+      "protein": 4,
+      "sugar": 16,
+      "sodium": 50,
+      "satFat": 4.9,
+      "carbs": 30,
+      "fat": 8,
+      "transFat": 0.4,
+      "cholesterol": 16
     },
     "price": 3800,
     "image": "https://www.7-eleven.co.kr/upload/product/8809288/635070.1.jpg",
@@ -46945,20 +46767,20 @@
     "maker": "대상웰라이프주식회사천안2공장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 245,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 110,
-      "protein": 20.4,
+      "kcal": 135,
+      "protein": 25,
       "sugar": 0,
-      "sodium": 204,
-      "satFat": 0.4,
-      "carbs": 2.5,
-      "fat": 2,
+      "sodium": 250,
+      "satFat": 0.5,
+      "carbs": 3,
+      "fat": 2.5,
       "transFat": 0,
-      "cholesterol": 7
+      "cholesterol": 8
     },
     "price": 3300,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809345610835.png",
@@ -47345,17 +47167,17 @@
     "maker": "(주)서울에프엔비 횡성지점",
     "foodType": "액상차",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 4,
+      "kcal": 5,
       "protein": 0,
-      "sugar": 0.6,
-      "sodium": 28,
+      "sugar": 0.7,
+      "sodium": 35,
       "satFat": 0,
-      "carbs": 4.8,
+      "carbs": 6,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -47378,17 +47200,17 @@
     "maker": "(주)서울에프엔비 횡성지점",
     "foodType": "액상차",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 4,
+      "kcal": 5,
       "protein": 0,
-      "sugar": 0.6,
-      "sodium": 28,
+      "sugar": 0.7,
+      "sodium": 35,
       "satFat": 0,
-      "carbs": 5,
+      "carbs": 6.2,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -51772,17 +51594,17 @@
     "maker": "(주)삼양패키징 광혜원공장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 280,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 6,
+      "kcal": 8,
       "protein": 0.2,
       "sugar": 0,
-      "sodium": 20,
+      "sodium": 28,
       "satFat": 0,
-      "carbs": 6.8,
+      "carbs": 9.5,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
@@ -51805,18 +51627,18 @@
     "maker": "(주)삼양패키징 광혜원공장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 280,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 2,
+      "kcal": 3,
       "protein": 0.1,
       "sugar": 0,
-      "sodium": 20,
+      "sodium": 28,
       "satFat": 0,
-      "carbs": 5.5,
-      "fat": 0,
+      "carbs": 7.7,
+      "fat": 0.1,
       "transFat": 0,
       "cholesterol": 0
     },
@@ -54084,20 +53906,20 @@
     "maker": "(주)함소아제약 익산공장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 84,
-      "protein": 16,
+      "kcal": 105,
+      "protein": 20,
       "sugar": 0,
-      "sodium": 176,
+      "sodium": 220,
       "satFat": 0,
-      "carbs": 3.2,
-      "fat": 0.6,
+      "carbs": 4,
+      "fat": 0.8,
       "transFat": 0,
-      "cholesterol": 10
+      "cholesterol": 13
     },
     "price": 2900,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809846900886.jpg",
@@ -54112,25 +53934,27 @@
     "name": "셀렉스프로핏밀크250",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "(주)함소아제약 익산공장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 84,
-      "protein": 16,
+      "kcal": 105,
+      "protein": 20,
       "sugar": 0,
-      "sodium": 240,
+      "sodium": 300,
       "satFat": 0,
-      "carbs": 3.2,
-      "fat": 0.6,
+      "carbs": 4,
+      "fat": 0.8,
       "transFat": 0,
-      "cholesterol": 10
+      "cholesterol": 12
     },
     "price": 2900,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809846900893.jpg",
@@ -54145,25 +53969,27 @@
     "name": "셀렉스프로핏바나250",
     "category": "음료",
     "stores": [
-      "cu"
+      "cu",
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "(주)함소아제약 익산공장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 80,
-      "protein": 16,
+      "kcal": 100,
+      "protein": 20,
       "sugar": 0,
-      "sodium": 240,
+      "sodium": 300,
       "satFat": 0,
-      "carbs": 2.4,
-      "fat": 0.6,
+      "carbs": 3,
+      "fat": 0.7,
       "transFat": 0,
-      "cholesterol": 8
+      "cholesterol": 10
     },
     "price": 2900,
     "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809846901548.jpg",
@@ -54205,39 +54031,6 @@
       "type": "mfds-nutrition-db",
       "ref": "P109-102010200-4497",
       "checkedAt": "2026-05-14"
-    }
-  },
-  {
-    "id": "bc-8809848280436",
-    "name": "테이크얼라이브아사이베리팩",
-    "category": "음료",
-    "stores": [
-      "emart24"
-    ],
-    "maker": "(주)동원F&B수원공장",
-    "foodType": "유산균음료",
-    "serving": {
-      "label": "1개",
-      "amount": 200,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 96,
-      "protein": 0,
-      "sugar": 20,
-      "sodium": 120,
-      "satFat": 0,
-      "carbs": 24,
-      "fat": 0,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "price": 1500,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809848280436.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-601060100-0337",
-      "checkedAt": "2026-07-22"
     }
   },
   {
@@ -57280,20 +57073,20 @@
     "maker": "동원시스템즈㈜ 횡성공장",
     "foodType": "액상커피",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 240,
+      "label": "1개",
+      "amount": 350,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 120,
-      "protein": 3.4,
-      "sugar": 11.8,
-      "sodium": 137,
-      "satFat": 2.1,
-      "carbs": 17.1,
-      "fat": 4.1,
+      "kcal": 175,
+      "protein": 5,
+      "sugar": 17.2,
+      "sodium": 200,
+      "satFat": 3,
+      "carbs": 25,
+      "fat": 6,
       "transFat": 0,
-      "cholesterol": 7
+      "cholesterol": 10
     },
     "price": 3400,
     "source": {
@@ -57785,38 +57578,6 @@
     }
   },
   {
-    "id": "seven-eleven-16ee52f904",
-    "name": "햇반레드빈호박차",
-    "category": "음료",
-    "stores": [
-      "seven-eleven"
-    ],
-    "maker": "(주)삼양패키징 광혜원공장",
-    "foodType": "액상차",
-    "serving": {
-      "label": "1개",
-      "amount": 500,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 5,
-      "protein": 0.2,
-      "sugar": 0,
-      "sodium": 50,
-      "satFat": 0,
-      "carbs": 0.9,
-      "fat": 0.1,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "price": 2500,
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-102010200-5001",
-      "checkedAt": "2026-07-08"
-    }
-  },
-  {
     "id": "seven-eleven-16f934d343",
     "name": "하이뮨액티브바나나",
     "category": "음료",
@@ -58305,27 +58066,29 @@
     "name": "몬스터에너지제로355",
     "category": "음료",
     "stores": [
-      "seven-eleven"
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "해태에이치티비주식회사",
     "foodType": "탄산음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 355,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 10,
-      "protein": 0.6,
+      "kcal": 18,
+      "protein": 1,
       "sugar": 0,
-      "sodium": 154,
+      "sodium": 273,
       "satFat": 0,
-      "carbs": 1.7,
+      "carbs": 3,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
     },
     "price": 2300,
+    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/4897036693728.JPG",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "P109-401040100-2315",
@@ -58337,27 +58100,29 @@
     "name": "프로틴드링크퍼펙트초코3",
     "category": "음료",
     "stores": [
-      "seven-eleven"
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "(주)삼양패키징 광혜원공장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 350,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 80,
-      "protein": 16.8,
+      "kcal": 140,
+      "protein": 29.3,
       "sugar": 0,
-      "sodium": 290,
-      "satFat": 0.1,
-      "carbs": 2.7,
-      "fat": 0.4,
+      "sodium": 508,
+      "satFat": 0.2,
+      "carbs": 4.7,
+      "fat": 0.6,
       "transFat": 0,
-      "cholesterol": 5
+      "cholesterol": 9
     },
     "price": 3800,
+    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800261387450.JPG",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "P109-801080100-5570",
@@ -58719,63 +58484,33 @@
     }
   },
   {
-    "id": "seven-eleven-2f5c1bb09d",
-    "name": "썬키스트모과생강",
-    "category": "음료",
-    "stores": [
-      "seven-eleven"
-    ],
-    "maker": "해태에이치티비주식회사",
-    "foodType": "액상음료",
-    "serving": {
-      "label": "1개",
-      "amount": 280,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 151,
-      "protein": 0,
-      "sugar": 37,
-      "sodium": 126,
-      "satFat": 0,
-      "carbs": 38,
-      "fat": 0,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "price": 2200,
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-801080100-0840",
-      "checkedAt": "2026-05-07"
-    }
-  },
-  {
     "id": "seven-eleven-2f7ae7767a",
     "name": "소화가잘되는바닐라라떼2",
     "category": "음료",
     "stores": [
-      "seven-eleven"
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "(주)동원F&B수원공장",
     "foodType": "액상커피",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 240,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 173,
-      "protein": 2.9,
-      "sugar": 21.1,
-      "sodium": 163,
-      "satFat": 4.8,
-      "carbs": 26.9,
-      "fat": 5.8,
+      "kcal": 180,
+      "protein": 3,
+      "sugar": 22,
+      "sodium": 170,
+      "satFat": 5,
+      "carbs": 28,
+      "fat": 6,
       "transFat": 0,
       "cholesterol": 10
     },
     "price": 2800,
+    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801155745004.JPG",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "P109-201020000-1745",
@@ -59278,20 +59013,20 @@
     "maker": "(주)동양아이스",
     "foodType": "아이스크림",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 270,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 119,
-      "protein": 1.9,
-      "sugar": 9.6,
-      "sodium": 33,
-      "satFat": 3.7,
-      "carbs": 13,
-      "fat": 6.7,
-      "transFat": 0.2,
-      "cholesterol": 13
+      "kcal": 321,
+      "protein": 5,
+      "sugar": 26,
+      "sodium": 89,
+      "satFat": 10,
+      "carbs": 35,
+      "fat": 18,
+      "transFat": 0.5,
+      "cholesterol": 35
     },
     "price": 2500,
     "source": {
@@ -59536,17 +59271,17 @@
     "maker": "동서식품(주)",
     "foodType": "액상커피",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 240,
+      "label": "1개",
+      "amount": 380,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 7,
-      "protein": 0.4,
+      "kcal": 11,
+      "protein": 0.7,
       "sugar": 0,
-      "sodium": 7,
+      "sodium": 11,
       "satFat": 0,
-      "carbs": 0.9,
+      "carbs": 1.4,
       "fat": 0.1,
       "transFat": 0,
       "cholesterol": 0
@@ -60112,20 +59847,20 @@
     "maker": "동원시스템즈㈜ 횡성공장",
     "foodType": "액상커피",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 240,
+      "label": "1개",
+      "amount": 350,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 120,
-      "protein": 3.4,
-      "sugar": 11.8,
-      "sodium": 122,
-      "satFat": 2.1,
-      "carbs": 17.1,
-      "fat": 4.1,
+      "kcal": 175,
+      "protein": 5,
+      "sugar": 17.2,
+      "sodium": 179,
+      "satFat": 3,
+      "carbs": 25,
+      "fat": 6,
       "transFat": 0,
-      "cholesterol": 7
+      "cholesterol": 10
     },
     "price": 3400,
     "source": {
@@ -61007,27 +60742,29 @@
     "name": "테이크얼라이브아사이베",
     "category": "음료",
     "stores": [
-      "seven-eleven"
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "(주)동원F&B수원공장",
     "foodType": "유산균음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 200,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 48,
+      "kcal": 96,
       "protein": 0,
-      "sugar": 10,
-      "sodium": 60,
+      "sugar": 20,
+      "sodium": 120,
       "satFat": 0,
-      "carbs": 12,
+      "carbs": 24,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
     },
     "price": 1500,
+    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809848280436.JPG",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "P109-601060100-0337",
@@ -61329,27 +61066,29 @@
     "name": "오트몬드프로틴쿠키앤크림2",
     "category": "음료",
     "stores": [
-      "seven-eleven"
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "(주)자연과사람들",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 250,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 90,
-      "protein": 18,
+      "kcal": 113,
+      "protein": 22.5,
       "sugar": 0,
-      "sodium": 300,
-      "satFat": 0.8,
-      "carbs": 2,
-      "fat": 1.6,
+      "sodium": 375,
+      "satFat": 1,
+      "carbs": 2.5,
+      "fat": 2,
       "transFat": 0,
       "cholesterol": 0
     },
     "price": 2900,
+    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801056249076.JPG",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "P109-801080100-3830",
@@ -61459,27 +61198,29 @@
     "name": "몬스터에너지(울트라)바이",
     "category": "음료",
     "stores": [
-      "seven-eleven"
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "해태에이치티비주식회사",
     "foodType": "탄산음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 355,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 8,
-      "protein": 0.8,
+      "kcal": 14,
+      "protein": 1.4,
       "sugar": 0,
-      "sodium": 146,
+      "sodium": 259,
       "satFat": 0,
-      "carbs": 2.3,
+      "carbs": 4,
       "fat": 0,
       "transFat": 0,
       "cholesterol": 0
     },
     "price": 2300,
+    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/4897036695968.JPG",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "P109-401040100-2616",
@@ -61519,38 +61260,6 @@
     }
   },
   {
-    "id": "seven-eleven-769d677212",
-    "name": "몬스터에너지스트로베리드",
-    "category": "음료",
-    "stores": [
-      "seven-eleven"
-    ],
-    "maker": "코카콜라음료(주)",
-    "foodType": "탄산음료",
-    "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 8,
-      "protein": 0.8,
-      "sugar": 0,
-      "sodium": 118,
-      "satFat": 0,
-      "carbs": 2.3,
-      "fat": 0,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "price": 3000,
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-401040100-1007",
-      "checkedAt": "2026-05-07"
-    }
-  },
-  {
     "id": "seven-eleven-7711ef5fc2",
     "name": "해피즈레몬라임",
     "category": "음료",
@@ -61585,38 +61294,6 @@
     }
   },
   {
-    "id": "seven-eleven-79075285e0",
-    "name": "썬키스트허니유자",
-    "category": "음료",
-    "stores": [
-      "seven-eleven"
-    ],
-    "maker": "해태에이치티비주식회사",
-    "foodType": "액상음료",
-    "serving": {
-      "label": "1개",
-      "amount": 280,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 140,
-      "protein": 0,
-      "sugar": 34,
-      "sodium": 154,
-      "satFat": 0,
-      "carbs": 35,
-      "fat": 0,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "price": 2200,
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-801080100-0847",
-      "checkedAt": "2026-05-07"
-    }
-  },
-  {
     "id": "seven-eleven-79f25aaf26",
     "name": "스트로베리초코라떼275",
     "category": "음료",
@@ -61626,20 +61303,20 @@
     "maker": "오케이에프음료(주)",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 275,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 150,
-      "protein": 3.3,
-      "sugar": 22.5,
-      "sodium": 86,
-      "satFat": 1.4,
-      "carbs": 24.7,
-      "fat": 4,
+      "kcal": 206,
+      "protein": 4.6,
+      "sugar": 31,
+      "sodium": 118,
+      "satFat": 1.9,
+      "carbs": 34,
+      "fat": 5.5,
       "transFat": 0,
-      "cholesterol": 7
+      "cholesterol": 10
     },
     "price": 3000,
     "source": {
@@ -62067,40 +61744,6 @@
     }
   },
   {
-    "id": "seven-eleven-8438f70e73",
-    "name": "셀렉스바나나",
-    "category": "음료",
-    "stores": [
-      "seven-eleven",
-      "emart24"
-    ],
-    "maker": "(주)함소아제약 익산공장",
-    "foodType": "액상음료",
-    "serving": {
-      "label": "1개",
-      "amount": 250,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 100,
-      "protein": 20,
-      "sugar": 0,
-      "sodium": 300,
-      "satFat": 0,
-      "carbs": 3,
-      "fat": 0.7,
-      "transFat": 0,
-      "cholesterol": 10
-    },
-    "price": 2900,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809846901548.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-801080100-6145",
-      "checkedAt": "2026-07-08"
-    }
-  },
-  {
     "id": "seven-eleven-85e416be2e",
     "name": "유기농하늘보리",
     "category": "음료",
@@ -62464,20 +62107,20 @@
     "maker": "롯데웰푸드(주)",
     "foodType": "아이스밀크",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 160,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 95,
-      "protein": 1.5,
-      "sugar": 2.2,
-      "sodium": 48,
-      "satFat": 3.2,
-      "carbs": 18.8,
-      "fat": 4.3,
-      "transFat": 0.1,
-      "cholesterol": 15
+      "kcal": 152,
+      "protein": 2.4,
+      "sugar": 3.6,
+      "sodium": 77,
+      "satFat": 5.1,
+      "carbs": 30.1,
+      "fat": 6.9,
+      "transFat": 0.2,
+      "cholesterol": 25
     },
     "price": 3000,
     "source": {
@@ -63070,38 +62713,6 @@
       "type": "mfds-nutrition-db",
       "ref": "P101-106000100-7857",
       "checkedAt": "2026-07-22"
-    }
-  },
-  {
-    "id": "seven-eleven-a23fe92e46",
-    "name": "얼티브프로틴바나나",
-    "category": "음료",
-    "stores": [
-      "seven-eleven"
-    ],
-    "maker": "(주)자연과사람들",
-    "foodType": "액상음료",
-    "serving": {
-      "label": "1개",
-      "amount": 250,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 115,
-      "protein": 21,
-      "sugar": 0,
-      "sodium": 410,
-      "satFat": 0.9,
-      "carbs": 0,
-      "fat": 3.6,
-      "transFat": 0,
-      "cholesterol": 0
-    },
-    "price": 2900,
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-801080100-5881",
-      "checkedAt": "2026-05-14"
     }
   },
   {
@@ -65752,27 +65363,29 @@
     "name": "프로틴드링크퍼펙트바나",
     "category": "음료",
     "stores": [
-      "seven-eleven"
+      "seven-eleven",
+      "emart24"
     ],
     "maker": "(주)삼양패키징 광혜원공장",
     "foodType": "액상음료",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 200,
+      "label": "1개",
+      "amount": 350,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 74,
-      "protein": 15.6,
+      "kcal": 130,
+      "protein": 27.4,
       "sugar": 0,
-      "sodium": 210,
-      "satFat": 0.1,
-      "carbs": 1.8,
-      "fat": 0.4,
+      "sodium": 368,
+      "satFat": 0.2,
+      "carbs": 3.2,
+      "fat": 0.7,
       "transFat": 0,
-      "cholesterol": 8
+      "cholesterol": 13
     },
     "price": 3800,
+    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800261387474.JPG",
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "P109-801080100-5569",
@@ -66070,40 +65683,6 @@
     }
   },
   {
-    "id": "seven-eleven-f5db595b53",
-    "name": "셀렉스밀크바닐라",
-    "category": "음료",
-    "stores": [
-      "seven-eleven",
-      "emart24"
-    ],
-    "maker": "(주)함소아제약 익산공장",
-    "foodType": "액상음료",
-    "serving": {
-      "label": "1개",
-      "amount": 250,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 105,
-      "protein": 20,
-      "sugar": 0,
-      "sodium": 300,
-      "satFat": 0,
-      "carbs": 4,
-      "fat": 0.8,
-      "transFat": 0,
-      "cholesterol": 12
-    },
-    "price": 2900,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809846900893.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P109-801080100-6144",
-      "checkedAt": "2026-07-08"
-    }
-  },
-  {
     "id": "seven-eleven-f64861300a",
     "name": "땅콩품은오징어볼",
     "category": "간식",
@@ -66263,40 +65842,6 @@
       "type": "mfds-nutrition-db",
       "ref": "P109-801080100-2171",
       "checkedAt": "2026-05-07"
-    }
-  },
-  {
-    "id": "seven-eleven-f7bc0f1e09",
-    "name": "미숫미숫우유",
-    "category": "음료",
-    "stores": [
-      "seven-eleven",
-      "emart24"
-    ],
-    "maker": "(주)동원F&B(에프앤비) 정읍공장",
-    "foodType": "가공우유",
-    "serving": {
-      "label": "1개",
-      "amount": 300,
-      "unit": "mL"
-    },
-    "nutrition": {
-      "kcal": 189,
-      "protein": 5,
-      "sugar": 15.7,
-      "sodium": 261,
-      "satFat": 1.7,
-      "carbs": 34,
-      "fat": 3.7,
-      "transFat": 0,
-      "cholesterol": 5
-    },
-    "price": 2200,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801155000516.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P119-204020400-0943",
-      "checkedAt": "2026-05-14"
     }
   },
   {
@@ -66533,20 +66078,20 @@
     "maker": "(주)삼우냉동",
     "foodType": "아이스밀크",
     "serving": {
-      "label": "1회 제공량",
-      "amount": 100,
+      "label": "1개",
+      "amount": 140,
       "unit": "mL"
     },
     "nutrition": {
-      "kcal": 122,
-      "protein": 2.9,
-      "sugar": 11.4,
-      "sodium": 62,
-      "satFat": 2.9,
-      "carbs": 18.6,
-      "fat": 4.3,
+      "kcal": 171,
+      "protein": 4,
+      "sugar": 16,
+      "sodium": 87,
+      "satFat": 4,
+      "carbs": 26,
+      "fat": 6,
       "transFat": 0,
-      "cholesterol": 10
+      "cholesterol": 14
     },
     "price": 2500,
     "source": {
