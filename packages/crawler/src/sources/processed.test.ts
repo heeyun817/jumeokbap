@@ -82,6 +82,7 @@ describe('serving and plausibility', () => {
   it('uses the label serving when the store name has no size, and skips a big DB total', () => {
     expect(servingOf(undefined, row({ NUTRI_AMOUNT_SERVING: '40g', Z10500: '210.000g' }))).toEqual({ amount: 40, unit: 'g', label: '1회 제공량' });
     expect(servingOf(undefined, row({ NUTRI_AMOUNT_SERVING: null, Z10500: '900.000g' }))).toBeNull();
+    expect(servingOf(undefined, row({ NUTRI_AMOUNT_SERVING: '200ml', Z10500: '330.000mL' }))).toEqual({ amount: 330, unit: 'mL', label: '1개' });
   });
 
   it('rejects packs that are not one serving or values from a wrong match', () => {

@@ -63,6 +63,8 @@ export interface SiteItem {
   name: string;
   variant?: string;
   category: Category;
+  /** The site's own food type (샌드위치, 샐러드), when the name does not say it. */
+  foodType?: string;
   /** Overrides 1잔/1개, e.g. "1회 제공량" when a whole cake is listed per 100g. */
   label?: string;
   /** Cup size in mL for drinks, or weight in g for food, when the site gives one. */
@@ -105,6 +107,7 @@ export function siteProduct(item: SiteItem, today: string): Product {
     ...(item.variant ? { variant: item.variant } : {}),
     category: item.category,
     stores: [item.brand],
+    ...(item.foodType ? { foodType: item.foodType } : {}),
     serving,
     nutrition: clearImpossible(item.nutrition),
     ...(item.caffeine !== undefined && item.caffeine !== null ? { caffeine: item.caffeine } : {}),

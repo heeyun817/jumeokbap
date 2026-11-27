@@ -8,11 +8,11 @@ import { NUTRIENT_NAMES, emptyNutrition, hasCalories, pause, readNumber, sitePro
 
 const ORIGIN = 'https://www.subway.co.kr';
 /** Menu lists to read. Catering platters and single toppings are not one serving. */
-const LISTS: { list: string; category: Category | 'side' }[] = [
-  { list: 'sandwich', category: '식사' },
-  { list: 'salad', category: '식사' },
-  { list: 'grain_salad', category: '식사' },
-  { list: 'morning', category: '식사' },
+const LISTS: { list: string; category: Category | 'side'; foodType?: string }[] = [
+  { list: 'sandwich', category: '식사', foodType: '샌드위치' },
+  { list: 'salad', category: '식사', foodType: '샐러드' },
+  { list: 'grain_salad', category: '식사', foodType: '샐러드' },
+  { list: 'morning', category: '식사', foodType: '샌드위치' },
   { list: 'sidedrink', category: 'side' },
 ];
 
@@ -59,7 +59,7 @@ const DRINK = /커피|아메리카노|음료|에이드|콜라|사이다|스프�
 export async function fetchSubwayProducts(): Promise<Product[]> {
   const today = todayInKorea();
   const products: Product[] = [];
-  for (const { list, category } of LISTS) {
+  for (const { list, category, foodType } of LISTS) {
     const items = parseSubwayList(await (await fetchWithRetry(`${ORIGIN}/menuList/${list}`)).text());
     for (const item of items) {
       let page: string;
@@ -77,6 +77,7 @@ export async function fetchSubwayProducts(): Promise<Product[]> {
             name: item.name,
             ...(list === 'sandwich' ? { variant: '15cm' } : {}),
             category: kind,
+            ...(foodType ? { foodType } : {}),
             ...(weight ? { size: { amount: weight, unit: kind === '음료' ? ('mL' as const) : ('g' as const) } } : {}),
             nutrition,
             ...(item.image ? { image: item.image } : {}),

@@ -264,6 +264,8 @@ export function servingOf(storeSize: StoreName['size'], food: ProcessedFood): { 
     if (storeSize.unit === 'g' && labelServing?.unit === 'g' && storeSize.amount > labelServing.amount * 2) return { ...labelServing, label: '1회 제공량' };
     return { ...storeSize, label: '1개' };
   }
+  // A drink bottle is drunk whole: "셀렉스프로핏" counts as its 330mL bottle, not a 200mL label serving.
+  if (total?.unit === 'mL' && total.amount <= 600) return { ...total, label: '1개' };
   if (labelServing) return { ...labelServing, label: '1회 제공량' };
   // Only the DB total: over 500 it is a multipack or a box, not one serving.
   return total && total.amount <= 500 ? { ...total, label: '1개' } : null;
