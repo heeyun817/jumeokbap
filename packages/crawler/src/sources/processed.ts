@@ -226,6 +226,9 @@ const EATEN_AS_IS = new Set([
   '특수영양식품',
 ]);
 
+/** Seasonings filed under food groups that are otherwise eaten as is (멸치액젓 is 수산가공식품). */
+const COOKING_TYPES = /젓갈|액젓|소스|양념(?!육)|드레싱|시럽|분말|식용유|기름|잼|식초|조미료/;
+
 /**
  * Drops packs that are not one serving or values that point to a wrong match: over 1,500
  * kcal (a 1L bottle of oil), drinks denser than 1.5 kcal/mL (a can matched to a powder),
@@ -275,7 +278,7 @@ export function servingOf(storeSize: StoreName['size'], food: ProcessedFood): { 
 export function processedProduct(item: StoreProduct, food: ProcessedFood): Product | null {
   const store = parseStoreName(item.rawName);
   const size = servingOf(store.size, food);
-  if (!size || !EATEN_AS_IS.has(food.FOOD_CAT1_NM ?? '')) return null;
+  if (!size || !EATEN_AS_IS.has(food.FOOD_CAT1_NM ?? '') || COOKING_TYPES.test(food.FOOD_REF_NM ?? '')) return null;
   const nutrition = {} as Nutrition;
   for (const [key, field] of Object.entries(NUTRIENT_FIELDS) as [NutrientKey, string][]) {
     nutrition[key] = roundNutrient(key, per100ToServing(parseAmount(food[field as `AMT_NUM${number}`]), size.amount));

@@ -13358,39 +13358,6 @@
     }
   },
   {
-    "id": "bc-8801045088594",
-    "name": "3분미트볼스파게티",
-    "category": "식사",
-    "stores": [
-      "cu"
-    ],
-    "maker": "(주)오뚜기",
-    "foodType": "소스/드레싱",
-    "serving": {
-      "label": "1개",
-      "amount": 150,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 155,
-      "protein": 6,
-      "sugar": 16,
-      "sodium": 750,
-      "satFat": 2,
-      "carbs": 21,
-      "fat": 5,
-      "transFat": 0,
-      "cholesterol": 15
-    },
-    "price": 5900,
-    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801045088594.jpg",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P123-227020300-0299",
-      "checkedAt": "2026-05-14"
-    }
-  },
-  {
     "id": "bc-8801045108254",
     "name": "카레크리스피롤",
     "category": "간식",
@@ -15055,39 +15022,6 @@
     "source": {
       "type": "mfds-nutrition-db",
       "ref": "P101-101000100-0522",
-      "checkedAt": "2026-05-07"
-    }
-  },
-  {
-    "id": "bc-8801045665337",
-    "name": "정통직화유니짜장",
-    "category": "식사",
-    "stores": [
-      "cu"
-    ],
-    "maker": "주식회사 오뚜기",
-    "foodType": "소스/드레싱",
-    "serving": {
-      "label": "1개",
-      "amount": 180,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 250,
-      "protein": 13,
-      "sugar": 11,
-      "sodium": 959,
-      "satFat": 4.2,
-      "carbs": 13,
-      "fat": 15,
-      "transFat": 0,
-      "cholesterol": 40
-    },
-    "price": 4800,
-    "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801045665337.jpg",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P123-227020300-0237",
       "checkedAt": "2026-05-07"
     }
   },
@@ -17530,72 +17464,6 @@
       "type": "mfds-nutrition-db",
       "ref": "P120-401040000-0150",
       "checkedAt": "2026-05-07"
-    }
-  },
-  {
-    "id": "bc-8801052773117",
-    "name": "멸치액젓",
-    "category": "간식",
-    "stores": [
-      "emart24"
-    ],
-    "maker": "해양식품",
-    "foodType": "젓갈/액젓",
-    "serving": {
-      "label": "1개",
-      "amount": 500,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 320,
-      "protein": 35,
-      "sugar": 0,
-      "sodium": 44150,
-      "satFat": 0,
-      "carbs": 15,
-      "fat": 13.5,
-      "transFat": 0,
-      "cholesterol": 25
-    },
-    "price": 2800,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801052773117.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P120-200020300-0068",
-      "checkedAt": "2026-10-27"
-    }
-  },
-  {
-    "id": "bc-8801052773162",
-    "name": "까나리액젓",
-    "category": "간식",
-    "stores": [
-      "emart24"
-    ],
-    "maker": "대현수산영어영농조합법인",
-    "foodType": "젓갈/액젓",
-    "serving": {
-      "label": "1개",
-      "amount": 500,
-      "unit": "g"
-    },
-    "nutrition": {
-      "kcal": 160,
-      "protein": 33,
-      "sugar": 0,
-      "sodium": 44125,
-      "satFat": 0,
-      "carbs": 4.4,
-      "fat": 1.2,
-      "transFat": 0,
-      "cholesterol": 1
-    },
-    "price": 3500,
-    "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801052773162.JPG",
-    "source": {
-      "type": "mfds-nutrition-db",
-      "ref": "P120-200020300-0070",
-      "checkedAt": "2026-10-27"
     }
   },
   {
