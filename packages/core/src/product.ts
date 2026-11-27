@@ -1,4 +1,4 @@
-// The product record stored in data/products/*.json.
+// The product record (one row of the products table in Supabase, see row.ts).
 // All nutrition values are per serving (one item, cup, or pack as sold).
 
 import { z } from 'zod';
