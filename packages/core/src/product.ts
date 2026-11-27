@@ -72,6 +72,8 @@ export const ProductSchema = z.object({
   foodType: z.string().min(1).optional(),
   serving: ServingSchema,
   nutrition: NutritionSchema,
+  /** Caffeine in mg per serving, when the source gives it (cafe menus do). */
+  caffeine: z.number().nonnegative().optional(),
   /** Reference price in won, when known. */
   price: z.number().int().positive().optional(),
   /** Product photo URL on the seller's site, when known. Shown instead of the illustration. */

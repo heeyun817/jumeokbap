@@ -68,6 +68,8 @@ export interface SiteItem {
   /** Cup size in mL for drinks, or weight in g for food, when the site gives one. */
   size?: { amount: number; unit: 'g' | 'mL' };
   nutrition: Nutrition;
+  /** mg per serving; brand menus list it next to the nutrients. */
+  caffeine?: number | null;
   image?: string;
   /** The site's own product code or page, so the item can be found again. */
   ref: string;
@@ -105,6 +107,7 @@ export function siteProduct(item: SiteItem, today: string): Product {
     stores: [item.brand],
     serving,
     nutrition: clearImpossible(item.nutrition),
+    ...(item.caffeine !== undefined && item.caffeine !== null ? { caffeine: item.caffeine } : {}),
     ...(item.image ? { image: item.image } : {}),
     source: { type: 'brand-site', ref: item.ref, checkedAt: today },
   };

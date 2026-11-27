@@ -33,6 +33,7 @@ export interface StarbucksItem {
   trans_FAT?: string;
   cholesterol?: string;
   sodium?: string;
+  caffeine?: string;
 }
 
 /** Cup size from the detail call: { standard: "12", unit: "oz" }. */
@@ -69,6 +70,7 @@ export function starbucksProduct(item: StarbucksItem, size: StarbucksSize | unde
       category,
       ...(isDrink && size ? { size: { amount: Math.round(size.oz * 29.5735), unit: 'mL' as const } } : {}),
       nutrition: starbucksNutrition(item),
+      caffeine: readNumber(item.caffeine),
       ...(item.img_UPLOAD_PATH && item.file_PATH ? { image: encodeURI(`${item.img_UPLOAD_PATH}${item.file_PATH}`) } : {}),
       ref: item.product_CD,
     },

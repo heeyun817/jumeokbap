@@ -35,10 +35,12 @@ export function parseMegaPage(html: string, category: number, today: string): Pr
     const body = text(item);
     const nutrition = emptyNutrition();
     nutrition.kcal = readNumber(body.match(/1회 제공량\s*([\d.,]+)\s*kcal/)?.[1]);
+    let caffeine: number | null = null;
     for (const [, li] of item.matchAll(/<li>([^<]+)<\/li>/g)) {
       const m = li!.trim().match(/^([가-힣]+)\s*([\d.,]+)/);
       const key = m && NUTRIENT_NAMES[m[1]!];
       if (key) nutrition[key] = readNumber(m[2]);
+      if (m?.[1] === '카페인') caffeine = readNumber(m[2]);
     }
     const isDrink = category === DRINKS;
     // The size is the box right before "1회 제공량": "컵용량 : 591ml", "220g", or "One size" (unknown).
@@ -53,6 +55,7 @@ export function parseMegaPage(html: string, category: number, today: string): Pr
           category: isDrink ? '음료' : foodCategory(name),
           ...(amount ? { size: { amount, unit: isDrink ? ('mL' as const) : ('g' as const) } } : {}),
           nutrition,
+          caffeine,
           ...(image ? { image: encodeURI(decodeURI(image)) } : {}),
           ref: image ? image.slice(image.lastIndexOf('/') + 1) : name,
         },

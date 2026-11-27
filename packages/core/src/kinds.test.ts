@@ -3,7 +3,7 @@ import { kindOf } from './kinds';
 import { makeProduct } from './testing';
 
 const drink = (name: string, nutrition = {}) => makeProduct({ name, category: '음료', stores: ['starbucks'], nutrition });
-const snack = (name: string, stores: Parameters<typeof makeProduct>[0]['stores'] = ['cu'], nutrition = {}) =>
+const snack = (name: string, stores: NonNullable<Parameters<typeof makeProduct>[0]>['stores'] = ['cu'], nutrition = {}) =>
   makeProduct({ name, category: '간식', stores, nutrition });
 
 describe('kindOf', () => {

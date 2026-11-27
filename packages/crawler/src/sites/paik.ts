@@ -51,9 +51,11 @@ export function parsePaikPage(html: string, drink: boolean | undefined, today: s
     const images = [...chunks[i - 1]!.matchAll(/<img src="(https:\/\/paikdabang\.com\/wp-content\/uploads\/[^"]+)"/g)];
     const image = images.at(-1)?.[1];
     const nutrition = emptyNutrition();
+    let caffeine: number | null = null;
     for (const [, label, value] of chunk.matchAll(/<li>\s*<div>([^<(]+)\([^)]*\)\s*<\/div>\s*<div>([^<]*)<\/div>/g)) {
       const key = NUTRIENT_NAMES[label!.trim()];
       if (key) nutrition[key] = readNumber(value);
+      if (label!.trim() === '카페인') caffeine = readNumber(value);
     }
     const cup = readCupSize(chunk.match(/컵용량\s*:\s*[\d.,]+\s*ml/i)?.[0]);
     const weight = readNumber(chunk.match(/중량\s*:\s*([\d.,]+)\s*g/)?.[1]);
@@ -68,6 +70,7 @@ export function parsePaikPage(html: string, drink: boolean | undefined, today: s
           category: isDrink ? '음료' : foodCategory(name),
           ...(amount ? { size: { amount, unit: isDrink ? ('mL' as const) : ('g' as const) } } : {}),
           nutrition,
+          caffeine,
           ...(image ? { image: encodeURI(decodeURI(image)) } : {}),
           ref: image ? decodeURI(image.slice(image.lastIndexOf('/') + 1)) : rawName,
         },

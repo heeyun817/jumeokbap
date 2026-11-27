@@ -47,9 +47,11 @@ export function parseHollysPage(html: string, isDrink: boolean, today: string): 
       const values = cells(row, 'td');
       if (values.length === 0) continue;
       const nutrition = emptyNutrition();
+      let caffeine: number | null = null;
       headers.forEach((header, i) => {
         const key = NUTRIENT_NAMES[header];
         if (key) nutrition[key] = readNumber(values[i]);
+        if (header === '카페인') caffeine = readNumber(values[i]);
       });
       const temperature = /^(HOT|ICED)$/.test(rowLabel) ? rowLabel : undefined;
       const variant = [temperature, isDrink ? sizeName : undefined].filter(Boolean).join(' · ');
@@ -63,6 +65,7 @@ export function parseHollysPage(html: string, isDrink: boolean, today: string): 
             ...(servingLabel ? { label: servingLabel } : {}),
             ...(amount ? { size: { amount, unit: isDrink ? ('mL' as const) : ('g' as const) } } : {}),
             nutrition,
+            caffeine,
             ...(image ? { image: `https:${encodeURI(decodeURI(image))}` } : {}),
             ref: `hollys:${id}${temperature ? `:${temperature}` : ''}`,
           },

@@ -45,8 +45,10 @@ export function parseComposeItem(html: string, path: string, today: string): Pro
   const { name, variant } = splitComposeName(photo[2]!);
   const nutrition = emptyNutrition();
   let cup: number | null = null;
+  let caffeine: number | null = null;
   for (const [, label, value] of html.matchAll(/cafemenu-nutrition-label">([^<]+)<\/span>\s*<span class="cafemenu-nutrition-value"[^>]*>\s*([^<]*)/g)) {
     if (label!.trim() === '컵용량') cup = readNumber(value);
+    if (label!.trim() === '카페인') caffeine = readNumber(value);
     const key = NUTRIENT_NAMES[label!.trim()];
     if (key) nutrition[key] = readNumber(value);
   }
@@ -59,6 +61,7 @@ export function parseComposeItem(html: string, path: string, today: string): Pro
       category: isDrink ? '음료' : foodCategory(name),
       ...(cup ? { size: { amount: cup, unit: 'mL' as const } } : {}),
       nutrition,
+      caffeine,
       image: `${ORIGIN}${encodeURI(decodeURI(photo[1]!))}`,
       ref: `compose:${path.match(/item_srl=(\d+)/)?.[1] ?? path}`,
     },

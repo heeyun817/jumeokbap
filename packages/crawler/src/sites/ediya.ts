@@ -43,9 +43,11 @@ export function parseEdiyaPage(html: string, category: number, today: string): P
     if (!rawName) continue;
     const { name, variant } = splitEdiyaName(rawName);
     const nutrition = emptyNutrition();
+    let caffeine: number | null = null;
     for (const [, label, value] of item.matchAll(/<dt>\s*([^<]+?)\s*<\/dt>\s*<dd>([^<]*)<\/dd>/g)) {
       const key = NUTRIENT_NAMES[label!.trim()];
       if (key) nutrition[key] = readNumber(value);
+      if (label!.trim() === '카페인') caffeine = readNumber(value);
     }
     const sizeText = item.match(/class="pro_size">([^<]*)/)?.[1] ?? '';
     const isDrink = category === DRINKS;
@@ -61,6 +63,7 @@ export function parseEdiyaPage(html: string, category: number, today: string): P
           category: isDrink ? '음료' : foodCategory(name),
           ...(amount ? { size: { amount, unit: isDrink ? ('mL' as const) : ('g' as const) } } : {}),
           nutrition,
+          caffeine,
           ...(image ? { image: `${ORIGIN}${encodeURI(decodeURI(image))}` } : {}),
           ref: id ? `ediya:${id}` : name,
         },
