@@ -51,7 +51,7 @@ export const MFDS_BRANDS: readonly { maker: string; brand: BrandId }[] = [
  * saturated fat never exceeds fat, cholesterol often does (it is in mg), and trans
  * fat stays under 1 g. See docs/data-sources.md.
  */
-const NUTRIENT_FIELDS: Record<NutrientKey, string> = {
+export const NUTRIENT_FIELDS: Record<NutrientKey, string> = {
   kcal: 'AMT_NUM1',
   protein: 'AMT_NUM3',
   fat: 'AMT_NUM4',
