@@ -1,14 +1,8 @@
 import type { Product } from '@jumeokbap/core';
 import { describe, expect, it } from 'vitest';
 import { attachPhotos, keepPreviousPhotos, photoKey } from './match';
-import { parseComposeCategories, parseComposeMenu } from './compose';
-import { parseEdiyaMenu } from './ediya';
-import { parseHollysMenu } from './hollys';
 import { parseLotteriaMenu } from './lotteria';
 import { parseMcdonaldsList } from './mcdonalds';
-import { parseMegaMenu } from './mega';
-import { parsePaikMenu } from './paik';
-import { parseStarbucksMenu } from './starbucks';
 
 const product = (name: string, variant?: string, image?: string): Product => ({
   id: `test-${name}-${variant ?? ''}`.replace(/[^a-z0-9-]/gi, 'x').toLowerCase(),
@@ -98,58 +92,12 @@ describe('keepPreviousPhotos', () => {
   });
 });
 
-describe('parseStarbucksMenu', () => {
-  it('joins the upload host and path, and escapes brackets', () => {
-    const json = {
-      list: [
-        { product_NM: '나이트로 바닐라 크림', img_UPLOAD_PATH: 'https://www.istarbucks.co.kr', file_PATH: '/upload/store/skuimg/2025/06/[9200000002487]_1.jpg' },
-        { product_NM: '이미지 없음' },
-      ],
-    };
-    expect(parseStarbucksMenu(json)).toEqual([
-      { name: '나이트로 바닐라 크림', image: 'https://www.istarbucks.co.kr/upload/store/skuimg/2025/06/%5B9200000002487%5D_1.jpg' },
-    ]);
-  });
-});
-
-describe('parseEdiyaMenu', () => {
-  it('reads the name from <h2> and the photo from /files/menu/', () => {
-    const html = `<li><div class="pro_detail"><h2>(L) ICED 바닐라빈 딥라떼<span>(L) ICED Vanilla Bean Deep Latte</span></h2></div>
-      <a href="#c"><img src="/files/menu/IMG_1795573053656.png" alt=""/></a></li><li><h2>사진 없음<span>x</span></h2></li>`;
-    expect(parseEdiyaMenu(html)).toEqual([
-      { name: '(L) ICED 바닐라빈 딥라떼', image: 'https://www.ediya.com/files/menu/IMG_1795573053656.png' },
-    ]);
-  });
-});
-
-describe('parseHollysMenu', () => {
-  it('reads the alt text and drops line breaks inside it', () => {
-    const html = `<img src="//admin.hollys.co.kr/upload/menu/etc/menuEtc_1.png" alt="트리플 초코</br>케이크" class="fl_l" />
-      <img src="https://www.hollys.co.kr/websrc/images/common/ico_linked04.gif" alt="facebook">`;
-    expect(parseHollysMenu(html)).toEqual([
-      { name: '트리플 초코 케이크', image: 'https://admin.hollys.co.kr/upload/menu/etc/menuEtc_1.png' },
-    ]);
-  });
-});
-
 describe('parseLotteriaMenu', () => {
   it('reads the alt text and asks the image server for a larger size', () => {
     const html = `<img src="https://img.lotteeatz.com/upload/product/2026/11/17/1_0.png/dims/resize/x214/optimize"
       alt="리아 불고기" class="mn-card-img">`;
     expect(parseLotteriaMenu(html)).toEqual([
       { name: '리아 불고기', image: 'https://img.lotteeatz.com/upload/product/2026/11/17/1_0.png/dims/resize/x400/optimize' },
-    ]);
-  });
-});
-
-describe('parseMegaMenu', () => {
-  it('pairs each name with the photo just before it', () => {
-    const html = `<img src="https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021_TSL3J4XMIy.png">
-      <div class="cont_text_inner text_wrap cont_text_title">
-        <div class="text text1">
-          <b>딥 초코 체리 프라페</b>`;
-    expect(parseMegaMenu(html)).toEqual([
-      { name: '딥 초코 체리 프라페', image: 'https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021_TSL3J4XMIy.png' },
     ]);
   });
 });
@@ -194,38 +142,5 @@ describe('fallback photos and bracket nicknames', () => {
     const entries = [{ name: '리아 불고기 더블(빅불)', image: 'https://img/bigbul.jpg' }];
     const { products } = attachPhotos([product('빅불 버거'), product('빅불고기 샌드')], entries);
     expect(products.map((p) => p.image)).toEqual(['https://img/bigbul.jpg', undefined]);
-  });
-});
-
-describe('parseComposeMenu', () => {
-  it('turns the H-/I- prefix into a temperature the matcher understands', () => {
-    const html = `<img src="/layouts/composecoffee2025/img/ko.png" />
-      <img src="/files/attach/images/272857/751/303/hot.jpg" alt="H-아메리카노">
-      <img src="/files/attach/images/272857/753/303/iced.jpg" alt="I-아메리카노">`;
-    expect(parseComposeMenu(html)).toEqual([
-      { name: '아메리카노', image: 'https://composecoffee.com/files/attach/images/272857/751/303/hot.jpg' },
-      { name: '아이스 아메리카노', image: 'https://composecoffee.com/files/attach/images/272857/753/303/iced.jpg' },
-    ]);
-  });
-
-  it('reads category ids from the front page menu links', () => {
-    const html = `<a href="/index.php?mid=compose&amp;act=dispCafemenuGalleryList&amp;category_srl=303364">커피</a>
-      <a href="/index.php?mid=compose&amp;act=dispCafemenuGalleryList&amp;category_srl=303364">커피</a>
-      <a href="/index.php?mid=compose&amp;act=dispCafemenuGalleryList&amp;category_srl=303365">음료</a>`;
-    expect(parseComposeCategories(html)).toEqual(['303364', '303365']);
-  });
-});
-
-describe('parsePaikMenu', () => {
-  it('pairs each name with the photo just before it', () => {
-    const html = `
-      <img src="https://paikdabang.com/wp-content/uploads/2018/05/ICED-원조커피-450x588.png" alt="">
-      <p class="best_tit">원조커피(ICED)</p>
-      <h3 class="font-bl">원조커피(ICED)</h3>
-      <img src="https://paikdabang.com/wp-content/themes/logo.png">
-      <h3 class="font-bl">사진 없는 메뉴</h3>`;
-    expect(parsePaikMenu(html)).toEqual([
-      { name: '원조커피(ICED)', image: 'https://paikdabang.com/wp-content/uploads/2018/05/ICED-%EC%9B%90%EC%A1%B0%EC%BB%A4%ED%94%BC-450x588.png' },
-    ]);
   });
 });

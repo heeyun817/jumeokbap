@@ -16,24 +16,32 @@ import { ROOT, serviceKey } from './env';
 import { PHOTO_SOURCES } from './photos/index';
 import { attachPhotos, keepPreviousPhotos, type PhotoEntry } from './photos/match';
 import { buildReport, type BrandResult, type PhotoStatus } from './report';
+import { keepCheckedDates } from './sites/common';
+import { SITE_SOURCES } from './sites/index';
 import { fetchCuProducts } from './sources/cu';
 import { MFDS_BRANDS, fetchBrand } from './sources/mfds';
 import { PRODUCTS_DIR, diffProducts, looksBroken, readProducts, serializeProducts, writeProducts } from './store';
 
 interface Job {
   brand: string;
-  collect: () => Promise<Product[]>;
+  /** Products from the source. Gets last run's products to carry over unchanged dates. */
+  collect: (before: Product[]) => Promise<Product[]>;
   /** Photos from the brand's own site, matched to products by name. */
   photos?: () => Promise<PhotoEntry[]>;
 }
 
 function jobs(key: string): Job[] {
   return [
-    ...MFDS_BRANDS.map(({ maker, brand }) => ({
-      brand,
-      collect: () => fetchBrand(key, maker, brand),
-      ...(PHOTO_SOURCES[brand] ? { photos: PHOTO_SOURCES[brand] } : {}),
-    })),
+    ...MFDS_BRANDS.map(({ maker, brand }): Job => {
+      const site = SITE_SOURCES[brand];
+      // The brand's own menu, when it lists nutrition; otherwise the public DB plus photos.
+      if (site) return { brand, collect: async (before) => keepCheckedDates(await site(), before) };
+      return {
+        brand,
+        collect: () => fetchBrand(key, maker, brand),
+        ...(PHOTO_SOURCES[brand] ? { photos: PHOTO_SOURCES[brand] } : {}),
+      };
+    }),
     { brand: 'cu', collect: () => fetchCuProducts(key) },
   ];
 }
@@ -67,7 +75,7 @@ async function runJob(job: Job): Promise<BrandResult> {
   let after: Product[];
   let photos: PhotoStatus;
   try {
-    ({ products: collected, photos } = await addPhotos(job, await job.collect(), before));
+    ({ products: collected, photos } = await addPhotos(job, await job.collect(before), before));
     after = ProductFileSchema.parse(onMenu(job, collected));
   } catch (error) {
     return { brand, status: 'failed', reason: message(error), total: before.length, issues: [] };
