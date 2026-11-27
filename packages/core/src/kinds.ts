@@ -18,6 +18,7 @@ export const KINDS = [
   { id: 'drink', name: '기타 음료', group: '음료' },
   { id: 'yogurt', name: '요거트', group: '유제품' },
   { id: 'milk', name: '우유·두유', group: '유제품' },
+  { id: 'cheese', name: '치즈', group: '유제품' },
   { id: 'dosirak', name: '도시락', group: '식사' },
   { id: 'gimbap', name: '김밥·주먹밥', group: '식사' },
   { id: 'sandwich', name: '샌드위치·토스트', group: '식사' },
@@ -42,7 +43,7 @@ const kindById = new Map<string, (typeof KINDS)[number]>(KINDS.map((k) => [k.id,
 export const getKind = (id: KindId) => kindById.get(id)!;
 
 const PROTEIN_WORDS = /프로틴|단백질|protein/i;
-const YOGURT = /요거트|요구르트|그릭|요플레|비요뜨|액티비아|불가리스|야쿠르트/;
+const YOGURT = /요거트|요구르트|그릭|요플레|비요뜨|액티비아|불가리스|야쿠르트|발효유/;
 const NOT_YOGURT = /젤리|찹쌀떡|프레첼|볼|쿠키|케이크|마카롱|아이스크림|젤라또|파인트|콘$|스무디|프라페|블렌디드|에이드|플랫치노|할리치노|쉐이크|셰이크/;
 const BLENDED = /스무디|프라페|프라푸치노|블렌디드|쉐이크|셰이크|빽스치노|할리치노|플랫치노|슬러시|쿨러/;
 const COFFEE = /아메리카노|커피|콜드\s?브루|에스프레소|카푸치노|마[끼키]아또|마끼야또|모카|플랫\s?화이트|아인슈페너|돌체|코르타도|아포가토|브루드|에어로카노|룽고|리스트레또/;
@@ -111,10 +112,11 @@ export function kindOf(product: Pick<Product, 'name' | 'category' | 'stores' | '
 
   // 간식
   if (CHICKEN_BREAST.test(name)) return 'chicken-breast';
-  if (EGG.test(name) && !BAKERY.test(name)) return 'egg';
+  if ((EGG.test(name) || /달걀|메추리알/.test(type)) && !BAKERY.test(name)) return 'egg';
   if (PROTEIN_BAR.test(name) || (/바$/.test(name) && protein >= 8)) return 'protein-bar';
   if (YOGURT.test(both) && !NOT_YOGURT.test(name)) return 'yogurt';
   if (MILK.test(type)) return 'milk';
+  if ((/치즈/.test(type) || /스트링\s?치즈|슬라이스\s?치즈|치즈\s?큐브/.test(name)) && !BAKERY.test(name)) return 'cheese';
   if (ICE_CREAM.test(both)) return 'ice-cream';
   if (storeType === 'burger') return 'side';
   if (SANDWICH.test(name) && !BAKERY.test(name)) return 'sandwich';

@@ -50,3 +50,15 @@ describe('kindOf', () => {
     expect(kindOf(snack('딸기요거트 마카롱', ['mega']))).toBe('bakery');
   });
 });
+
+describe('kindOf for convenience-store goods', () => {
+  const goods = (name: string, category: '음료' | '간식', foodType: string) => makeProduct({ name, category, stores: ['cu'], foodType });
+
+  it('uses the DB food type for yogurt, milk, eggs, and cheese', () => {
+    expect(kindOf(goods('유자그릭', '간식', '농후발효유'))).toBe('yogurt');
+    expect(kindOf(goods('바이오드링킹블루', '음료', '발효유'))).toBe('yogurt');
+    expect(kindOf(goods('990바나나우유', '음료', '가공우유'))).toBe('milk');
+    expect(kindOf(goods('맥반석란2입', '간식', '달걀/메추리알'))).toBe('egg');
+    expect(kindOf(goods('스모크스트링치즈', '간식', '치즈'))).toBe('cheese');
+  });
+});
