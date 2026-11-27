@@ -44,3 +44,12 @@ describe('findDuplicateIds', () => {
     expect(findDuplicateIds([a, b])).toEqual([]);
   });
 });
+
+describe('nutrient-over-energy', () => {
+  it('flags protein or sugar with more energy than the whole item', () => {
+    const macaron = makeProduct({ nutrition: { kcal: 235, protein: 60, sugar: 18, carbs: null, fat: null } });
+    expect(checkProduct(macaron).map((i) => i.code)).toContain('nutrient-over-energy');
+    const latte = makeProduct({ nutrition: { kcal: 180, protein: 10, sugar: 17, carbs: null, fat: null } });
+    expect(checkProduct(latte).map((i) => i.code)).not.toContain('nutrient-over-energy');
+  });
+});

@@ -5,7 +5,7 @@ import type { Product } from './product';
 
 export interface Issue {
   productId: string;
-  code: 'energy-mismatch' | 'sugar-over-carbs' | 'satfat-over-fat' | 'macros-over-weight' | 'sodium-too-high';
+  code: 'energy-mismatch' | 'sugar-over-carbs' | 'satfat-over-fat' | 'macros-over-weight' | 'nutrient-over-energy' | 'sodium-too-high';
   message: string;
 }
 
@@ -23,6 +23,13 @@ export function checkProduct(product: Product): Issue[] {
     const tolerance = Math.max(30, n.kcal * 0.2);
     if (Math.abs(n.kcal - estimate) > tolerance) {
       add('energy-mismatch', `열량 ${n.kcal}kcal, 탄단지로 계산하면 ${Math.round(estimate)}kcal`);
+    }
+  }
+  // Protein or sugar alone cannot hold more energy (4 kcal/g) than the whole item.
+  for (const [key, label] of [['protein', '단백질'], ['sugar', '당류']] as const) {
+    const grams = n[key];
+    if (n.kcal !== null && grams !== null && grams * 4 > n.kcal + 4) {
+      add('nutrient-over-energy', `${label} ${grams}g(${Math.round(grams * 4)}kcal)이 전체 열량 ${n.kcal}kcal보다 큼`);
     }
   }
   if (n.sugar !== null && n.carbs !== null && n.sugar > n.carbs + 0.5) {
