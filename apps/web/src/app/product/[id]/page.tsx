@@ -9,6 +9,9 @@ import { catalog } from '@/lib/data';
 import type { SearchParams } from '@/lib/selection';
 import { NUTRIENT_ROWS, SOURCE_LABELS, bestReason, brandName, conversionNote, worstReason } from '@/lib/view';
 
+/** 식약처 권고: 성인 하루 카페인 최대 섭취량. */
+const CAFFEINE_DAILY_MAX = 400;
+
 type Props = { params: Promise<{ id: string }>; searchParams: Promise<SearchParams> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -122,9 +125,17 @@ export default async function ProductPage({ params, searchParams }: Props) {
                     </tr>
                   );
                 })}
+                {product.caffeine !== undefined && (
+                  <tr>
+                    <th scope="row">카페인</th>
+                    <td>{`${formatNumber(product.caffeine)} mg`}</td>
+                    <td>{`${Math.round((product.caffeine / CAFFEINE_DAILY_MAX) * 100)}%`}</td>
+                  </tr>
+                )}
               </tbody>
             </table>
             <p className="meta">1일 영양성분 기준치는 2,000kcal 기준이며 개인에 따라 다를 수 있습니다.</p>
+            {product.caffeine !== undefined && <p className="meta">카페인은 성인 하루 최대 섭취 권고량 400mg 대비 비율이에요.</p>}
             {missing.length > 0 && <p className="meta">{missing.join(', ')}은(는) 원자료에서 제공하지 않아요.</p>}
           </section>
 

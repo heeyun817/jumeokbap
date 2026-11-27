@@ -32,6 +32,9 @@ export function ProductCard({ ranked, goal, tied, showRank, endorsements }: Prop
           {product.variant && <span>{product.variant} </span>}
           {servingText(product.serving)}
         </small>
+        {product.category === '음료' && product.caffeine !== undefined && (
+          <small className="caffeine">카페인 {product.caffeine === 0 ? '없음' : `${Math.round(product.caffeine)}mg`}</small>
+        )}
         <div className="card-foot">
           <span>{nutrientText(product, GOAL_METRIC[goal])}</span>
           {result.scored ? <b>{result.score}<span className="unit">점</span></b> : <span>산정 전</span>}
