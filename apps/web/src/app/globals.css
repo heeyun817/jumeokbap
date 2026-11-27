@@ -185,3 +185,66 @@ footer{margin-top:52px;border-top:1px solid var(--line);padding-top:14px}
 .kind-tile small{padding:0 14px;color:var(--muted)}
 @media(max-width:760px){.kind-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 .product-copy .caffeine{display:block;font-size:12px;color:var(--muted)}
+
+/* 매장 탐색: 상품 사진이 매장 종류의 표지 역할을 한다. */
+main{max-width:1376px;margin-inline:auto}
+header{border-bottom:1px solid var(--line);min-height:80px}
+header nav{gap:clamp(12px,2vw,32px)}
+header nav a{font-weight:550;color:var(--muted)}
+header nav a[aria-current]{color:var(--ink)}
+.store-shelf{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;border:0;padding:0;overflow:visible}
+.store-shelf a{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;min-height:132px;padding:16px 18px;border:0;border-radius:16px;background:var(--surface);font-weight:650;overflow:hidden}
+.store-shelf a[aria-current]::after{content:"";position:absolute;bottom:0;left:18px;right:18px;height:3px;background:var(--signature)}
+.store-cover{position:absolute;inset:0 0 8px 24%;z-index:-1;display:grid;place-items:center;mix-blend-mode:multiply}
+.store-cover img{width:100%;height:100%;object-fit:contain}
+.store-cover .photo-missing{display:none}
+.catalog-count{margin:auto 0;font-size:clamp(24px,2.5vw,40px);font-weight:750;letter-spacing:-.05em;line-height:1}
+.catalog-count small{margin-left:4px;font-size:12px;letter-spacing:0}
+.brand-list{margin:20px 0 12px}
+.workspace{margin-top:26px}
+.filters{background:var(--surface);border-radius:var(--card-radius);padding:16px 20px;gap:12px 24px;margin-bottom:32px}
+.filters .choices+.choices{border-left:1px solid var(--line);padding-left:24px}
+.results-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.results-heading h2,.kind-group h2{font:400 clamp(24px,2.4vw,34px)/1.2 var(--display)}
+.results-heading small{display:block;margin-top:4px}
+.results-heading .primary{width:auto;flex:none}
+.product,.kind-tile{background:var(--paper);border:1px solid #E3E5EB}
+.picture:not([data-brand="starbucks"]) .product-photo{mix-blend-mode:multiply}
+.product-copy{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:16px}
+.product h3{font-weight:650;line-height:1.38;margin:3px 0 6px}
+.card-foot{align-self:stretch;margin-top:auto;padding-top:12px;justify-content:space-between}
+.product-list:not(:has(.picture .product-photo)) .card-foot{padding:0}
+.product-list:not(:has(.picture .product-photo)) .product-copy{align-items:stretch}
+.kind-tile .picture{margin-bottom:3px}
+.kind-group{margin-top:36px}
+.store-tabs + .choices{margin-top:16px}
+.band-stage{order:-1;margin-top:0}
+.band-copy h1{font-size:clamp(29px,2.8vw,42px)}
+.band-stage:has(.photo-missing){order:0}
+.scorebox .between{border-bottom:1px solid var(--line);margin-bottom:16px}
+footer{padding-block:20px;font-size:12px}
+@media(max-width:960px){
+  .filters .choices+.choices{border-left:0;padding-left:0}
+}
+@media(max-width:760px){
+  header{min-height:62px}
+  header nav{gap:10px}
+  .store-shelf{gap:4px}
+  .store-shelf a{align-items:center;min-height:92px;padding:4px 1px 8px;border-radius:12px;font-size:14px}
+  .store-cover{inset:3px 0 25px}
+  .store-shelf a[aria-current]::after{left:10px;right:10px}
+  .catalog-count{font-size:19px}
+  .catalog-count small{display:block;font-size:10px;text-align:center;margin:3px 0 0}
+  .brand-list{display:flex;flex-wrap:nowrap;overflow-x:auto;align-items:flex-start;gap:12px;max-width:100%;padding:5px 3px;margin:12px 0}
+  .brand-list a{flex:0 0 auto;min-width:56px;white-space:nowrap;font-size:12px}
+  .brand-list i{width:46px;height:46px}
+  .workspace{margin-top:16px}
+  .filters{padding:10px 12px;margin-bottom:22px;gap:4px;min-width:0;grid-template-columns:minmax(0,1fr)}
+  .filters .choices{flex-wrap:nowrap;overflow-x:auto;padding:4px;gap:5px}
+  .filters .choices a{flex:none;padding-inline:12px}
+  .filters .choices+.choices{border-top:1px solid var(--line);padding:8px 4px 4px}
+  .results-heading .primary{font-size:13px;padding-inline:14px}
+  .product-copy{padding:12px}
+  .card-foot{row-gap:4px}
+  .band-stage{max-width:100%}
+}
