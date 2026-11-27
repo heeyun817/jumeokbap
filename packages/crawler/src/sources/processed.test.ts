@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ProcessedFoodIndex, coverage, makerMatches, matchProcessedFood, missingLetters, otherBrand, parseStoreName, type ProcessedFood } from './processed';
+import { ProcessedFoodIndex, coverage, makerMatches, matchProcessedFood, missingLetters, otherBrand, parseStoreName, plausibleServing, servingOf, type ProcessedFood } from './processed';
 
 const food = (name: string, maker: string, extra: Partial<ProcessedFood> = {}): ProcessedFood => ({
   FOOD_CD: `P-${name}`,
@@ -68,5 +68,27 @@ describe('letters and brands that rule out a match', () => {
     expect(otherBrand('매일', '빙그레 프로틴 스트링치즈')).toBe(true);
     expect(otherBrand('매일', '매일 바이오 드링킹요거트')).toBe(false);
     expect(otherBrand(null, '빙그레 바나나맛우유')).toBe(false);
+  });
+});
+
+describe('serving and plausibility', () => {
+  const row = (extra: Partial<ProcessedFood>) => food('x', 'y', extra);
+
+  it('counts a big box of cookies by its label serving, a drink by its bottle', () => {
+    expect(servingOf({ amount: 194, unit: 'g' }, row({ NUTRI_AMOUNT_SERVING: '30g', Z10500: '194.000g' }))).toEqual({ amount: 30, unit: 'g', label: '1회 제공량' });
+    expect(servingOf({ amount: 190, unit: 'mL' }, row({ NUTRI_AMOUNT_SERVING: '100ml', Z10500: '190.000mL' }))).toEqual({ amount: 190, unit: 'mL', label: '1개' });
+  });
+
+  it('uses the label serving when the store name has no size, and skips a big DB total', () => {
+    expect(servingOf(undefined, row({ NUTRI_AMOUNT_SERVING: '40g', Z10500: '210.000g' }))).toEqual({ amount: 40, unit: 'g', label: '1회 제공량' });
+    expect(servingOf(undefined, row({ NUTRI_AMOUNT_SERVING: null, Z10500: '900.000g' }))).toBeNull();
+  });
+
+  it('rejects packs that are not one serving or values from a wrong match', () => {
+    const n = (kcal: number, protein = 1, sugar = 1) => ({ kcal, protein, sugar, sodium: 0, satFat: 0, carbs: null, fat: null, transFat: null, cholesterol: null });
+    expect(plausibleServing(n(4500), { amount: 1000, unit: 'mL' })).toBe(false);
+    expect(plausibleServing(n(1395), { amount: 355, unit: 'mL' })).toBe(false);
+    expect(plausibleServing(n(235, 60), { amount: 50, unit: 'g' })).toBe(false);
+    expect(plausibleServing(n(130, 27), { amount: 250, unit: 'mL' })).toBe(true);
   });
 });

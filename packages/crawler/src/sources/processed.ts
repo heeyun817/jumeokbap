@@ -25,6 +25,8 @@ export interface ProcessedFood {
   FOOD_CAT1_NM: string | null;
   FOOD_REF_NM: string | null;
   SERVING_SIZE: string | null;
+  /** 1회 제공량 on the label, such as 30g. */
+  NUTRI_AMOUNT_SERVING?: string | null;
   Z10500: string | null;
   ITEM_REPORT_NO: string | null;
   UPDATE_DATE: string | null;
@@ -195,13 +197,46 @@ export function otherBrand(storeMaker: string | null, dbName: string): boolean {
 export type StoreSection = 'meal' | 'hot-food' | 'snack' | 'ice-cream' | 'food' | 'drink';
 
 /** Groceries that make a meal (instant rice, cup noodles, porridge, soup). */
-const MEAL_FOOD = /도시락|햇반|즉석밥|컵밥|컵반|덮밥|비빔밥|볶음밥|죽$|국$|탕$|찌개|라면|면$|우동|짜장|짬뽕|파스타|스파게티|만두|샌드위치|버거|김밥|주먹밥/;
+const MEAL_FOOD = /도시락|피자|햇반|즉석밥|컵밥|컵반|덮밥|비빔밥|볶음밥|죽$|국$|탕$|찌개|라면|면$|우동|짜장|짬뽕|파스타|스파게티|만두|샌드위치|버거|김밥|주먹밥/;
 
 export function categoryOf(section: StoreSection, name: string, food: ProcessedFood): Category {
   if (section === 'drink') return '음료';
   if (section === 'meal') return '식사';
   if (/음료|커피|차류|우유|발효유|두유/.test(`${food.FOOD_CAT1_NM ?? ''} ${food.FOOD_REF_NM ?? ''}`) && section === 'food') return '음료';
   return MEAL_FOOD.test(name) ? '식사' : '간식';
+}
+
+/**
+ * Food groups eaten as bought. Cooking ingredients (식용유, 설탕, 장류, 양념, 잼), side
+ * dishes, and alcohol are sold at convenience stores too but make no sense ranked per pack.
+ */
+const EATEN_AS_IS = new Set([
+  '과자류·빵류 또는 떡류',
+  '음료류',
+  '즉석식품류',
+  '빙과류',
+  '식육가공품 및 포장육',
+  '수산가공식품류',
+  '면류',
+  '유가공품류',
+  '농산가공식품류',
+  '코코아가공품류 또는 초콜릿류',
+  '두부류 또는 묵류',
+  '알가공품류',
+  '특수영양식품',
+]);
+
+/**
+ * Drops packs that are not one serving or values that point to a wrong match: over 1,500
+ * kcal (a 1L bottle of oil), drinks denser than 1.5 kcal/mL (a can matched to a powder),
+ * or protein or sugar alone holding more energy than the whole pack.
+ */
+export function plausibleServing(n: Nutrition, size: { amount: number; unit?: 'g' | 'mL' }): boolean {
+  const kcal = n.kcal;
+  if (kcal === null || kcal > 1500) return false;
+  if (size.unit === 'mL' && kcal / size.amount > 1.5) return false;
+  const tooMuch = (g: number | null) => g !== null && g * 4 > kcal + 4;
+  return !tooMuch(n.protein) && !tooMuch(n.sugar);
 }
 
 export interface StoreProduct {
@@ -216,21 +251,39 @@ export interface StoreProduct {
 }
 
 /**
- * Turns a matched DB row into a product. The DB gives values per 100g or 100mL; the pack
- * size comes from the store name when it has one, else from the DB's total weight.
+ * The amount one serving is counted for. A pack the store names a size for is one serving
+ * ("바이오드링킹블루190ml"), unless it is food by weight holding more than two label
+ * servings (a 194g box of cookies counts as its 30g 1회 제공량). Without a size in the
+ * store name the DB's total is often a box of several, so the label serving is used.
  */
+export function servingOf(storeSize: StoreName['size'], food: ProcessedFood): { amount: number; unit?: 'g' | 'mL'; label: string } | null {
+  const perServing = parseQuantity(food.NUTRI_AMOUNT_SERVING);
+  const total = parseQuantity(food.Z10500);
+  const labelServing = perServing && (!total || perServing.amount <= total.amount) ? perServing : null;
+  if (storeSize) {
+    if (storeSize.unit === 'g' && labelServing?.unit === 'g' && storeSize.amount > labelServing.amount * 2) return { ...labelServing, label: '1회 제공량' };
+    return { ...storeSize, label: '1개' };
+  }
+  if (labelServing) return { ...labelServing, label: '1회 제공량' };
+  // Only the DB total: over 500 it is a multipack or a box, not one serving.
+  return total && total.amount <= 500 ? { ...total, label: '1개' } : null;
+}
+
+/** Turns a matched DB row into a product. The DB gives values per 100g or 100mL. */
 export function processedProduct(item: StoreProduct, food: ProcessedFood): Product | null {
   const store = parseStoreName(item.rawName);
-  const total = parseQuantity(food.Z10500);
-  const size = store.size ?? total;
-  if (!size) return null;
+  const size = servingOf(store.size, food);
+  if (!size || !EATEN_AS_IS.has(food.FOOD_CAT1_NM ?? '')) return null;
   const nutrition = {} as Nutrition;
   for (const [key, field] of Object.entries(NUTRIENT_FIELDS) as [NutrientKey, string][]) {
     nutrition[key] = roundNutrient(key, per100ToServing(parseAmount(food[field as `AMT_NUM${number}`]), size.amount));
   }
+  if (!plausibleServing(nutrition, size)) return null;
   // Dairy sold by weight (그릭요거트 100g, 스트링치즈) is eaten, not drunk; by volume it is a drink.
   const dairy = /우유|발효유|두유|치즈/.test(food.FOOD_REF_NM ?? '');
   const category = dairy && item.section !== 'meal' ? (size.unit === 'mL' ? '음료' : '간식') : categoryOf(item.section, store.name, food);
+  // A meal under 100 kcal ("국대급시너지도시락" at 7 kcal) is a wrong match.
+  if (category === '식사' && (nutrition.kcal ?? 0) < 100) return null;
   return {
     // By barcode, so the same product sold at several stores becomes one product.
     id: item.barcode ? `bc-${item.barcode}` : productId(item.brand, store.name),
@@ -239,7 +292,7 @@ export function processedProduct(item: StoreProduct, food: ProcessedFood): Produ
     stores: [item.brand],
     ...(food.MAKER_NM ? { maker: food.MAKER_NM } : {}),
     ...(food.FOOD_REF_NM ? { foodType: food.FOOD_REF_NM } : {}),
-    serving: { label: '1개', amount: size.amount, unit: size.unit },
+    serving: { label: size.label, amount: size.amount, unit: size.unit },
     nutrition,
     ...(item.price ? { price: item.price } : {}),
     ...(item.image ? { image: item.image } : {}),
