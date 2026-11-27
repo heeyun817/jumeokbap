@@ -1,7 +1,7 @@
 // Kinds of product, for browsing across stores ("프로틴 음료만 모아보기").
-// A kind comes from the product's name, its 식사·간식·음료 category, the food type the
-// source gives (발효유, 액상커피), the store type, and for protein products its nutrition.
-// Rules run in order and the first match wins, so specific kinds come before broad ones.
+// A kind comes first from the food type the source gives (발효유, 비스킷/쿠키/크래커), then
+// from the name for products without one (cafe menus). A few names that say more than the
+// type (닭가슴살, 단백질바, 프로틴 음료) come before both.
 
 import type { Product } from './product';
 import { getBrand } from './taxonomy';
@@ -30,10 +30,11 @@ export const KINDS = [
   { id: 'egg', name: '달걀', group: '단백질 간식' },
   { id: 'protein-bar', name: '단백질바', group: '단백질 간식' },
   { id: 'sausage', name: '핫바·소시지', group: '단백질 간식' },
+  { id: 'jerky', name: '육포·건어물', group: '단백질 간식' },
   { id: 'side', name: '치킨·사이드', group: '간식' },
   { id: 'bakery', name: '빵·케이크', group: '간식' },
   { id: 'ice-cream', name: '아이스크림', group: '간식' },
-  { id: 'snack', name: '과자', group: '간식' },
+  { id: 'snack', name: '과자·쿠키', group: '간식' },
   { id: 'dessert', name: '기타 간식', group: '간식' },
 ] as const satisfies readonly { id: string; name: string; group: KindGroup }[];
 
@@ -69,68 +70,111 @@ const SIDE = /치킨|너겟|윙|텐더|포테이토|감자튀김|후라이|프�
 const ICE_CREAM = /아이스크림|소프트콘|소프트$|선데|빙수|두초빙|망코빙|젤라또|파인트|아이스바|빙과|하겐다즈|붕어싸만코|(?<!팝)콘$/;
 /** Drinks that are really a bowl of shaved ice, not a drink with ice cream in it. */
 const ICE_DESSERT = /빙수|두초빙|망코빙|젤라또$/;
-/** Packaged snacks sold at cafes and stores. */
-const SNACK_WORDS = /초콜릿|그래놀라|칩$|칩\s|전병|정과|캔디|젤리|견과|아몬드|넛츠|러스크|크런치|팝콘|양갱|강정/;
+/** Packaged snacks and cookies sold at cafes and stores. */
+const SNACK_WORDS = /쿠키|비스킷|크래커|초콜릿|그래놀라|칩$|칩\s|전병|정과|캔디|젤리|견과|아몬드|넛츠|러스크|크런치|팝콘|양갱|강정/;
 /** Burger-store meals that are chicken, not burgers. */
 const CHICKEN = /통다리|순살|윙|텐더|너겟|휠레|치킨$|조각|팩$/;
-const BAKERY = /케이크|케익|빵|베이글|스콘|머핀|크루아상|크로와상|도넛|도너츠|와플|크로플|롤$|타르트|마카롱|쿠키|브레드|카스텔라|휘낭시에|피낭시에|마들렌|(?<!스)파이|브라우니|티라미[수스]|바움쿠헨|설기|떡|호떡|프레첼|보스톡|데니쉬|소보로/;
-const SNACK_TYPES = /과자|캔디|사탕|초콜릿|껌|스낵|비스킷|쿠키|크래커|젤리|견과|팝콘|강냉이|시리얼|웨이퍼/;
+const BAKERY = /케이크|케익|빵|베이글|스콘|머핀|크루아상|크로와상|도넛|도너츠|와플|크로플|롤$|타르트|마카롱|브레드|카스텔라|휘낭시에|피낭시에|마들렌|(?<!스)파이|브라우니|티라미[수스]|바움쿠헨|설기|떡|호떡|프레첼|보스톡|데니쉬|소보로/;
 
-/** The kind a product belongs to. */
+/**
+ * Food types (from the nutrition DB, store prefixes, or brand menus) and the kind each one is.
+ * A food type is the most reliable signal there is, so it decides before any name rule:
+ * every 비스킷/쿠키/크래커 is a snack whether or not "쿠키" is in its name.
+ */
+const KIND_BY_TYPE: readonly [RegExp, KindId][] = [
+  [/농후발효유|^발효유$/, 'yogurt'],
+  [/^우유$|가공우유|가공유|^두유/, 'milk'],
+  [/치즈/, 'cheese'],
+  [/달걀|메추리알/, 'egg'],
+  [/커피|원두/, 'coffee'],
+  [/액상차|고형차|침출차/, 'tea'],
+  [/과·채|탄산음료|농축음료|음료베이스/, 'juice'],
+  [/아이스크림|아이스밀크|빙과|샤베트/, 'ice-cream'],
+  [/비스킷|쿠키|크래커|과자|웨이퍼|강냉이|팝콘|사탕|캐러멜|젤리|초콜릿|껌|^김$|견과|시리얼/, 'snack'],
+  [/케이크|빵|도넛|페이스트리|파이|타르트|마카롱|다쿠아즈|카스텔라|휘낭시에|피낭시에|마들렌|스콘|머핀|베이글|바게트|치아바타|생지|떡/, 'bakery'],
+  [/소시지|햄$|어묵|어육/, 'sausage'],
+  [/육포|건어포|건어물/, 'jerky'],
+  [/양념육|식육간편조리|기타 식육가공품/, 'side'],
+  [/도시락/, 'dosirak'],
+  [/김밥|주먹밥/, 'gimbap'],
+  [/햄버거/, 'burger'],
+  [/샌드위치|핫도그/, 'sandwich'],
+  [/샐러드/, 'salad'],
+  [/면$|라면|국수|우동|파스타/, 'noodle'],
+  [/피자|만두|밥류|죽$/, 'meal'],
+];
+
+const MEAL_KINDS: ReadonlySet<KindId> = new Set(['dosirak', 'gimbap', 'sandwich', 'burger', 'salad', 'noodle', 'meal']);
+
+/** The kind a product belongs to: a meal type, a few names that say it best, the food type, then the name. */
 export function kindOf(product: Pick<Product, 'name' | 'category' | 'stores' | 'nutrition' | 'foodType'>): KindId {
   const name = product.name;
   const type = product.foodType ?? '';
-  const both = `${name} ${type}`;
-  const storeType = getBrand(product.stores[0]!).storeType;
   const protein = product.nutrition.protein ?? 0;
+  const kcal = product.nutrition.kcal ?? 0;
 
+  const byType = KIND_BY_TYPE.find(([pattern]) => pattern.test(type))?.[1];
+  // A meal type wins over any name: "닭가슴살샐러드랩" is a salad, "닭가슴살만두" a meal.
+  if (byType && MEAL_KINDS.has(byType)) return byType;
+
+  // Names that say more than the food type: a protein shake is a "액상음료" in the DB.
   if (product.category === '음료') {
     // Big milk lattes reach 15g of protein too; a protein drink gets a third of its energy from protein.
-    const kcal = product.nutrition.kcal ?? 0;
     if (PROTEIN_WORDS.test(name) || (protein >= 10 && protein * 4 >= kcal * 0.33)) return 'protein-drink';
-    if (ICE_DESSERT.test(name)) return 'ice-cream';
-    if (BLENDED.test(name)) return 'blended';
-    if (YOGURT.test(both) && !NOT_YOGURT.test(name)) return 'yogurt';
-    if (COFFEE.test(both) || (/라떼/.test(name) && !NON_COFFEE_LATTE.test(name))) return 'coffee';
-    if (TEA.test(both) || /라떼/.test(name)) return 'tea';
-    if (JUICE.test(both) || /과채|음료베이스|탄산음료/.test(type)) return 'juice';
-    if (MILK.test(both) || /우유|가공유|두유/.test(type)) return 'milk';
-    return 'drink';
+  } else {
+    if (CHICKEN_BREAST.test(name)) return 'chicken-breast';
+    if (PROTEIN_BAR.test(name)) return 'protein-bar';
   }
+  if (byType) return byType;
 
-  if (product.category === '식사') {
-    if (storeType === 'burger') {
-      if (/버거|와퍼|맥모닝/.test(name)) return 'burger';
-      if (/랩$|랩\s/.test(name)) return 'sandwich';
-      return CHICKEN.test(name) ? 'side' : 'burger';
-    }
-    if (DOSIRAK.test(both)) return 'dosirak';
-    if (GIMBAP.test(both)) return 'gimbap';
-    if (/버거|와퍼/.test(name)) return 'burger';
-    if (SALAD.test(both)) return 'salad';
-    if (SANDWICH.test(both)) return 'sandwich';
-    if (NOODLE.test(both)) return 'noodle';
-    return 'meal';
+  if (product.category === '음료') return drinkByName(name);
+  if (product.category === '식사') return mealByName(product);
+  return snackByName(product);
+}
+
+function drinkByName(name: string): KindId {
+  if (ICE_DESSERT.test(name)) return 'ice-cream';
+  if (BLENDED.test(name)) return 'blended';
+  if (YOGURT.test(name) && !NOT_YOGURT.test(name)) return 'yogurt';
+  if (COFFEE.test(name) || (/라떼/.test(name) && !NON_COFFEE_LATTE.test(name))) return 'coffee';
+  if (TEA.test(name) || /라떼/.test(name)) return 'tea';
+  if (JUICE.test(name)) return 'juice';
+  if (MILK.test(name)) return 'milk';
+  return 'drink';
+}
+
+function mealByName(product: Pick<Product, 'name' | 'stores'>): KindId {
+  const { name } = product;
+  if (getBrand(product.stores[0]!).storeType === 'burger') {
+    if (/버거|와퍼|맥모닝/.test(name)) return 'burger';
+    if (/랩$|랩\s/.test(name)) return 'sandwich';
+    return CHICKEN.test(name) ? 'side' : 'burger';
   }
+  if (DOSIRAK.test(name)) return 'dosirak';
+  if (GIMBAP.test(name)) return 'gimbap';
+  if (/버거|와퍼/.test(name)) return 'burger';
+  if (SALAD.test(name)) return 'salad';
+  if (SANDWICH.test(name)) return 'sandwich';
+  if (NOODLE.test(name)) return 'noodle';
+  return 'meal';
+}
 
-  // 간식
-  const snackType = SNACK_TYPES.test(type);
-  if (CHICKEN_BREAST.test(name)) return 'chicken-breast';
-  if (SAUSAGE.test(name) || /소시지|햄$/.test(type)) return 'sausage';
-  if ((EGG.test(name) || /달걀|메추리알/.test(type)) && !BAKERY.test(name) && !snackType) return 'egg';
-  // "소바", "밥바" end in 바 but are not bars.
-  // A high-protein "…바" counts only when it is a bar snack, not a crab stick or squid bar.
-  if (PROTEIN_BAR.test(name) || (/(?<!소|밥)바$/.test(name) && protein >= 8 && (!type || /과자|시리얼|초콜릿|당류/.test(type)))) return 'protein-bar';
-  // At stores the DB food type says whether it is yogurt; "요거트향 캔디" is a candy.
-  if (/발효유/.test(type) || (YOGURT.test(name) && !NOT_YOGURT.test(name) && (storeType !== 'convenience' || /유가공|치즈|우유/.test(type)))) return 'yogurt';
-  if (/빙과|아이스크림|아이스밀크|샤베트/.test(type) || (storeType === 'burger' && /토네이도/.test(name))) return 'ice-cream';
-  if (/^(우유|가공우유|가공유|두유)/.test(type)) return 'milk';
-  if ((/치즈/.test(type) || /스트링\s?치즈|슬라이스\s?치즈|치즈\s?큐브/.test(name)) && !BAKERY.test(name)) return 'cheese';
-  if (ICE_CREAM.test(name) && !snackType) return 'ice-cream';
-  if (storeType === 'burger') return 'side';
+/** Snacks without a food type: cafe desserts, burger sides, a few store items. */
+function snackByName(product: Pick<Product, 'name' | 'stores' | 'nutrition'>): KindId {
+  const { name } = product;
+  const storeType = getBrand(product.stores[0]!).storeType;
+  const protein = product.nutrition.protein ?? 0;
+  if (SAUSAGE.test(name)) return 'sausage';
+  if (EGG.test(name) && !BAKERY.test(name) && !SNACK_WORDS.test(name)) return 'egg';
+  // A high-protein "…바" is a protein bar; "소바", "밥바" end in 바 but are not bars.
+  if (/(?<!소|밥)바$/.test(name) && protein >= 8) return 'protein-bar';
+  if (YOGURT.test(name) && !NOT_YOGURT.test(name) && storeType !== 'convenience') return 'yogurt';
+  if (/스트링\s?치즈|슬라이스\s?치즈|치즈\s?큐브/.test(name)) return 'cheese';
+  if (storeType === 'burger') return /토네이도|아이스크림|소프트콘|선데/.test(name) ? 'ice-cream' : 'side';
+  if (ICE_CREAM.test(name)) return 'ice-cream';
   if (SANDWICH.test(name) && !BAKERY.test(name)) return 'sandwich';
-  if (SIDE.test(name) && !snackType) return 'side';
+  if (SIDE.test(name)) return 'side';
   if (BAKERY.test(name)) return 'bakery';
-  if (snackType || SNACK_WORDS.test(name)) return 'snack';
+  if (SNACK_WORDS.test(name)) return 'snack';
   return 'dessert';
 }

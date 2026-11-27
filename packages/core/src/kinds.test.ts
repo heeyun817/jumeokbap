@@ -83,3 +83,22 @@ describe('kindOf corner cases from store names', () => {
     expect(kindOf(goods('맥스봉청양후랑크바', '간식', '소시지'))).toBe('sausage');
   });
 });
+
+describe('kindOf puts the food type before names', () => {
+  const item = (name: string, foodType: string, category: '식사' | '간식' = '간식') => makeProduct({ name, category, stores: ['cu'], foodType });
+
+  it('keeps every cookie together whether or not its name says 쿠키', () => {
+    expect(kindOf(item('치즈쿠키N', '비스킷/쿠키/크래커'))).toBe('snack');
+    expect(kindOf(item('에이스', '비스킷/쿠키/크래커'))).toBe('snack');
+    expect(kindOf(item('리츠샌드치즈', '비스킷/쿠키/크래커'))).toBe('snack');
+    expect(kindOf(makeProduct({ name: '초코칩 쿠키', category: '간식', stores: ['compose'] }))).toBe('snack');
+  });
+
+  it('lets a meal type win over a 닭가슴살 name, and sorts jerky', () => {
+    expect(kindOf(item('그릴드닭가슴살샐러드랩', '샐러드', '식사'))).toBe('salad');
+    expect(kindOf(item('비비고닭가슴살만두', '만두'))).toBe('meal');
+    expect(kindOf(item('닭가슴살직화스테이크', '햄'))).toBe('chicken-breast');
+    expect(kindOf(item('한입우육포', '육포'))).toBe('jerky');
+    expect(kindOf(item('숏다리mix매운맛', '조미건어포'))).toBe('jerky');
+  });
+});
