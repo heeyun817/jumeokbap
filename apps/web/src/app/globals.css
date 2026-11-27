@@ -43,6 +43,8 @@ nav a[aria-current]{font-weight:700;text-decoration:underline;text-decoration-co
 .store-tabs{flex-wrap:nowrap;overflow-x:auto;gap:0 20px;border-bottom:1px solid var(--line);padding:4px}
 .store-tabs a{flex:none;justify-content:center;min-width:var(--target);padding:0 8px;border-bottom:3px solid transparent;font-size:17px}
 .store-tabs a[aria-current]{border-color:var(--signature);text-decoration:none}
+.menu-groups{width:100%;gap:8px}
+.menu-groups a{font-size:14px}
 .brand-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));max-width:860px;align-items:start;gap:12px 8px;margin:20px 0}
 .brand-list a{flex-direction:column;gap:6px;text-align:center;font-size:13px}
 .brand-list i{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;border:2px solid transparent;background:var(--surface);font:600 14px var(--sans)}
@@ -145,6 +147,8 @@ meter::-webkit-meter-optimum-value{background:var(--ink)}
 meter::-moz-meter-bar{background:var(--ink)}
 footer{margin-top:52px;border-top:1px solid var(--line);padding-top:14px}
 @media(max-width:760px){
+  .store-tabs{gap:0;justify-content:space-between;min-width:0}
+  .store-tabs a{padding-inline:6px}
   :root{--gutter:16px}
   .brand-list{grid-template-columns:repeat(4,minmax(0,1fr))}
   .product-copy{padding:10px 12px 14px}

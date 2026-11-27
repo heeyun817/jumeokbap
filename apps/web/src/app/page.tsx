@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { BRANDS,  GOALS, STORE_TYPES, brandsOfStoreType, type StoreType } from '@jumeokbap/core';
+import { BRANDS, GOALS, KINDS, KIND_GROUPS, STORE_TYPES, brandsOfStoreType, type StoreType } from '@jumeokbap/core';
 import { ProductGrid } from '@/components/ProductGrid';
 import { SiteHeader } from '@/components/SiteHeader';
 import { productCount } from '@/lib/data';
@@ -8,7 +8,7 @@ import { scopeLabel } from '@/lib/view';
 
 import { browse } from './_browse';
 
-const STORE_TABS: (StoreType | 'all')[] = ['all', 'cafe', 'convenience', 'burger'];
+const STORE_TABS: (StoreType | 'all')[] = ['all', 'cafe', 'convenience', 'burger', 'restaurant'];
 const PICKS = 8;
 
 export default async function Home({ searchParams }: { searchParams: Promise<SearchParams> }) {
@@ -16,6 +16,12 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
   const picks = ranked.filter((r) => r.rank !== null).slice(0, PICKS);
   const brands = selection.store === 'all' ? [] : brandsOfStoreType(selection.store);
   const goalName = GOALS.find((g) => g.id === selection.goal)!.name;
+  const groupMenus = (selection.store === 'convenience' || selection.store === 'restaurant') && options.length > 7;
+  const available = KINDS.filter((kind) => (options as readonly string[]).includes(kind.name));
+  const activeGroup = available.find((kind) => kind.name === menu)?.group;
+  const visibleOptions = groupMenus
+    ? activeGroup ? available.filter((kind) => kind.group === activeGroup).map((kind) => kind.name) : [menu]
+    : options;
 
   return (
     <>
@@ -61,8 +67,17 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
       <div className="workspace">
         <aside className="filters">
           <h2>탐색 조건</h2>
+          {groupMenus && (
+            <nav className="menu-groups store-tabs" aria-label="상품 종류 묶음">
+              {KIND_GROUPS.map((group) => {
+                const first = available.find((kind) => kind.group === group);
+                if (!first) return null;
+                return <Link key={group} href={`/${query({}, { menu: activeGroup === group ? menu : first.name })}`} aria-current={activeGroup === group ? 'true' : undefined}>{group}</Link>;
+              })}
+            </nav>
+          )}
           <div className="choices" role="group" aria-label="카테고리 선택">
-            {options.map((category) => (
+            {visibleOptions.map((category) => (
               <Link key={category} href={`/${selection.store === 'all' ? toQuery(selection, {}, { category }) : query({}, { menu: category })}`} aria-current={menu === category ? 'true' : undefined}>
                 {category}
               </Link>
