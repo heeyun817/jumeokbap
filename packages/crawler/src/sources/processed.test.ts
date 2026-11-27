@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ProcessedFoodIndex, coverage, makerMatches, matchProcessedFood, missingLetters, otherBrand, parseStoreName, plausibleServing, servingOf, type ProcessedFood } from './processed';
+import { ProcessedFoodIndex, categoryOf, coverage, makerMatches, matchProcessedFood, missingLetters, otherBrand, parseStoreName, plausibleServing, servingOf, type ProcessedFood } from './processed';
 
 const food = (name: string, maker: string, extra: Partial<ProcessedFood> = {}): ProcessedFood => ({
   FOOD_CD: `P-${name}`,
@@ -91,5 +91,18 @@ describe('serving and plausibility', () => {
     expect(plausibleServing(n(1395), { amount: 355, unit: 'mL' })).toBe(false);
     expect(plausibleServing(n(235, 60), { amount: 50, unit: 'g' })).toBe(false);
     expect(plausibleServing(n(130, 27), { amount: 250, unit: 'mL' })).toBe(true);
+  });
+});
+
+describe('categoryOf', () => {
+  const food = (type: string) => ({ FOOD_CAT1_NM: '과자류·빵류 또는 떡류', FOOD_REF_NM: type }) as ProcessedFood;
+  it('goes by the food type before meal words in the name', () => {
+    expect(categoryOf('snack', '프레첼믹스바질토마토피자맛', food('일반과자'))).toBe('간식');
+    expect(categoryOf('snack', '샌드위치크래커화이트', food('비스킷/쿠키/크래커'))).toBe('간식');
+    expect(categoryOf('food', '햇반라이스크림흰쌀밥', food('아이스크림'))).toBe('간식');
+  });
+  it('still calls instant meals a meal', () => {
+    expect(categoryOf('food', '비비고갈비탕', food('국/탕류'))).toBe('식사');
+    expect(categoryOf('food', '컵누들우동맛소컵', food('국수'))).toBe('식사');
   });
 });

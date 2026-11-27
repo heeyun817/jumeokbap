@@ -45,8 +45,11 @@ export const NUTRIENT_NAMES: Record<string, keyof Nutrition> = {
 // (?<!에)스프: "에스프레소" contains 스프.
 const MEAL_WORDS = /샌드위치|샌드$|샐러드|브리또|부리또|핫도그|크로크\s?무슈|토스트|파니니|치아바타|퀘사디아|수프|(?<!에)스프|주먹밥|김밥|도시락|리조또|파스타|피자|랩$|밀박스|밀 박스|라이스|덮밥/;
 
+/** Sweets named after a meal shape ("현무암 쿠키 샌드", "피자 마카롱") are still a snack. */
+const SNACK_WORDS = /쿠키|크래커|비스킷|마카롱|케이크|초콜릿|젤리|아이스크림/;
+
 export function foodCategory(name: string): Category {
-  return MEAL_WORDS.test(name) ? '식사' : '간식';
+  return MEAL_WORDS.test(name) && !SNACK_WORDS.test(name) ? '식사' : '간식';
 }
 
 /** A cup size like "591ml" or "12 oz" -> mL. */

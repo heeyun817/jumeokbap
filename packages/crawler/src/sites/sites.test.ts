@@ -32,6 +32,7 @@ describe('common helpers', () => {
     expect(foodCategory('바질 치킨 토마토 샌드위치')).toBe('식사');
     expect(foodCategory('매콤 로제 구운주먹밥')).toBe('식사');
     expect(foodCategory('클래식 스콘')).toBe('간식');
+    expect(foodCategory('제주 담은 현무암 쿠키 샌드')).toBe('간식');
   });
 
   it('keeps last run date while values stay the same', () => {

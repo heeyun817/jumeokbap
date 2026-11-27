@@ -199,10 +199,14 @@ export type StoreSection = 'meal' | 'hot-food' | 'snack' | 'ice-cream' | 'food' 
 /** Groceries that make a meal (instant rice, cup noodles, porridge, soup). */
 const MEAL_FOOD = /도시락|피자|햇반|즉석밥|컵밥|컵반|덮밥|비빔밥|볶음밥|죽$|국$|탕$|찌개|라면|면$|우동|짜장|짬뽕|파스타|스파게티|만두|샌드위치|버거|김밥|주먹밥/;
 
+/** Food types that are a snack whatever the name says ("프레첼 피자맛", "샌드위치크래커"). */
+const SNACK_TYPES = /과자|비스킷|쿠키|크래커|웨이퍼|강냉이|팝콘|시리얼|견과|사탕|캐러멜|젤리|초콜릿|껌|아이스크림|아이스밀크|빙과|샤베트|케이크|빵|도넛|파이/;
+
 export function categoryOf(section: StoreSection, name: string, food: ProcessedFood): Category {
   if (section === 'drink') return '음료';
   if (section === 'meal') return '식사';
   if (/음료|커피|차류|우유|발효유|두유/.test(`${food.FOOD_CAT1_NM ?? ''} ${food.FOOD_REF_NM ?? ''}`) && section === 'food') return '음료';
+  if (SNACK_TYPES.test(food.FOOD_REF_NM ?? '')) return '간식';
   return MEAL_FOOD.test(name) ? '식사' : '간식';
 }
 
@@ -227,7 +231,7 @@ const EATEN_AS_IS = new Set([
 ]);
 
 /** Seasonings filed under food groups that are otherwise eaten as is (멸치액젓 is 수산가공식품). */
-const COOKING_TYPES = /젓갈|액젓|소스|양념(?!육)|드레싱|시럽|분말|식용유|기름|잼|식초|조미료/;
+const COOKING_TYPES = /젓갈|액젓|소스|양념(?!육)|드레싱|시럽|분말|식용유|기름|잼|식초|조미료|당면/;
 
 /**
  * Drops packs that are not one serving or values that point to a wrong match: over 1,500
