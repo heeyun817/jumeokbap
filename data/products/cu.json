@@ -7,6 +7,7 @@
       "cu"
     ],
     "maker": "(주)푸드플래닛",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 262,
@@ -39,6 +40,7 @@
       "cu"
     ],
     "maker": "(주)푸드플래닛",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 363,
@@ -71,6 +73,7 @@
       "cu"
     ],
     "maker": "(주)푸드플래닛",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 372,
@@ -103,6 +106,7 @@
       "cu"
     ],
     "maker": "(주)푸드플래닛",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 420,
@@ -135,6 +139,7 @@
       "cu"
     ],
     "maker": "(주)푸드플래닛",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 236,
@@ -167,6 +172,7 @@
       "cu"
     ],
     "maker": "(주)푸드플래닛",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 243,
@@ -199,6 +205,7 @@
       "cu"
     ],
     "maker": "(주)푸드플래닛",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 354,
@@ -231,6 +238,7 @@
       "cu"
     ],
     "maker": "(주)비지에프푸드 전북",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 382,
@@ -263,6 +271,7 @@
       "cu"
     ],
     "maker": "(주)비지에프푸드 전북",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 394,
@@ -295,6 +304,7 @@
       "cu"
     ],
     "maker": "(주)비지에프푸드 전북",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 453,
@@ -327,6 +337,7 @@
       "cu"
     ],
     "maker": "(주)비지에프푸드 전북",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 287,
@@ -359,6 +370,7 @@
       "cu"
     ],
     "maker": "(주)비지에프푸드",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 225,
@@ -391,6 +403,7 @@
       "cu"
     ],
     "maker": "(주)비지에프푸드",
+    "foodType": "삼각김밥",
     "serving": {
       "label": "1개",
       "amount": 103,
@@ -423,6 +436,7 @@
       "cu"
     ],
     "maker": "(주)비지에프푸드 전북",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 389,
@@ -455,6 +469,7 @@
       "cu"
     ],
     "maker": "(주)비지에프푸드 전북",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 466,
@@ -487,6 +502,7 @@
       "cu"
     ],
     "maker": "(주)비지에프푸드 전북",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 392,
@@ -519,6 +535,7 @@
       "cu"
     ],
     "maker": "(주)원푸드림 주촌지점",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 266,
@@ -551,6 +568,7 @@
       "cu"
     ],
     "maker": "(주)원푸드림",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 415,
@@ -583,6 +601,7 @@
       "cu"
     ],
     "maker": "(주)원푸드림",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 321,
@@ -615,6 +634,7 @@
       "cu"
     ],
     "maker": "(주)원푸드림",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 317,
@@ -647,6 +667,7 @@
       "cu"
     ],
     "maker": "(주)원푸드림",
+    "foodType": "주먹밥",
     "serving": {
       "label": "1개",
       "amount": 180,
@@ -679,6 +700,7 @@
       "cu"
     ],
     "maker": "(주)원푸드림",
+    "foodType": "삼각김밥",
     "serving": {
       "label": "1개",
       "amount": 108,
@@ -711,6 +733,7 @@
       "cu"
     ],
     "maker": "(주)원푸드림",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 347,
@@ -743,6 +766,7 @@
       "cu"
     ],
     "maker": "(주)원푸드림",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 427,
@@ -775,6 +799,7 @@
       "cu"
     ],
     "maker": "(주)원푸드림 주촌지점",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 212,
@@ -807,6 +832,7 @@
       "cu"
     ],
     "maker": "(주)원푸드림 주촌지점",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 244,
@@ -839,6 +865,7 @@
       "cu"
     ],
     "maker": "(주)원푸드림 주촌지점",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 230,
@@ -871,6 +898,7 @@
       "cu"
     ],
     "maker": "(주)청미",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 387,
@@ -903,6 +931,7 @@
       "cu"
     ],
     "maker": "(주)청미",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 227,
@@ -935,6 +964,7 @@
       "cu"
     ],
     "maker": "(주)청미",
+    "foodType": "김밥",
     "serving": {
       "label": "1줄",
       "amount": 261,
@@ -967,6 +997,7 @@
       "cu"
     ],
     "maker": "(주)청미",
+    "foodType": "도시락",
     "serving": {
       "label": "1팩",
       "amount": 427,
