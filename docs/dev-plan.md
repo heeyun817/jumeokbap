@@ -22,6 +22,7 @@
 | 판매 종료 상품 | 보여주지 않는다. 공식 홈페이지 메뉴를 읽는 브랜드는 메뉴에서 사진을 찾은 상품만 저장한다. 영양 DB에는 몇 년 전 메뉴도 남아 있기 때문이다. 홈페이지에 전체 메뉴가 없는 브랜드(투썸 등)는 아직 판단할 수 없어 그대로 둔다. |
 | 데이터 저장 | **Supabase(Postgres) DB** (2026-11-27 전환, 처음에는 저장소의 JSON 파일이었음). 상품은 `products` 테이블, 수집 보고서는 `crawl_runs` 테이블. 테이블 구조는 `supabase/migrations/`. |
 | 검수 | 크롤러가 DB에 바로 쓴다 (매일 PR 없음). 바뀐 내역은 `crawl_runs`와 GitHub Actions 실행 요약에서 본다. 잘못된 상품은 Supabase 표 편집기에서 `hidden`(숨김)으로, 직접 고친 값은 `locked`(크롤러가 덮어쓰지 않음)로 관리한다. |
+| 백업 | Supabase 무료 요금제에는 백업이 없어서 직접 만든다. 매주 일요일 03:00(KST) GitHub Actions(`backup.yml`)가 `products` 테이블 전체를 `products-날짜.json.gz`로 비공개 Storage 버킷 `backups`에 저장하고 8주가 지난 것은 지운다. 이 컴퓨터에서 `npm run db:backup --workspace=packages/crawler`를 돌리면 `data/backups/`에도 사본이 남는다. 복원은 `npm run db:restore --workspace=packages/crawler -- <파일 이름> --yes` (`--yes` 없이는 내용만 보여 줌). 백업이 같은 프로젝트 안에 있으므로 가끔 이 컴퓨터로 사본을 받아 둔다. |
 
 ## 1차 출시 범위 (제안)
 

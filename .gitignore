@@ -10,6 +10,7 @@ dist/
 
 # data spike outputs
 data/raw/
+data/backups/
 
 # Third-party design reference (getdesign.kr): kept locally, not published.
 design/gs-retail.md

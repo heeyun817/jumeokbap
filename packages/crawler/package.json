@@ -7,7 +7,9 @@
     "crawl": "tsx src/main.ts",
     "test": "vitest run --passWithNoTests",
     "typecheck": "tsc -p tsconfig.json",
-    "db:migrate": "tsx src/migrate.ts"
+    "db:migrate": "tsx src/migrate.ts",
+    "db:backup": "tsx src/backup.ts",
+    "db:restore": "tsx src/restore.ts"
   },
   "dependencies": {
     "@jumeokbap/core": "*",
