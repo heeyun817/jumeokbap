@@ -105,6 +105,12 @@ const STORE_MENU_RULES: Record<StoreType | 'all', readonly MenuGroupRule[]> = {
     { name: '디저트', groups: ['디저트', '과자·안주'] },
     { name: '음료', groups: ['커피', '음료', '유제품'] },
   ],
+  pizza: [
+    { name: '피자', kinds: ['pizza'] },
+    { name: '사이드', groups: ['식사', '단백질 간식', '과자·안주'] },
+    { name: '디저트', groups: ['디저트'] },
+    { name: '음료', groups: ['커피', '음료', '유제품'] },
+  ],
   restaurant: [
     { name: '식사', groups: ['식사'] },
     { name: '디저트', groups: ['디저트', '과자·안주', '단백질 간식'] },

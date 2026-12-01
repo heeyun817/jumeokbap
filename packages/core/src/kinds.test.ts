@@ -19,7 +19,7 @@ describe('menuGroups', () => {
     menuGroups(store).find((g) => g.kinds.some((k) => k.id === kind))?.name;
 
   it('puts every kind in exactly one group for each store type', () => {
-    for (const store of ['all', 'cafe', 'convenience', 'burger', 'restaurant'] as const) {
+    for (const store of ['all', 'cafe', 'convenience', 'burger', 'restaurant', 'pizza'] as const) {
       expect(menuGroups(store).flatMap((g) => g.kinds).length).toBe(KINDS.length);
     }
   });
@@ -39,6 +39,13 @@ describe('menuGroups', () => {
     expect(groupOf('burger', 'sandwich')).toBe('버거');
     expect(groupOf('burger', 'fries')).toBe('치킨·사이드');
     expect(groupOf('burger', 'americano')).toBe('음료');
+  });
+
+  it('opens a pizza store on pizza, with sides apart', () => {
+    expect(menuGroups('pizza').map((g) => g.name)).toEqual(['피자', '사이드', '디저트', '음료']);
+    expect(menuGroups('pizza')[0]!.kinds.map((k) => k.id)).toEqual(['pizza']);
+    expect(groupOf('pizza', 'chicken')).toBe('사이드');
+    expect(groupOf('pizza', 'noodle')).toBe('사이드');
   });
 
   it('keeps the overall groups for convenience stores', () => {
