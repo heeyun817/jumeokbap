@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { BRANDS, GOALS, KINDS, KIND_GROUPS, STORE_TYPES, brandsOfStoreType, type StoreType } from '@jumeokbap/core';
+import { BRANDS, GOALS, STORE_TYPES, brandsOfStoreType, type StoreType } from '@jumeokbap/core';
 import { ProductImage } from '@/components/ProductImage';
 import { ProductGrid } from '@/components/ProductGrid';
 import { SiteHeader } from '@/components/SiteHeader';
@@ -14,16 +14,15 @@ const PICKS = 8;
 const storeCovers = { cafe: ['mega', '헤이즐넛라떼'], convenience: ['cu', '한돈불백정식'], burger: ['mcdonalds', '더블쿼터파운더치즈 버거'], restaurant: ['subway', '그린 샐러드'] } as const;
 
 export default async function Home({ searchParams }: { searchParams: Promise<SearchParams> }) {
-  const { selection, data, ranked, menu, options, query } = await browse(await searchParams);
+  const { selection, data, ranked, menu, options, groups, query } = await browse(await searchParams);
   const picks = ranked.filter((r) => r.rank !== null).slice(0, PICKS);
   const brands = selection.store === 'all' ? [] : brandsOfStoreType(selection.store);
   const goalName = GOALS.find((g) => g.id === selection.goal)!.name;
-  // Many kinds: show their groups (식사, 커피, 과자·안주...) as tabs and only the open group's kinds.
-  const groupMenus = options.length > 7;
-  const available = KINDS.filter((kind) => (options as readonly string[]).includes(kind.name));
-  const activeGroup = available.find((kind) => kind.name === menu)?.group;
+  // Many kinds: show the store's menu groups (카페: 커피, 논커피, 식사...) as tabs and only the open group's kinds.
+  const groupMenus = options.length > 7 && groups.length > 1;
+  const activeGroup = groups.find((g) => g.kinds.includes(menu))?.name;
   const visibleOptions = groupMenus
-    ? activeGroup ? available.filter((kind) => kind.group === activeGroup).map((kind) => kind.name) : [menu]
+    ? groups.find((g) => g.name === activeGroup)?.kinds ?? [menu]
     : options;
 
   return (
@@ -79,11 +78,11 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
           <h2>탐색 조건</h2>
           {groupMenus && (
             <nav className="menu-groups store-tabs" aria-label="상품 종류 묶음">
-              {KIND_GROUPS.map((group) => {
-                const first = available.find((kind) => kind.group === group);
-                if (!first) return null;
-                return <Link key={group} href={`/${query({}, { menu: activeGroup === group ? menu : first.name })}`} aria-current={activeGroup === group ? 'true' : undefined}>{group}</Link>;
-              })}
+              {groups.map((group) => (
+                <Link key={group.name} href={`/${query({}, { menu: activeGroup === group.name ? menu : group.kinds[0]! })}`} aria-current={activeGroup === group.name ? 'true' : undefined}>
+                  {group.name}
+                </Link>
+              ))}
             </nav>
           )}
           <div className="choices" role="group" aria-label="카테고리 선택">

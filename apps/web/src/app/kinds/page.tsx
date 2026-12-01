@@ -2,11 +2,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
   GOALS,
-  KINDS,
-  KIND_GROUPS,
   STORE_TYPES,
   brandsOfStoreType,
   formatNumber,
+  menuGroups,
   rankProducts,
   type GoalId,
   type KindId,
@@ -67,12 +66,12 @@ export default async function KindsPage({ searchParams }: { searchParams: Promis
         ))}
       </div>
 
-      {KIND_GROUPS.map((group) => {
-        const kinds = KINDS.filter((k) => k.group === group && (byKind.get(k.id)?.length ?? 0) > 0);
+      {menuGroups(store).map((group) => {
+        const kinds = group.kinds.filter((k) => (byKind.get(k.id)?.length ?? 0) > 0);
         if (kinds.length === 0) return null;
         return (
-          <section key={group} className="kind-group">
-            <h2>{group}</h2>
+          <section key={group.name} className="kind-group">
+            <h2>{group.name}</h2>
             <div className="kind-grid">
               {kinds.map((kind) => {
                 const products = byKind.get(kind.id)!;

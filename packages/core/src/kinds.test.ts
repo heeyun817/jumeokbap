@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { KINDS, KIND_GROUPS, kindOf } from './kinds';
+import { KINDS, KIND_GROUPS, kindOf, menuGroups } from './kinds';
 import { makeProduct } from './testing';
 
 const drink = (name: string, nutrition = {}) => makeProduct({ name, category: '음료', stores: ['starbucks'], nutrition });
@@ -14,7 +14,49 @@ describe('KINDS', () => {
   });
 });
 
+describe('menuGroups', () => {
+  const groupOf = (store: Parameters<typeof menuGroups>[0], kind: string) =>
+    menuGroups(store).find((g) => g.kinds.some((k) => k.id === kind))?.name;
+
+  it('puts every kind in exactly one group for each store type', () => {
+    for (const store of ['all', 'cafe', 'convenience', 'burger', 'restaurant'] as const) {
+      expect(menuGroups(store).flatMap((g) => g.kinds).length).toBe(KINDS.length);
+    }
+  });
+
+  it('groups a cafe menu the way a cafe does', () => {
+    expect(menuGroups('cafe').map((g) => g.name)).toEqual(['커피', '논커피', '식사', '디저트', '병음료']);
+    expect(groupOf('cafe', 'latte')).toBe('커피');
+    expect(groupOf('cafe', 'milk')).toBe('논커피');
+    expect(groupOf('cafe', 'drink-yogurt')).toBe('논커피');
+    expect(groupOf('cafe', 'cookie')).toBe('디저트');
+    expect(groupOf('cafe', 'bottled')).toBe('병음료');
+  });
+
+  it('groups a burger store into burgers, sides, desserts, and drinks', () => {
+    expect(menuGroups('burger').map((g) => g.name)).toEqual(['버거', '치킨·사이드', '디저트', '음료']);
+    expect(menuGroups('burger')[0]!.kinds.map((k) => k.id)).toEqual(['burger', 'sandwich']);
+    expect(groupOf('burger', 'sandwich')).toBe('버거');
+    expect(groupOf('burger', 'fries')).toBe('치킨·사이드');
+    expect(groupOf('burger', 'americano')).toBe('음료');
+  });
+
+  it('keeps the overall groups for convenience stores', () => {
+    expect(menuGroups('convenience').map((g) => g.name)).toEqual([...KIND_GROUPS]);
+    expect(groupOf('convenience', 'milk')).toBe('유제품');
+  });
+});
+
 describe('kindOf for drinks', () => {
+  it('puts bottled drinks at cafes in their own kind', () => {
+    const cafe = (name: string, stores: NonNullable<Parameters<typeof makeProduct>[0]>['stores']) =>
+      makeProduct({ name, category: '음료', stores, nutrition: { protein: 1 } });
+    expect(kindOf(cafe('망고주스 190ML', ['starbucks']))).toBe('bottled');
+    expect(kindOf(cafe('(병)프루츠 스파클링 사과', ['ediya']))).toBe('bottled');
+    expect(kindOf(cafe('스타벅스 클래식 밀크 티 보틀', ['starbucks']))).toBe('bottled');
+    expect(kindOf(cafe('딸기주스', ['starbucks']))).toBe('juice');
+  });
+
   it('tells protein drinks from big milk lattes by how much of the energy is protein', () => {
     expect(kindOf(drink('셀렉스 프로틴 오리지널', { kcal: 120, protein: 20 }))).toBe('protein-drink');
     expect(kindOf(drink('고단백 쉐이크 밀크', { kcal: 150, protein: 24 }))).toBe('protein-drink');
@@ -57,7 +99,7 @@ describe('kindOf for drinks', () => {
     expect(kindOf(drink('바닐라 쉐이크'))).toBe('frappe');
     expect(kindOf(drink('블루레몬에이드'))).toBe('ade');
     expect(kindOf(drink('구아바 자스민 에이드'))).toBe('ade');
-    expect(kindOf(drink('ABC 클렌즈 190ML'))).toBe('juice');
+    expect(kindOf(drink('한라봉 착즙 주스'))).toBe('juice');
     expect(kindOf(drink('모구모구(리치)'))).toBe('juice');
     expect(kindOf(drink('코카콜라제로'))).toBe('soda');
     expect(kindOf(drink('게토레이레몬'))).toBe('sports');

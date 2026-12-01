@@ -4,7 +4,7 @@
 // type (닭가슴살, 단백질바, 프로틴 음료) come before both.
 
 import type { Product } from './product';
-import { getBrand } from './taxonomy';
+import { getBrand, type StoreType } from './taxonomy';
 
 /** Groups shown as tabs, in this order. */
 export const KIND_GROUPS = ['식사', '커피', '음료', '유제품', '단백질 간식', '과자·안주', '디저트'] as const;
@@ -39,6 +39,7 @@ export const KINDS = [
   { id: 'ade', name: '에이드', group: '음료' },
   { id: 'soda', name: '탄산음료', group: '음료' },
   { id: 'sports', name: '이온·건강음료', group: '음료' },
+  { id: 'bottled', name: '병음료', group: '음료' },
   { id: 'drink', name: '기타 음료', group: '음료' },
   { id: 'milk', name: '우유', group: '유제품' },
   { id: 'flavored-milk', name: '맛우유', group: '유제품' },
@@ -77,9 +78,66 @@ export const KIND_IDS = KINDS.map((k) => k.id) as [KindId, ...KindId[]];
 const kindById = new Map<string, (typeof KINDS)[number]>(KINDS.map((k) => [k.id, k]));
 export const getKind = (id: KindId) => kindById.get(id)!;
 
+/**
+ * How each store type groups its kinds, the way its own menu board does: a cafe has 커피,
+ * 논커피, 식사, 디저트, 병음료, not 유제품 or 과자·안주. A kind goes to the first group that
+ * names it, else the first group that takes its overall group.
+ */
+interface MenuGroupRule {
+  name: string;
+  kinds?: readonly KindId[];
+  groups?: readonly KindGroup[];
+}
+
+const STORE_MENU_RULES: Record<StoreType | 'all', readonly MenuGroupRule[]> = {
+  all: KIND_GROUPS.map((g) => ({ name: g, groups: [g] })),
+  convenience: KIND_GROUPS.map((g) => ({ name: g, groups: [g] })),
+  cafe: [
+    { name: '커피', groups: ['커피'] },
+    { name: '논커피', groups: ['음료'], kinds: ['milk', 'flavored-milk', 'soy-milk', 'drink-yogurt'] },
+    { name: '식사', groups: ['식사'] },
+    { name: '디저트', groups: ['디저트', '과자·안주', '단백질 간식', '유제품'] },
+    { name: '병음료', kinds: ['bottled'] },
+  ],
+  burger: [
+    { name: '버거', kinds: ['burger', 'sandwich'] },
+    { name: '치킨·사이드', groups: ['식사', '단백질 간식'] },
+    { name: '디저트', groups: ['디저트', '과자·안주'] },
+    { name: '음료', groups: ['커피', '음료', '유제품'] },
+  ],
+  restaurant: [
+    { name: '식사', groups: ['식사'] },
+    { name: '디저트', groups: ['디저트', '과자·안주', '단백질 간식'] },
+    { name: '음료', groups: ['커피', '음료', '유제품'] },
+  ],
+};
+
+export interface MenuGroup {
+  name: string;
+  kinds: (typeof KINDS)[number][];
+}
+
+/**
+ * The store type's menu groups and the kinds in each. Every kind is in one group: the kinds a
+ * group names come first in that order (a burger store opens on 버거), then the rest in KINDS order.
+ */
+export function menuGroups(store: StoreType | 'all'): MenuGroup[] {
+  const rules = STORE_MENU_RULES[store];
+  const groups = rules.map((r) => ({ name: r.name, kinds: [] as MenuGroup['kinds'] }));
+  const named = rules.map((r) => r.kinds ?? []);
+  for (const kind of KINDS) {
+    if (named.some((kinds) => kinds.includes(kind.id))) continue;
+    const i = rules.findIndex((r) => r.groups?.includes(kind.group));
+    groups[i < 0 ? groups.length - 1 : i]!.kinds.push(kind);
+  }
+  named.forEach((kinds, i) => groups[i]!.kinds.unshift(...kinds.map(getKind)));
+  return groups;
+}
+
 type Item = Pick<Product, 'name' | 'category' | 'stores' | 'nutrition' | 'foodType' | 'serving'>;
 
 // Drinks
+const BOTTLED = /\d+\s?ml$|^\(병\)|보틀$/i;
 const PROTEIN_WORDS = /프로틴|단백질|protein/i;
 const YOGURT = /요거트|요구르트|그릭|요플레|비요뜨|액티비아|불가리스|야쿠르트|발효유/;
 const NOT_YOGURT = /젤리|찹쌀떡|프레첼|볼|쿠키|케이크|마카롱|아이스크림|젤라또|파인트|콘$|스무디|프라페|블렌디드|에이드|플랫치노|할리치노|쉐이크|셰이크|캔디|마시멜로/;
@@ -205,6 +263,9 @@ export function kindOf(product: Item): KindId {
   const name = product.name;
   const protein = product.nutrition.protein ?? 0;
   const kcal = product.nutrition.kcal ?? 0;
+
+  // Bottled drinks sold at cafes ("망고주스 190ML", "(병)프루츠 스파클링") are their own menu there.
+  if (product.category === '음료' && BOTTLED.test(name) && getBrand(product.stores[0]!).storeType === 'cafe') return 'bottled';
 
   const rule = KIND_BY_TYPE.find(([pattern]) => pattern.test(product.foodType ?? ''))?.[1];
   const byType = typeof rule === 'function' ? rule(product) : rule;

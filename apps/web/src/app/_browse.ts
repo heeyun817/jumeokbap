@@ -1,9 +1,12 @@
-import { CATEGORIES, KINDS, brandsOfStoreType, getKind, kindOf, rankProducts, type KindGroup, type Product, type StoreType } from '@jumeokbap/core';
+import { CATEGORIES, brandsOfStoreType, getKind, kindOf, menuGroups, rankProducts, type Product } from '@jumeokbap/core';
 import { catalog } from '@/lib/data';
 import { kindParam, parseSelection, toQuery, type SearchParams, type Selection } from '@/lib/selection';
 
-/** The group of kinds shown first for each store type, until the user picks a kind. */
-const DEFAULT_GROUP: Record<StoreType | 'all', KindGroup> = { all: '식사', convenience: '식사', burger: '식사', restaurant: '식사', cafe: '커피' };
+/** A store type's menu group (커피, 논커피, 식사...) with the kind names it has products for. */
+export interface MenuTab {
+  name: string;
+  kinds: string[];
+}
 
 /** The menu a product is listed under: its kind (아메리카노, 젤리, 라면...). */
 export function productMenu(product: Product): string {
@@ -25,25 +28,28 @@ export async function browse(params: SearchParams) {
     const name = getKind(kind).name;
     const scoped = { ...selection, category: products[0]?.category ?? selection.category };
     return {
-      selection: scoped, data, menu: name, options: [name], kind,
+      selection: scoped, data, menu: name, options: [name], groups: [] as MenuTab[], kind,
       ranked: rankProducts(products, selection.goal),
       query: (change: Partial<Selection> = {}, extra: Record<string, string> = {}) => toQuery(scoped, change, { kind, ...extra }),
     };
   }
 
-  // The menu is the kinds of product the store type (or brand) actually has, in KINDS order.
+  // The menu is the kinds of product the store type (or brand) actually has, grouped the way
+  // that store type's own menu is (a cafe: 커피, 논커피, 식사, 디저트, 병음료).
   const brandsInStore = store === 'all' ? null : new Set(brandsOfStoreType(store).map((brand) => brand.id));
   const inStore = (product: Product) =>
     !brandsInStore || product.stores.some((brand) => brandsInStore.has(brand) && (selection.brand === 'all' || brand === selection.brand));
   const menuOf = (product: Product) => getKind(data.kinds.get(product.id)!).name;
   const present = new Set(data.products.filter(inStore).map(menuOf));
-  const available = KINDS.filter((k) => present.has(k.name));
-  const options: string[] = available.map((k) => k.name);
+  const groups: MenuTab[] = menuGroups(store)
+    .map((g) => ({ name: g.name, kinds: g.kinds.map((k) => k.name).filter((name) => present.has(name)) }))
+    .filter((g) => g.kinds.length > 0);
+  const options = groups.flatMap((g) => g.kinds);
   const requested = Array.isArray(params.menu) ? params.menu[0] : params.menu;
   // Old shared links can name a broad scoring category (식사, 간식, 음료) instead of a kind.
   const menu = requested && options.includes(requested) ? requested
     : selection.categoryChosen ? selection.category
-    : (available.find((k) => k.group === DEFAULT_GROUP[store]) ?? available[0])?.name ?? selection.category;
+    : options[0] ?? selection.category;
   const products = data.products.filter((product) =>
     inStore(product) &&
     (options.includes(menu) ? menuOf(product) === menu : product.category === menu),
@@ -51,7 +57,8 @@ export async function browse(params: SearchParams) {
   const scoringCategories = CATEGORIES.filter((category) => products.some((product) => product.category === category));
   const scoringCategory = scoringCategories[0] ?? selection.category;
   return {
-    selection: { ...selection, category: scoringCategory }, data, menu, options: options.includes(menu) ? options : [menu, ...options],
+    selection: { ...selection, category: scoringCategory }, data, menu, groups,
+    options: options.includes(menu) ? options : [menu, ...options],
     ranked: rankProducts(products, selection.goal),
     query: (change: Partial<Selection> = {}, extra: Record<string, string> = {}) =>
       toQuery({ ...selection, category: scoringCategory }, change, options.includes(menu) ? { menu, ...extra } : extra),
