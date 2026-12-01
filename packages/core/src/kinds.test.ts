@@ -193,11 +193,32 @@ describe('kindOf for snacks and desserts', () => {
     expect(kindOf(item('숏다리mix매운맛', '조미건어포'))).toBe('anju');
   });
 
-  it('splits bakery into bread, cake, baked sweets, and 떡', () => {
+  it('splits bread into the kinds a bakery shelf has', () => {
     const cafe = (name: string) => makeProduct({ name, category: '간식', stores: ['mega'] });
-    expect(kindOf(cafe('소금빵'))).toBe('bread');
-    expect(kindOf(cafe('클래식 스콘'))).toBe('bread');
+    const bakery = (name: string, foodType: string) => makeProduct({ name, category: '간식', stores: ['parisbaguette'], foodType });
+    expect(kindOf(cafe('소금빵'))).toBe('salt-bread');
+    expect(kindOf(cafe('클래식 스콘'))).toBe('scone');
+    expect(kindOf(cafe('AOP 버터 크루아상'))).toBe('pastry');
+    expect(kindOf(cafe('플레인 베이글'))).toBe('bagel');
+    expect(kindOf(bakery('2배더진한우유식빵', '식빵'))).toBe('loaf');
+    expect(kindOf(bakery('크리미단팥빵', '앙금빵'))).toBe('sweet-bread');
+    expect(kindOf(bakery('추억의소시지빵', '소세지빵'))).toBe('savory-bread');
+    expect(kindOf(bakery('찹쌀도넛', '도넛'))).toBe('donut');
+    expect(kindOf(bakery('씨앗깜파뉴', '기타빵'))).toBe('hard-bread');
+    expect(kindOf(bakery('밤이통통마들렌', '머핀'))).toBe('baked');
+    expect(kindOf(bakery('팥붕어빵', '기타 빵'))).toBe('bread');
+  });
+
+  it('splits cakes from roll cakes and castella', () => {
+    const cafe = (name: string) => makeProduct({ name, category: '간식', stores: ['mega'] });
     expect(kindOf(cafe('뉴욕 치즈 케이크'))).toBe('cake');
+    expect(kindOf(cafe('순수 우유 롤케이크'))).toBe('roll-cake');
+    expect(kindOf(cafe('부드러운 생크림 카스텔라'))).toBe('roll-cake');
+    expect(kindOf(cafe('고구마 카스텔라 생크림 케이크'))).toBe('cake');
+  });
+
+  it('keeps baked sweets and 떡 apart from bread', () => {
+    const cafe = (name: string) => makeProduct({ name, category: '간식', stores: ['mega'] });
     expect(kindOf(cafe('딸기요거트 마카롱'))).toBe('baked');
     expect(kindOf(cafe('버터 휘낭시에'))).toBe('baked');
     expect(kindOf(cafe('꿀인절미'))).toBe('tteok');

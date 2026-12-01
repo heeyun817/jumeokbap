@@ -31,9 +31,9 @@ describe('bakeryProducts', () => {
       spec('parisbaguette'),
     );
     expect(products.map((p) => [p.name, p.variant ?? '', p.serving.amount, kindOf(p)])).toEqual([
-      ['강원도알감자빵', '', 32, 'bread'],
-      ['불고기피자빵', '', 120, 'bread'],
-      ['야채고로케', '', 90, 'bread'],
+      ['강원도알감자빵', '', 32, 'sweet-bread'],
+      ['불고기피자빵', '', 120, 'savory-bread'],
+      ['야채고로케', '', 90, 'savory-bread'],
     ]);
   });
 

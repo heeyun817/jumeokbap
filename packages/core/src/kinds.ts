@@ -7,7 +7,7 @@ import type { Product } from './product';
 import { getBrand, type StoreType } from './taxonomy';
 
 /** Groups shown as tabs, in this order. */
-export const KIND_GROUPS = ['식사', '커피', '음료', '유제품', '단백질 간식', '과자·안주', '디저트'] as const;
+export const KIND_GROUPS = ['식사', '커피', '음료', '유제품', '단백질 간식', '과자·안주', '빵', '디저트'] as const;
 export type KindGroup = (typeof KIND_GROUPS)[number];
 
 export const KINDS = [
@@ -60,8 +60,18 @@ export const KINDS = [
   { id: 'jelly', name: '젤리·마시멜로', group: '과자·안주' },
   { id: 'nuts', name: '견과·시리얼', group: '과자·안주' },
   { id: 'anju', name: '안주·육포', group: '과자·안주' },
-  { id: 'bread', name: '빵·도넛', group: '디저트' },
+  { id: 'loaf', name: '식빵·브레드', group: '빵' },
+  { id: 'sweet-bread', name: '크림·단팥·소보로빵', group: '빵' },
+  { id: 'salt-bread', name: '소금빵·모닝빵', group: '빵' },
+  { id: 'savory-bread', name: '소시지·고로케빵', group: '빵' },
+  { id: 'donut', name: '도넛·꽈배기', group: '빵' },
+  { id: 'bagel', name: '베이글', group: '빵' },
+  { id: 'pastry', name: '크루아상·파이', group: '빵' },
+  { id: 'hard-bread', name: '바게트·깜파뉴', group: '빵' },
+  { id: 'scone', name: '스콘·머핀·와플', group: '빵' },
+  { id: 'bread', name: '기타 빵', group: '빵' },
   { id: 'cake', name: '케이크', group: '디저트' },
+  { id: 'roll-cake', name: '롤케이크·카스텔라', group: '디저트' },
   { id: 'baked', name: '구움과자·마카롱', group: '디저트' },
   { id: 'tteok', name: '떡', group: '디저트' },
   { id: 'ice-cream', name: '아이스크림', group: '디저트' },
@@ -96,37 +106,37 @@ const STORE_MENU_RULES: Record<StoreType | 'all', readonly MenuGroupRule[]> = {
     { name: '커피', groups: ['커피'] },
     { name: '논커피', groups: ['음료'], kinds: ['milk', 'flavored-milk', 'soy-milk', 'drink-yogurt'] },
     { name: '식사', groups: ['식사'] },
-    { name: '디저트', groups: ['디저트', '과자·안주', '단백질 간식', '유제품'] },
+    { name: '디저트', groups: ['빵', '디저트', '과자·안주', '단백질 간식', '유제품'] },
     { name: '병음료', kinds: ['bottled'] },
   ],
   burger: [
     { name: '버거', kinds: ['burger', 'sandwich'] },
     { name: '치킨·사이드', groups: ['식사', '단백질 간식'] },
-    { name: '디저트', groups: ['디저트', '과자·안주'] },
+    { name: '디저트', groups: ['빵', '디저트', '과자·안주'] },
     { name: '음료', groups: ['커피', '음료', '유제품'] },
   ],
   pizza: [
     { name: '피자', kinds: ['pizza'] },
     { name: '사이드', groups: ['식사', '단백질 간식', '과자·안주'] },
-    { name: '디저트', groups: ['디저트'] },
+    { name: '디저트', groups: ['빵', '디저트'] },
     { name: '음료', groups: ['커피', '음료', '유제품'] },
   ],
   chicken: [
     { name: '치킨', kinds: ['chicken'] },
     { name: '사이드', groups: ['식사', '단백질 간식', '과자·안주'] },
-    { name: '디저트', groups: ['디저트'] },
+    { name: '디저트', groups: ['빵', '디저트'] },
     { name: '음료', groups: ['커피', '음료', '유제품'] },
   ],
   bakery: [
-    { name: '빵', kinds: ['bread'] },
-    { name: '케이크', kinds: ['cake'] },
+    { name: '빵', groups: ['빵'] },
+    { name: '케이크', kinds: ['cake', 'roll-cake'] },
     { name: '디저트', groups: ['디저트', '과자·안주'] },
     { name: '샌드위치·샐러드', groups: ['식사', '단백질 간식'] },
     { name: '음료', groups: ['커피', '음료', '유제품'] },
   ],
   restaurant: [
     { name: '식사', groups: ['식사'] },
-    { name: '디저트', groups: ['디저트', '과자·안주', '단백질 간식'] },
+    { name: '디저트', groups: ['빵', '디저트', '과자·안주', '단백질 간식'] },
     { name: '음료', groups: ['커피', '음료', '유제품'] },
   ],
 };
@@ -260,10 +270,10 @@ const KIND_BY_TYPE: readonly [RegExp, KindId | ((p: Item) => KindId)][] = [
   [/비스킷|쿠키|크래커|웨이퍼/, 'cookie'],
   [/견과|시리얼/, 'nuts'],
   [/과자|강냉이|팝콘|^김$|김자반/, 'chips'],
-  [/케이크|카스텔라/, 'cake'],
+  [/케이크|카스텔라/, (p) => cakeKind(p)],
   [/마카롱|다쿠아즈|휘낭시에|피낭시에|마들렌/, 'baked'],
   [/떡/, 'tteok'],
-  [/빵|도넛|고로케|페이스트리|파이|타르트|스콘|머핀|베이글|바게트|치아바타|생지|프레즐/, 'bread'],
+  [/빵|도넛|고로케|크로와상|페이스트리|파이|타르트|스콘|머핀|베이글|바게트|치아바타|생지|프레즐|^번$/, (p) => breadKind(p)],
   [/푸딩/, 'pudding'],
   [/소시지|햄$|베이컨/, 'sausage'],
   [/어묵|어육/, 'fishcake'],
@@ -369,6 +379,47 @@ function mealByName(product: Item): KindId {
   return 'meal';
 }
 
+// Kinds of bread, by name first (it says the most) and then by the DB's food type.
+const BREAD_BY_NAME: readonly [RegExp, KindId][] = [
+  [/칩$|칩\s|칩스/, 'chips'],
+  [/마들렌|마들렝|휘낭시에|피낭시에|까[눌늘놀]레/, 'baked'],
+  [/도넛|도너츠|꽈배기|먼치킨|추로스|츄러스|츄이스티/, 'donut'],
+  [/베이글/, 'bagel'],
+  [/소금빵|모닝빵|버터롤|버터빵/, 'salt-bread'],
+  [/크루아상|크로와상|크로아상|페이스트리|데니쉬|팡오|뺑오|(?<!스)파이|타르트|퍼프|부생카|보스톡/, 'pastry'],
+  [/바게트|바게뜨|깜파뉴|캄파뉴|깜빠뉴|치아바타|포카치아|호밀|통밀|프레첼|프레즐|브레첼|라우겐|사워도우/, 'hard-bread'],
+  [/스콘|머핀|와플|크로플|팬케이크/, 'scone'],
+  [/소시지|소세지|고로케|크로켓|피자빵|햄|베이크|사라다|불고기|스테이크|콘마요|야채빵|마늘빵|갈릭/, 'savory-bread'],
+  [/식빵|브레드|브리오슈/, 'loaf'],
+  [/단팥|팥빵|크림빵|소보로|소보루|슈크림|앙금|찰깨|찰떡|감자빵|고구마빵|옥수수빵|밤빵|카스타드|연유|번$|번\s|팡$|롤$/, 'sweet-bread'],
+];
+const BREAD_BY_TYPE: readonly [RegExp, KindId][] = [
+  [/도넛/, 'donut'],
+  [/베이글/, 'bagel'],
+  [/식빵/, 'loaf'],
+  [/소금빵|모닝빵|버터빵/, 'salt-bread'],
+  [/페이스트리|크로와상|파이|타르트/, 'pastry'],
+  [/바게트|호밀빵|치아바타|프레즐|효모빵/, 'hard-bread'],
+  [/스콘|머핀/, 'scone'],
+  [/소세지빵|크로켓|고로케|피자빵|야채빵|마늘빵|즉석 빵/, 'savory-bread'],
+  [/크림빵|소보로빵|앙금빵|팥빵|깨찰빵|치즈빵|^번$|감자빵/, 'sweet-bread'],
+];
+
+function breadKind(product: Item): KindId {
+  const byName = BREAD_BY_NAME.find(([pattern]) => pattern.test(product.name))?.[1];
+  if (byName) return byName;
+  return BREAD_BY_TYPE.find(([pattern]) => pattern.test(product.foodType ?? ''))?.[1] ?? 'bread';
+}
+
+/** A roll, castella, or pound cake apart from cakes (whole, slice, or 떠먹는). */
+function cakeKind(product: Item): KindId {
+  const { name } = product;
+  if (/롤케이크|롤케익|롤$|롤\s|파운드|바움쿠헨/.test(name)) return 'roll-cake';
+  // "고구마 카스텔라 생크림 케이크" is a cake with castella in it.
+  if (/케이크$|케익$/.test(name)) return 'cake';
+  return /카스텔라|카스테라/.test(name) || /카스텔라|파운드/.test(product.foodType ?? '') ? 'roll-cake' : 'cake';
+}
+
 /** Meat and fish packs and side dishes: chicken, 안주 (곱창, 닭발), or a 반찬 to go with rice. */
 function meatKind(name: string): KindId {
   if (SOUP.test(name)) return 'soup';
@@ -409,9 +460,9 @@ function snackByName(product: Item): KindId {
   if (CHICKEN.test(name)) return 'chicken';
   if (PUDDING.test(name)) return 'pudding';
   if (BAKED.test(name)) return 'baked';
-  if (CAKE.test(name)) return 'cake';
+  if (CAKE.test(name)) return cakeKind(product);
   if (COOKIE.test(name)) return 'cookie';
-  if (BREAD.test(name)) return 'bread';
+  if (BREAD.test(name)) return breadKind(product);
   if (TTEOK.test(name)) return 'tteok';
   if (JELLY.test(name)) return 'jelly';
   if (CHOCOLATE.test(name)) return 'chocolate';
