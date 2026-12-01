@@ -44,7 +44,7 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
       <h1 className="page-title">점수 기준</h1>
       <p>구매 단위에 맞춰 환산한 영양값으로 같은 카테고리의 상품을 비교합니다.</p>
 
-      <nav className="guide-tabs" aria-label="목적 선택">
+      <nav className="guide-tabs goal-rail" aria-label="목적 선택">
         {GOALS.map((g) => (
           <Link key={g.id} href={`/scoring?goal=${g.id}&category=${category}`} aria-current={g.id === goal ? 'true' : undefined}>
             {g.name}

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { BRANDS, GOALS, STORE_TYPES, brandsOfStoreType, type StoreType } from '@jumeokbap/core';
 import { ProductImage } from '@/components/ProductImage';
 import { ProductGrid } from '@/components/ProductGrid';
+import { KindChoices } from '@/components/KindChoices';
 import { SiteHeader } from '@/components/SiteHeader';
 import { productCount } from '@/lib/data';
 import { toQuery, type SearchParams } from '@/lib/selection';
@@ -85,20 +86,8 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
               ))}
             </nav>
           )}
-          <div className="choices" role="group" aria-label="카테고리 선택">
-            {visibleOptions.map((category) => (
-              <Link key={category} href={`/${query({}, { menu: category })}`} aria-current={menu === category ? 'true' : undefined}>
-                {category}
-              </Link>
-            ))}
-          </div>
-          <div className="choices" role="group" aria-label="목적 선택">
-            {GOALS.map((goal) => (
-              <Link key={goal.id} href={`/${query({ goal: goal.id })}`} aria-current={selection.goal === goal.id ? 'true' : undefined}>
-                {goal.name}
-              </Link>
-            ))}
-          </div>
+          <KindChoices key={`${selection.store}/${selection.brand}/${activeGroup ?? ''}`} current={menu}
+            options={visibleOptions.map(name => ({ name, href: `/${query({}, { menu: name })}` }))} />
         </aside>
 
         <section aria-labelledby="picks-title">
@@ -109,6 +98,13 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
             </div>
             <Link className="primary" href={`/ranking${query()}`}>전체 랭킹 보기</Link>
           </div>
+          <nav className="guide-tabs goal-rail" aria-label="목적 선택">
+            {GOALS.map((goal) => (
+              <Link key={goal.id} href={`/${query({ goal: goal.id })}`} scroll={false} aria-current={selection.goal === goal.id ? 'true' : undefined}>
+                {goal.name}
+              </Link>
+            ))}
+          </nav>
           {picks.length > 0 ? (
             <ProductGrid visible={picks} ranking={ranked} goal={selection.goal} />
           ) : (

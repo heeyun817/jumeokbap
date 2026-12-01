@@ -63,7 +63,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
 
         <div>
           <section className="scorebox">
-            <nav className="guide-tabs" aria-label="목적">
+            <nav className="guide-tabs goal-rail" aria-label="목적">
               {GOALS.map((g) => (
                 <Link key={g.id} href={`/product/${product.id}?goal=${g.id}`} aria-current={g.id === goal ? 'true' : undefined} scroll={false}>
                   {g.name}

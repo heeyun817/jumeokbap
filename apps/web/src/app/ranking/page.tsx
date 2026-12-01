@@ -28,7 +28,7 @@ export default async function RankingPage({ searchParams }: { searchParams: Prom
           <Link className="text-link" href={`/${query}`}>조건 바꾸기</Link>
         </div>
         <section>
-          <nav className="guide-tabs" aria-label="목적">
+          <nav className="guide-tabs goal-rail" aria-label="목적">
             {GOALS.map((goal) => (
               <Link key={goal.id} href={`/ranking${browseQuery({ goal: goal.id })}`} aria-current={goal.id === selection.goal ? 'true' : undefined}>
                 {goal.name}

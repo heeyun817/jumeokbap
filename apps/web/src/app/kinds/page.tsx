@@ -58,7 +58,7 @@ export default async function KindsPage({ searchParams }: { searchParams: Promis
           </Link>
         ))}
       </nav>
-      <div className="choices" role="group" aria-label="목적">
+      <div className="guide-tabs goal-rail" role="group" aria-label="목적">
         {GOALS.map((goal) => (
           <Link key={goal.id} href={`/kinds${query({ goal: goal.id })}`} aria-current={selection.goal === goal.id ? 'true' : undefined}>
             {goal.name}
