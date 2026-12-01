@@ -1,7 +1,9 @@
 import type { BrandId } from '@jumeokbap/core';
+import { fetchDominosPhotos } from './dominos';
 import { fetchLotteriaPhotos } from './lotteria';
 import type { PhotoEntry } from './match';
 import { fetchMcdonaldsPhotos } from './mcdonalds';
+import { fetchPizzaschoolPhotos } from './pizzaschool';
 
 /**
  * Photos from brand sites that show the menu but not its nutrition, matched by name to
@@ -10,4 +12,6 @@ import { fetchMcdonaldsPhotos } from './mcdonalds';
 export const PHOTO_SOURCES: Partial<Record<BrandId, () => Promise<PhotoEntry[]>>> = {
   lotteria: fetchLotteriaPhotos,
   mcdonalds: fetchMcdonaldsPhotos,
+  dominos: fetchDominosPhotos,
+  pizzaschool: fetchPizzaschoolPhotos,
 };

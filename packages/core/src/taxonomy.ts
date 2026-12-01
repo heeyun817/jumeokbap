@@ -36,6 +36,11 @@ export const BRANDS = [
   { id: 'nobrand', name: '노브랜드버거', storeType: 'burger' },
   { id: 'frank', name: '프랭크버거', storeType: 'burger' },
   { id: 'subway', name: '서브웨이', storeType: 'restaurant' },
+  { id: 'dominos', name: '도미노피자', storeType: 'restaurant' },
+  { id: 'pizzahut', name: '피자헛', storeType: 'restaurant' },
+  { id: 'papajohns', name: '파파존스', storeType: 'restaurant' },
+  { id: 'pizzaschool', name: '피자스쿨', storeType: 'restaurant' },
+  { id: 'gopizza', name: '고피자', storeType: 'restaurant' },
 ] as const satisfies readonly Brand[];
 
 export type BrandId = (typeof BRANDS)[number]['id'];

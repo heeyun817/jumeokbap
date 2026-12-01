@@ -15,7 +15,7 @@ import {
 import { fetchAllPages } from '../http';
 import { productId } from '../ids';
 
-const ENDPOINT = 'https://apis.data.go.kr/1471000/FoodNtrCpntDbInfo03/getFoodNtrCpntDbInq03';
+export const ENDPOINT = 'https://apis.data.go.kr/1471000/FoodNtrCpntDbInfo03/getFoodNtrCpntDbInq03';
 
 export interface MfdsRow {
   NUM?: string;
@@ -98,7 +98,7 @@ export function parseMenuName(raw: string): MenuName {
 const DRINK_CATEGORIES = new Set(['음료 및 차류', '음료류']);
 const DRINK_TYPES = new Set(['우유', '요구르트(액상)']);
 const MEAL_CATEGORIES = new Set(['밥류', '죽 및 스프류']);
-const MEAL_TYPES = new Set(['버거', '햄버거', '또띠아', '샌드위치', '샐러드', '주먹밥', '리소토/리조또', '스프', '파스타']);
+const MEAL_TYPES = new Set(['버거', '햄버거', '또띠아', '샌드위치', '샐러드', '주먹밥', '리소토/리조또', '스프', '파스타', '스파게티', '오븐스파게티', '그라탕']);
 
 /** Maps the DB's category and food type to 식사, 간식, or 음료. */
 export function categorize(type: string | null, category: string | null): Category {

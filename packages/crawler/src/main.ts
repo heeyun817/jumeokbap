@@ -20,6 +20,7 @@ import { SITE_SOURCES } from './sites/index';
 import { fetchConvenienceGoods } from './sources/convenience';
 import { fetchCuProducts } from './sources/cu';
 import { MFDS_BRANDS, fetchBrand } from './sources/mfds';
+import { PIZZA_BRANDS, fetchPizzaBrand } from './sources/pizza';
 import { diffProducts, looksBroken, serializeProducts } from './store';
 
 interface Job {
@@ -42,6 +43,12 @@ function jobs(key: string): Job[] {
         ...(PHOTO_SOURCES[brand] ? { photos: PHOTO_SOURCES[brand] } : {}),
       };
     }),
+    // Pizza chains: one product per pizza, per slice. With a menu page, only pizzas on it are kept.
+    ...PIZZA_BRANDS.map((spec): Job => ({
+      brand: spec.brand,
+      collect: () => fetchPizzaBrand(key, spec),
+      ...(PHOTO_SOURCES[spec.brand] ? { photos: PHOTO_SOURCES[spec.brand] } : {}),
+    })),
     { brand: 'cu', collect: () => fetchCuProducts(key) },
     // Packaged goods at CU, 세븐일레븐, 이마트24, one file because one product is sold at several stores.
     { brand: 'convenience', collect: () => fetchConvenienceGoods(key) },

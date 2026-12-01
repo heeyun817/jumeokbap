@@ -29,7 +29,8 @@ const DECAF = /^디카페인/;
 
 const isIcedName = (name: string) => /^\s*아이스\s|\bice[d]?\b|\(ice[d]?\)/i.test(name);
 // Brand sites sometimes put the brand in front ("리아 새우" for the DB's "새우 버거").
-const looseKey = (key: string) => key.replace(/^(리아|할리스|이디야)/, '').replace(/(버거|세트|콤보|단품)$/, '');
+// Pizza sites leave out "피자" ("리얼불고기" for the DB's "리얼불고기 피자").
+const looseKey = (key: string) => key.replace(/^(리아|할리스|이디야)/, '').replace(/(버거|세트|콤보|단품|피자)$/, '');
 
 interface Indexed {
   key: string;
