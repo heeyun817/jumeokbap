@@ -44,26 +44,20 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
           <Link className="all" href={`/${query({ brand: 'all' })}`} aria-current={selection.brand === 'all' ? 'true' : undefined}>
             <i aria-hidden="true">ALL</i><span>전체</span>
           </Link>
-          {brands.map((brand) => {
-            const count = productCount(brand.id as (typeof BRANDS)[number]['id'], data);
-            return (
-              <Link
-                key={brand.id}
-                className={count === 0 ? 'empty' : undefined}
-                href={`/${query({ brand: brand.id as (typeof BRANDS)[number]['id'] })}`}
-                aria-current={selection.brand === brand.id ? 'true' : undefined}
-              >
-                <i aria-hidden="true">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`/brands/${brand.id}.png`} alt="" />
-                </i>
-                <span>
-                  {brand.name}
-                  {count === 0 && <small>준비 중</small>}
-                </span>
-              </Link>
-            );
-          })}
+          {/* Only brands with products: a brand without data is not shown at all. */}
+          {brands.filter((brand) => productCount(brand.id as (typeof BRANDS)[number]['id'], data) > 0).map((brand) => (
+            <Link
+              key={brand.id}
+              href={`/${query({ brand: brand.id as (typeof BRANDS)[number]['id'] })}`}
+              aria-current={selection.brand === brand.id ? 'true' : undefined}
+            >
+              <i aria-hidden="true">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={`/brands/${brand.id}.png`} alt="" />
+              </i>
+              <span>{brand.name}</span>
+            </Link>
+          ))}
         </nav>
       )}
 

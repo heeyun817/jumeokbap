@@ -18,7 +18,6 @@ export interface Brand {
 }
 
 export const BRANDS = [
-  { id: 'gs25', name: 'GS25', storeType: 'convenience' },
   { id: 'cu', name: 'CU', storeType: 'convenience' },
   { id: 'seven-eleven', name: '세븐일레븐', storeType: 'convenience' },
   { id: 'emart24', name: '이마트24', storeType: 'convenience' },
