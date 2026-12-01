@@ -3,7 +3,7 @@ import { ProductSchema } from '@jumeokbap/core';
 import { describe, expect, it } from 'vitest';
 import { clearImpossible, foodCategory, keepCheckedDates, readCupSize, readNumber } from './common';
 import { parseComposeGallery, parseComposeItem, splitComposeName } from './compose';
-import { parseEdiyaPage, splitEdiyaName } from './ediya';
+import { isTopping, parseEdiyaPage, splitEdiyaName } from './ediya';
 import { parseHollysPage } from './hollys';
 import { parseMegaPage } from './mega';
 import { parsePaikPage, splitPaikName } from './paik';
@@ -88,6 +88,15 @@ describe('ediya', () => {
   it('splits size and temperature off the name', () => {
     expect(splitEdiyaName('(L) ICED 바닐라빈 딥라떼')).toEqual({ name: '바닐라빈 딥라떼', variant: 'ICED · L' });
     expect(splitEdiyaName('콘치즈설기')).toEqual({ name: '콘치즈설기' });
+  });
+
+  it('leaves out toppings but keeps drinks without a cup size and desserts', () => {
+    expect(isTopping('카라멜 소스', false, 30)).toBe(true);
+    expect(isTopping('냉동 바나나', false, 43)).toBe(true);
+    expect(isTopping('바닐라빈 딥라떼', true, 303)).toBe(false);
+    expect(isTopping('든든 베리 망고', false, 337)).toBe(false);
+    expect(isTopping('(컵)소프트 아이스크림', false, 150)).toBe(false);
+    expect(isTopping('에스프레소', false, 5)).toBe(false);
   });
 
   it('reads nutrition and cup size from a list item', () => {

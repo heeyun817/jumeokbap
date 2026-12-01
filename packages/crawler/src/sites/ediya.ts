@@ -23,6 +23,17 @@ const DRINKS = 7;
 const BAKERY = 8;
 const MAX_PAGES = 100;
 
+/** Drink-list items without a cup size that are desserts, not drinks. */
+const DESSERT_IN_DRINKS = /아이스크림|소프트|빙$|빙수|스무디볼|아포가토/;
+
+/**
+ * The drink list also holds toppings (카라멜 소스, 딸기 과육, 달고나 분태, 냉동 바나나): no cup
+ * size and little energy. They are not bought on their own, so they are left out.
+ */
+export function isTopping(name: string, hasCupSize: boolean, kcal: number | null): boolean {
+  return !hasCupSize && (kcal ?? 0) < 200 && !DESSERT_IN_DRINKS.test(name) && !/에스프레소/.test(name);
+}
+
 const decode = (t: string) => t.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').trim();
 
 /** "(L) ICED 바닐라빈 딥라떼" -> name 바닐라빈 딥라떼, variant "ICED · L". */
@@ -52,6 +63,9 @@ export function parseEdiyaPage(html: string, category: number, today: string): P
     const sizeText = item.match(/class="pro_size">([^<]*)/)?.[1] ?? '';
     const isDrink = category === DRINKS;
     const amount = isDrink ? readCupSize(sizeText) : readNumber(sizeText.match(/(\d[\d.,]*)\s*g/)?.[0]);
+    if (isDrink && isTopping(name, amount !== undefined, nutrition.kcal)) continue;
+    // Ice cream and 빙수 listed with the drinks are desserts.
+    const productCategory = isDrink ? (!amount && DESSERT_IN_DRINKS.test(name) ? '간식' : '음료') : foodCategory(name);
     const image = item.match(/<img src="(\/files\/menu\/[^"]+)"/)?.[1];
     const id = item.match(/id="nutri_(\d+)"/)?.[1];
     products.push(
@@ -60,7 +74,7 @@ export function parseEdiyaPage(html: string, category: number, today: string): P
           brand: 'ediya',
           name,
           ...(variant ? { variant } : {}),
-          category: isDrink ? '음료' : foodCategory(name),
+          category: productCategory,
           ...(amount ? { size: { amount, unit: isDrink ? ('mL' as const) : ('g' as const) } } : {}),
           nutrition,
           caffeine,
