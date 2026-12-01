@@ -28,7 +28,6 @@ h1{font:400 clamp(28px,3.2vw,52px)/1.2 var(--display);letter-spacing:-.025em}
 h2{font-size:18px;font-weight:700;letter-spacing:-.045em}
 h3{font-size:18px;font-weight:500;letter-spacing:-.035em}
 a{color:inherit;text-decoration:none}
-a:hover{text-decoration:underline;text-underline-offset:4px}
 :where(a,summary):focus-visible{outline:3px solid var(--focus);outline-offset:3px;position:relative;z-index:2}
 small,.meta,.bio,footer{font-size:13px;color:var(--muted)}
 header,.between,.toolbar,.heading-line,.card-foot{display:flex;align-items:center;justify-content:space-between;gap:16px}
@@ -37,12 +36,12 @@ header{min-height:70px}
 .logo img{display:block;width:96px;height:auto}
 nav{display:flex;align-items:center;flex-wrap:wrap;gap:0 20px}
 nav a,.primary,.nav,.text-link,.guide-link,.source-link,.more{display:inline-flex;align-items:center;min-height:44px;font-size:14px}
-nav a[aria-current]{font-weight:700;text-decoration:underline;text-decoration-color:var(--signature);text-decoration-thickness:3px;text-underline-offset:6px}
+nav a[aria-current]{font-weight:700}
 .page-title,.heading-line{margin:clamp(24px,3.4vw,52px) 0 20px}
 .heading-line h1{max-width:80%}
 .store-tabs{flex-wrap:nowrap;overflow-x:auto;gap:0 20px;border-bottom:1px solid var(--line);padding:4px}
-.store-tabs a{flex:none;justify-content:center;min-width:var(--target);padding:0 8px;border-bottom:3px solid transparent;font-size:17px}
-.store-tabs a[aria-current]{border-color:var(--signature);text-decoration:none}
+.store-tabs a{flex:none;justify-content:center;min-width:var(--target);padding:0 8px;color:var(--muted);font-size:17px}
+.store-tabs a[aria-current]{color:var(--pressed);font-weight:750}
 .menu-groups{width:100%;gap:8px}
 .menu-groups a{font-size:14px}
 .brand-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));max-width:860px;align-items:start;gap:12px 8px;margin:20px 0}
@@ -54,7 +53,7 @@ nav a[aria-current]{font-weight:700;text-decoration:underline;text-decoration-co
 .brand-list small{display:block;font-size:11px}
 .workspace{margin-top:18px}
 .filters{display:flex;flex-wrap:wrap;align-items:center;gap:12px 36px;margin-bottom:28px}
-.filters h2,.sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.filters > h2,.sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
 .choices,.guide-tabs{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
 .choices a,.guide-tabs a,.primary,.more,.text-link,.nav,.guide-link,.source-link{
   display:inline-flex;align-items:center;justify-content:center;min-width:var(--target);min-height:var(--target);
@@ -93,8 +92,6 @@ nav a[aria-current]{font-weight:700;text-decoration:underline;text-decoration-co
 .card-foot b{order:-1;font-size:26px}
 .unit{font-size:13px;font-weight:500;margin-left:2px}
 .product-list:not(:has(.picture .product-photo)) .picture{display:none}
-.product:hover{text-decoration:none}
-.product:hover h3{text-decoration:underline;text-underline-offset:4px}
 .product-list:not(:has(.picture .product-photo)) .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px}
 .product-list:not(:has(.picture .product-photo)) .product{padding:14px 16px}
 .product-list:not(:has(.picture .product-photo)) .promo-tags{position:static;margin-bottom:4px}
@@ -179,8 +176,6 @@ footer{margin-top:52px;border-top:1px solid var(--line);padding-top:14px}
 .kind-group h2{margin-bottom:12px}
 .kind-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(160px,100%),1fr));gap:16px}
 .kind-tile{display:flex;flex-direction:column;gap:2px;background:var(--surface);border-radius:18px;overflow:hidden;padding-bottom:14px}
-.kind-tile:hover{text-decoration:none}
-.kind-tile:hover strong{text-decoration:underline;text-underline-offset:4px}
 .kind-tile strong{padding:10px 14px 0;font-weight:600}
 .kind-tile small{padding:0 14px;color:var(--muted)}
 @media(max-width:760px){.kind-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
@@ -194,7 +189,7 @@ header nav a{font-weight:550;color:var(--muted)}
 header nav a[aria-current]{color:var(--ink)}
 .store-shelf{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;border:0;padding:0;overflow:visible}
 .store-shelf a{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;min-height:132px;padding:16px 18px;border:0;border-radius:16px;background:var(--surface);font-weight:650;overflow:hidden}
-.store-shelf a[aria-current]::after{content:"";position:absolute;bottom:0;left:18px;right:18px;height:3px;background:var(--signature)}
+.store-shelf a[aria-current]{background:#E4E8F0;color:var(--pressed);font-weight:750}
 .store-cover{position:absolute;inset:0 0 8px 24%;z-index:-1;display:grid;place-items:center;mix-blend-mode:multiply}
 .store-cover img{width:100%;height:100%;object-fit:contain}
 .store-cover .photo-missing{display:none}
@@ -232,7 +227,6 @@ footer{padding-block:20px;font-size:12px}
   .store-shelf{gap:4px}
   .store-shelf a{align-items:center;min-height:92px;padding:4px 1px 8px;border-radius:12px;font-size:14px}
   .store-cover{inset:3px 0 25px}
-  .store-shelf a[aria-current]::after{left:10px;right:10px}
   .catalog-count{font-size:19px}
   .catalog-count small{display:block;font-size:10px;text-align:center;margin:3px 0 0}
   .brand-list{display:flex;flex-wrap:nowrap;overflow-x:auto;align-items:flex-start;gap:12px;max-width:100%;padding:5px 3px;margin:12px 0}
@@ -249,20 +243,38 @@ footer{padding-block:20px;font-size:12px}
   .band-stage{max-width:100%}
 }
 
-/* A store aisle, its product types, and the scoring goal are separate controls. */
-.filters{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
-.menu-groups{justify-content:flex-start;white-space:nowrap;scroll-padding-inline:4px}
-.kind-choices{
-  display:flex;gap:6px;min-width:0;overflow-x:auto;padding:4px;
-  scrollbar-width:thin;scrollbar-color:var(--line) transparent;overscroll-behavior-x:contain
+.filters{display:block;padding:0;background:transparent}
+.kind-trigger,.kind-panel button{font:inherit;color:inherit;cursor:pointer}
+.kind-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 16px;border:0;border-radius:16px;background:var(--surface);text-align:left}
+.kind-trigger strong{font-size:17px}
+.kind-change{font-size:13px;font-weight:600;padding:5px 12px;border-radius:20px;background:var(--paper)}
+.kind-direct,.kind-items{display:grid;gap:6px}
+.kind-direct{grid-template-columns:repeat(auto-fit,minmax(min(130px,45%),1fr));max-width:620px}
+.kind-direct a,.kind-items a{display:grid;place-items:center;text-align:center;min-height:44px;padding:6px;border:1px solid var(--line);border-radius:24px;font-size:14px}
+.kind-direct a[aria-current],.kind-items a[aria-current]{background:var(--ink);border-color:var(--ink);color:white}
+.kind-dialog{padding:0;border:0;border-radius:24px;width:min(580px,94vw);max-width:none;color:var(--ink);background:white}
+.kind-dialog::backdrop{background:rgb(20 27 38 / 42%)}
+body:has(.kind-dialog[open]){overflow:hidden}
+.kind-panel{padding:20px}
+.kind-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.kind-heading h2{font:400 26px/1.2 var(--display)}
+.kind-heading button{position:relative;width:44px;height:44px;background:var(--surface);border:0;border-radius:50%}
+.kind-heading button::before,.kind-heading button::after{content:"";position:absolute;inset:50% auto auto 50%;width:16px;height:2px;background:currentColor;transform:translate(-50%,-50%) rotate(45deg)}
+.kind-heading button::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.kind-directory{display:grid;grid-template-columns:108px minmax(0,1fr);gap:14px;height:min(420px,58dvh)}
+.kind-index,.kind-items{overflow-y:auto;overscroll-behavior:contain;padding:4px}
+.kind-index{display:flex;flex-direction:column;background:var(--surface);border-radius:14px}
+.kind-index button{min-height:44px;border:0;border-radius:10px;background:transparent;font-size:14px}
+.kind-index button[aria-pressed=true]{font-weight:750;color:var(--pressed);background:var(--paper)}
+.kind-items{grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}
+.kind-panel :focus-visible,.kind-trigger:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+@media(max-width:760px){
+  .kind-dialog{width:100%;margin:auto 0 0;border-radius:24px 24px 0 0}
+  .kind-panel{padding:16px 16px max(18px,env(safe-area-inset-bottom))}
+  .kind-directory{grid-template-columns:84px minmax(0,1fr);gap:6px}
+  .brand-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;gap:8px}
+  .brand-list a{min-width:0;white-space:normal}
 }
-.kind-choices a{
-  display:grid;place-items:center;flex:none;min-height:44px;padding:6px 16px;
-  border:1px solid var(--line);border-radius:var(--pill-radius);background:var(--paper);
-  font:500 14px/1.3 var(--sans);color:var(--ink);white-space:nowrap
-}
-.kind-choices a[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.kind-choices a:focus-visible{outline-offset:-3px}
 .goal-rail{
   display:flex;flex-wrap:nowrap;gap:0;width:fit-content;max-width:100%;min-width:0;
   padding:4px;overflow-x:auto;border-radius:var(--pill-radius);background:var(--surface)
@@ -270,6 +282,23 @@ footer{padding-block:20px;font-size:12px}
 .goal-rail a{flex:1 0 auto;min-height:44px;padding:6px 14px;border:0;background:transparent;white-space:nowrap}
 .goal-rail a:focus-visible{outline-offset:-3px}
 .scorebox .goal-rail{background:var(--paper)}
+@media (hover:hover) and (pointer:fine){
+  :root{--hover-blue:#0072BB}
+  header nav a:hover,.store-tabs a:hover,.brand-list a:hover,.choices a:hover,.guide-tabs a:hover,
+  .kind-trigger:hover,.kind-heading button:hover,.kind-index button:hover,.kind-direct a:hover,
+  .kind-items a:hover,.text-link:hover,.nav:hover,.guide-link:hover,.source-link:hover,
+  summary:hover,.product:hover h3,.kind-tile:hover strong{color:var(--hover-blue)}
+  .brand-list a:hover i,.product:hover,.kind-tile:hover{border-color:var(--hover-blue)}
+  .choices a[aria-current]:hover,.guide-tabs a[aria-current]:hover,
+  .kind-direct a[aria-current]:hover,.kind-items a[aria-current]:hover,
+  .primary:hover,.more:hover{color:var(--signature)}
+  .logo:hover{opacity:.78}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  :where(a,button,summary,.brand-list i){transition:color 140ms ease-out,border-color 140ms ease-out}
+  :is(.product,.kind-tile) .product-photo{transition:transform 160ms ease-out}
+  :is(.product,.kind-tile):hover .product-photo{transform:scale(1.035)}
+}
 @media(max-width:760px){
   .goal-rail a{padding-inline:8px;font-size:13px}
   .goal-rail{width:100%}

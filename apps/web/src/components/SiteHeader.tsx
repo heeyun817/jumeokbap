@@ -12,7 +12,7 @@ export function SiteHeader({ current, query = '' }: { current: Section; query?: 
   return (
     <header>
       <Link className="logo" href="/">
-        <Image src="/jumeokbap-logo.webp" alt="주먹밥 홈" width={348} height={234} unoptimized />
+        <Image src="/jumeokbap-round.webp" alt="주먹밥 홈" width={420} height={129} unoptimized />
       </Link>
       <nav aria-label="주 메뉴">
         {link('home', '/', '매장 탐색')}

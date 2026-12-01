@@ -19,13 +19,6 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
   const picks = ranked.filter((r) => r.rank !== null).slice(0, PICKS);
   const brands = selection.store === 'all' ? [] : brandsOfStoreType(selection.store);
   const goalName = GOALS.find((g) => g.id === selection.goal)!.name;
-  // Many kinds: show the store's menu groups (카페: 커피, 논커피, 식사...) as tabs and only the open group's kinds.
-  const groupMenus = options.length > 7 && groups.length > 1;
-  const activeGroup = groups.find((g) => g.kinds.includes(menu))?.name;
-  const visibleOptions = groupMenus
-    ? groups.find((g) => g.name === activeGroup)?.kinds ?? [menu]
-    : options;
-
   return (
     <>
       <SiteHeader current="home" query={query()} />
@@ -77,17 +70,8 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
       <div className="workspace">
         <aside className="filters">
           <h2>탐색 조건</h2>
-          {groupMenus && (
-            <nav className="menu-groups store-tabs" aria-label="상품 종류 묶음">
-              {groups.map((group) => (
-                <Link key={group.name} href={`/${query({}, { menu: activeGroup === group.name ? menu : group.kinds[0]! })}`} aria-current={activeGroup === group.name ? 'true' : undefined}>
-                  {group.name}
-                </Link>
-              ))}
-            </nav>
-          )}
-          <KindChoices key={`${selection.store}/${selection.brand}/${activeGroup ?? ''}`} current={menu}
-            options={visibleOptions.map(name => ({ name, href: `/${query({}, { menu: name })}` }))} />
+          <KindChoices current={menu} groups={groups}
+            options={options.map(name => ({ name, href: `/${query({}, { menu: name })}` }))} />
         </aside>
 
         <section aria-labelledby="picks-title">
