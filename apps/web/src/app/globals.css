@@ -91,14 +91,6 @@ nav a[aria-current]{font-weight:700}
 .card-foot b,.score{font-weight:800;letter-spacing:-.035em;line-height:1.15}
 .card-foot b{order:-1;font-size:26px}
 .unit{font-size:13px;font-weight:500;margin-left:2px}
-.product-list:not(:has(.picture .product-photo)) .picture{display:none}
-.product-list:not(:has(.picture .product-photo)) .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px}
-.product-list:not(:has(.picture .product-photo)) .product{padding:14px 16px}
-.product-list:not(:has(.picture .product-photo)) .promo-tags{position:static;margin-bottom:4px}
-.product-list:not(:has(.picture .product-photo)) .promo-tags:not(:has(.position)){margin:0}
-.product-list:not(:has(.picture .product-photo)) .product-copy{padding:0;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px}
-.product-list:not(:has(.picture .product-photo)) .card-foot{grid-column:2;grid-row:1/4;align-self:center;flex-direction:column;align-items:flex-end;gap:2px;margin:0}
-.product-list:not(:has(.picture .product-photo)) .pack-size{grid-column:1}
 .guide-tabs{margin:12px 0}
 .toolbar{flex-wrap:wrap;gap:4px 16px;padding:7px 0}
 .empty-state{padding:32px 0}
@@ -153,7 +145,6 @@ footer{margin-top:52px;border-top:1px solid var(--line);padding-top:14px}
   .choices a,.guide-tabs a{padding-inline:12px}
   .primary{margin:0;width:100%}
   .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
-  .product-list:not(:has(.picture .product-photo)) .product-grid{grid-template-columns:minmax(0,1fr);gap:6px}
   .product h3{font-size:15px}
   .card-foot{flex-wrap:wrap;gap:3px 8px;font-size:12px}
   .card-foot b{font-size:22px}
@@ -208,8 +199,6 @@ header nav a[aria-current]{color:var(--ink)}
 .product-copy{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:16px}
 .product h3{font-weight:650;line-height:1.38;margin:3px 0 6px}
 .card-foot{align-self:stretch;margin-top:auto;padding-top:12px;justify-content:space-between}
-.product-list:not(:has(.picture .product-photo)) .card-foot{padding:0}
-.product-list:not(:has(.picture .product-photo)) .product-copy{align-items:stretch}
 .kind-tile .picture{margin-bottom:3px}
 .kind-group{margin-top:36px}
 .store-tabs + .choices{margin-top:16px}
