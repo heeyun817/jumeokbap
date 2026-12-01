@@ -18,7 +18,8 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
   const picks = ranked.filter((r) => r.rank !== null).slice(0, PICKS);
   const brands = selection.store === 'all' ? [] : brandsOfStoreType(selection.store);
   const goalName = GOALS.find((g) => g.id === selection.goal)!.name;
-  const groupMenus = (selection.store === 'convenience' || selection.store === 'restaurant') && options.length > 7;
+  // Many kinds: show their groups (식사, 커피, 과자·안주...) as tabs and only the open group's kinds.
+  const groupMenus = options.length > 7;
   const available = KINDS.filter((kind) => (options as readonly string[]).includes(kind.name));
   const activeGroup = available.find((kind) => kind.name === menu)?.group;
   const visibleOptions = groupMenus
@@ -87,7 +88,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
           )}
           <div className="choices" role="group" aria-label="카테고리 선택">
             {visibleOptions.map((category) => (
-              <Link key={category} href={`/${selection.store === 'all' ? toQuery(selection, {}, { category }) : query({}, { menu: category })}`} aria-current={menu === category ? 'true' : undefined}>
+              <Link key={category} href={`/${query({}, { menu: category })}`} aria-current={menu === category ? 'true' : undefined}>
                 {category}
               </Link>
             ))}

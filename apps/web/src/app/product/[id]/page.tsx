@@ -33,8 +33,8 @@ export default async function ProductPage({ params, searchParams }: Props) {
   const notes = describeProduct(product);
   const brand = getBrand(product.stores[0] as BrandId);
   const missing = NUTRIENT_ROWS.filter((r) => product.nutrition[r.key] === null).map((r) => r.label);
-  const menu = productMenu(product, brand.storeType);
-  const backQuery = `?brand=${brand.id}&category=${product.category}&menu=${encodeURIComponent(menu)}&goal=${goal}`;
+  const menu = productMenu(product);
+  const backQuery = `?brand=${brand.id}&menu=${encodeURIComponent(menu)}&goal=${goal}`;
 
   return (
     <>
