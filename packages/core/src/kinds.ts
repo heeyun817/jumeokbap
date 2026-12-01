@@ -406,6 +406,8 @@ const BREAD_BY_TYPE: readonly [RegExp, KindId][] = [
 ];
 
 function breadKind(product: Item): KindId {
+  // A donut is a donut whatever it is called ("던킨 카페모카롤", "베리머치 퍼프").
+  if (/도넛/.test(product.foodType ?? '')) return 'donut';
   const byName = BREAD_BY_NAME.find(([pattern]) => pattern.test(product.name))?.[1];
   if (byName) return byName;
   return BREAD_BY_TYPE.find(([pattern]) => pattern.test(product.foodType ?? ''))?.[1] ?? 'bread';

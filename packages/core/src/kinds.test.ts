@@ -204,6 +204,10 @@ describe('kindOf for snacks and desserts', () => {
     expect(kindOf(bakery('크리미단팥빵', '앙금빵'))).toBe('sweet-bread');
     expect(kindOf(bakery('추억의소시지빵', '소세지빵'))).toBe('savory-bread');
     expect(kindOf(bakery('찹쌀도넛', '도넛'))).toBe('donut');
+    // Filed as donuts in the DB, whatever the name says.
+    expect(kindOf(bakery('던킨 카페모카롤', '도넛'))).toBe('donut');
+    expect(kindOf(bakery('베리머치 퍼프', '도넛'))).toBe('donut');
+    expect(kindOf(bakery('슈크림브륄레', '도넛'))).toBe('donut');
     expect(kindOf(bakery('씨앗깜파뉴', '기타빵'))).toBe('hard-bread');
     expect(kindOf(bakery('밤이통통마들렌', '머핀'))).toBe('baked');
     expect(kindOf(bakery('팥붕어빵', '기타 빵'))).toBe('bread');
