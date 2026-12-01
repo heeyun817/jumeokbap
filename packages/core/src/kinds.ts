@@ -111,6 +111,12 @@ const STORE_MENU_RULES: Record<StoreType | 'all', readonly MenuGroupRule[]> = {
     { name: '디저트', groups: ['디저트'] },
     { name: '음료', groups: ['커피', '음료', '유제품'] },
   ],
+  chicken: [
+    { name: '치킨', kinds: ['chicken'] },
+    { name: '사이드', groups: ['식사', '단백질 간식', '과자·안주'] },
+    { name: '디저트', groups: ['디저트'] },
+    { name: '음료', groups: ['커피', '음료', '유제품'] },
+  ],
   restaurant: [
     { name: '식사', groups: ['식사'] },
     { name: '디저트', groups: ['디저트', '과자·안주', '단백질 간식'] },
@@ -232,7 +238,7 @@ const KIND_BY_TYPE: readonly [RegExp, KindId | ((p: Item) => KindId)][] = [
   [/^우유|유당분해|강화우유/, 'milk'],
   [/가공우유|가공유/, (p) => (PROTEIN_WORDS.test(p.name) ? 'protein-drink' : 'flavored-milk')],
   [/두유/, 'soy-milk'],
-  [/치즈/, 'cheese'],
+  [/^치즈$|자연치즈|가공치즈/, 'cheese'],
   [/달걀|메추리알/, 'egg'],
   [/커피|원두/, (p) => coffeeKind(p)],
   [/액상차|고형차|침출차/, 'tea'],
@@ -256,7 +262,9 @@ const KIND_BY_TYPE: readonly [RegExp, KindId | ((p: Item) => KindId)][] = [
   [/어묵|어육/, 'fishcake'],
   [/육포|건어포|건어물|순대|골뱅이/, 'anju'],
   [/두부/, 'tofu'],
-  [/양념육|기타 식육가공품|반찬|조림|찜|함박|미트볼|크로켓|연어|고등어|참치|수산가공품|^치킨$|^전$/, (p) => meatKind(p.name)],
+  // Chicken chains' chicken ("뿌링클", "레드콤보") and packs the DB files as 치킨.
+  [/^치킨$|닭튀김|닭다리튀김|닭다리구이/, 'chicken'],
+  [/양념육|기타 식육가공품|반찬|조림|찜|함박|미트볼|크로켓|연어|고등어|참치|수산가공품|^전$/, (p) => meatKind(p.name)],
   [/과일가공품|서류가공품|옥수수/, 'fruit'],
 ];
 

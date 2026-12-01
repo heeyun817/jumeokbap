@@ -3,6 +3,7 @@ import { fetchDominosPhotos } from './dominos';
 import { fetchLotteriaPhotos } from './lotteria';
 import type { PhotoEntry } from './match';
 import { fetchMcdonaldsPhotos } from './mcdonalds';
+import { fetchKyochonPhotos } from './kyochon';
 import { fetchPizzaschoolPhotos } from './pizzaschool';
 
 /**
@@ -14,4 +15,5 @@ export const PHOTO_SOURCES: Partial<Record<BrandId, () => Promise<PhotoEntry[]>>
   mcdonalds: fetchMcdonaldsPhotos,
   dominos: fetchDominosPhotos,
   pizzaschool: fetchPizzaschoolPhotos,
+  kyochon: fetchKyochonPhotos,
 };

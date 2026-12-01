@@ -48,6 +48,8 @@ export const MFDS_BRANDS: readonly { maker: string; brand: BrandId }[] = [
   { maker: '프랭크버거', brand: 'frank' },
   // Not in the DB; its own site is read instead (sites/subway.ts).
   { maker: '서브웨이', brand: 'subway' },
+  // Not in the DB either; its site has nutrition per 100 g (sites/bhc.ts).
+  { maker: 'bhc', brand: 'bhc' },
 ];
 
 /**

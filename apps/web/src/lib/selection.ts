@@ -38,7 +38,7 @@ export const kindParam = (params: SearchParams): KindId | undefined => {
 };
 
 /** The category a store type is mostly about, used until the user picks one. */
-export const DEFAULT_CATEGORY: Record<StoreType | 'all', Category> = { all: '식사', convenience: '식사', burger: '식사', cafe: '음료', restaurant: '식사', pizza: '식사' };
+export const DEFAULT_CATEGORY: Record<StoreType | 'all', Category> = { all: '식사', convenience: '식사', burger: '식사', cafe: '음료', restaurant: '식사', pizza: '식사', chicken: '식사' };
 
 export function parseSelection(params: SearchParams): Selection {
   const brandParam = first(params.brand);

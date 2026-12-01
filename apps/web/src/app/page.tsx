@@ -10,9 +10,9 @@ import { scopeLabel } from '@/lib/view';
 
 import { browse } from './_browse';
 
-const STORE_TABS: (StoreType | 'all')[] = ['all', 'cafe', 'convenience', 'burger', 'pizza', 'restaurant'];
+const STORE_TABS: (StoreType | 'all')[] = ['all', 'cafe', 'convenience', 'burger', 'pizza', 'chicken', 'restaurant'];
 const PICKS = 8;
-const storeCovers = { cafe: ['mega', '헤이즐넛라떼'], convenience: ['cu', '한돈불백정식'], burger: ['mcdonalds', '더블쿼터파운더치즈 버거'], pizza: ['pizzaschool', '페퍼로니피자'], restaurant: ['subway', '그린 샐러드'] } as const;
+const storeCovers = { cafe: ['mega', '헤이즐넛라떼'], convenience: ['cu', '한돈불백정식'], burger: ['mcdonalds', '더블쿼터파운더치즈 버거'], pizza: ['pizzaschool', '페퍼로니피자'], chicken: ['bhc', '뿌링클'], restaurant: ['subway', '그린 샐러드'] } as const;
 
 export default async function Home({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const { selection, data, ranked, menu, options, groups, query } = await browse(await searchParams);

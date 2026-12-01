@@ -21,6 +21,7 @@ import { fetchConvenienceGoods } from './sources/convenience';
 import { fetchCuProducts } from './sources/cu';
 import { MFDS_BRANDS, fetchBrand } from './sources/mfds';
 import { PIZZA_BRANDS, fetchPizzaBrand } from './sources/pizza';
+import { CHICKEN_BRANDS, fetchChickenBrand } from './sources/chicken';
 import { diffProducts, looksBroken, serializeProducts } from './store';
 
 interface Job {
@@ -47,6 +48,12 @@ function jobs(key: string): Job[] {
     ...PIZZA_BRANDS.map((spec): Job => ({
       brand: spec.brand,
       collect: () => fetchPizzaBrand(key, spec),
+      ...(PHOTO_SOURCES[spec.brand] ? { photos: PHOTO_SOURCES[spec.brand] } : {}),
+    })),
+    // Chicken chains in the public DB: per 100 g; only items on the brand's menu page are kept.
+    ...CHICKEN_BRANDS.map((spec): Job => ({
+      brand: spec.brand,
+      collect: () => fetchChickenBrand(key, spec),
       ...(PHOTO_SOURCES[spec.brand] ? { photos: PHOTO_SOURCES[spec.brand] } : {}),
     })),
     { brand: 'cu', collect: () => fetchCuProducts(key) },

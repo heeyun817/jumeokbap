@@ -178,14 +178,14 @@ header{border-bottom:1px solid var(--line);min-height:80px}
 header nav{gap:clamp(12px,2vw,32px)}
 header nav a{font-weight:550;color:var(--muted)}
 header nav a[aria-current]{color:var(--ink)}
-.store-shelf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;border:0;padding:0;overflow:visible}
+.store-shelf{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;border:0;padding:0;overflow:visible}
 .store-shelf a{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;min-height:132px;padding:16px 18px;border:0;border-radius:16px;background:var(--surface);font-weight:650;overflow:hidden}
 .store-shelf a[aria-current]{background:#E4E8F0;color:var(--pressed);font-weight:750}
 .store-cover{position:absolute;inset:0 0 8px 24%;z-index:-1;display:grid;place-items:center;mix-blend-mode:multiply}
 .store-cover img{width:100%;height:100%;object-fit:contain}
 .store-cover .photo-missing{display:none}
-.catalog-count{margin:auto 0;font-size:clamp(24px,2.5vw,40px);font-weight:750;letter-spacing:-.05em;line-height:1}
-.catalog-count small{margin-left:4px;font-size:12px;letter-spacing:0}
+.catalog-count{margin:auto 0;font-size:clamp(20px,2.1vw,32px);white-space:nowrap;font-weight:750;letter-spacing:-.05em;line-height:1}
+.catalog-count small{margin-left:3px;font-size:11px;letter-spacing:0}
 .brand-list{margin:20px 0 12px}
 .workspace{margin-top:26px}
 .filters{background:var(--surface);border-radius:var(--card-radius);padding:16px 20px;gap:12px 24px;margin-bottom:32px}
@@ -216,7 +216,7 @@ footer{padding-block:20px;font-size:12px}
   .store-shelf{gap:4px}
   .store-shelf a{align-items:center;min-height:92px;padding:4px 1px 8px;border-radius:12px;font-size:14px}
   .store-cover{inset:3px 0 25px}
-  .catalog-count{font-size:19px}
+  .catalog-count{font-size:14px;letter-spacing:-.06em}
   .catalog-count small{display:block;font-size:10px;text-align:center;margin:3px 0 0}
   .brand-list{display:flex;flex-wrap:nowrap;overflow-x:auto;align-items:flex-start;gap:12px;max-width:100%;padding:5px 3px;margin:12px 0}
   .brand-list a{flex:0 0 auto;min-width:56px;white-space:nowrap;font-size:12px}
