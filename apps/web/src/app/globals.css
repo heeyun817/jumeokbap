@@ -181,8 +181,8 @@ header nav a[aria-current]{color:var(--ink)}
 .store-shelf{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;border:0;padding:0;overflow:visible}
 .store-shelf a{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;min-height:132px;padding:16px 18px;border:0;border-radius:16px;background:var(--surface);font-weight:650;overflow:hidden}
 .store-shelf a[aria-current]{background:#E4E8F0;color:var(--pressed);font-weight:750}
-.store-cover{position:absolute;inset:0 0 8px 24%;z-index:-1;display:grid;place-items:center;mix-blend-mode:multiply}
-.store-cover img{width:100%;height:100%;object-fit:contain}
+.store-cover{position:absolute;inset:8px 6px 40px 22%;z-index:-1;display:grid;place-items:center;mix-blend-mode:multiply}
+.store-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .store-cover .photo-missing{display:none}
 .catalog-count{margin:auto 0;font-size:clamp(20px,2.1vw,32px);white-space:nowrap;font-weight:750;letter-spacing:-.05em;line-height:1}
 .catalog-count small{margin-left:3px;font-size:11px;letter-spacing:0}
