@@ -128,8 +128,14 @@ export const METRICS: Record<MetricId, Metric & { curve: Record<Category, Curve>
   },
 };
 
+/** What a score is made of: metrics and the points each is worth. Weights add up to 100. */
+export type Criteria = readonly { metric: MetricId; weight: number }[];
+
+/** Every metric, in the order a criteria editor lists them. */
+export const METRIC_IDS = Object.keys(METRICS) as MetricId[];
+
 /** Components and weights per goal. Weights add up to 100. */
-export const GOAL_COMPONENTS: Record<GoalId, readonly { metric: MetricId; weight: number }[]> = {
+export const GOAL_COMPONENTS: Record<GoalId, Criteria> = {
   'weight-loss': [
     { metric: 'kcal', weight: 50 },
     { metric: 'proteinDensity', weight: 30 },
@@ -154,6 +160,29 @@ export const GOAL_COMPONENTS: Record<GoalId, readonly { metric: MetricId; weight
     { metric: 'proteinDensity', weight: 40 },
   ],
 };
+
+/**
+ * Criteria from weights a person chose. Weights are relative, so 2:1 means the same as 60:30.
+ * They are scaled to points that add up to exactly 100 (largest remainder rounding), and
+ * metrics at 0 are left out. Returns null when no metric has any weight.
+ */
+export function customCriteria(weights: Partial<Record<MetricId, number>>): Criteria | null {
+  const picked = METRIC_IDS.flatMap((metric) => {
+    const weight = weights[metric] ?? 0;
+    return Number.isFinite(weight) && weight > 0 ? [{ metric, weight }] : [];
+  });
+  const total = picked.reduce((sum, p) => sum + p.weight, 0);
+  if (total === 0) return null;
+  const parts = picked.map((p) => {
+    const exact = (p.weight / total) * 100;
+    return { metric: p.metric, weight: Math.floor(exact), remainder: exact - Math.floor(exact) };
+  });
+  const short = 100 - parts.reduce((sum, p) => sum + p.weight, 0);
+  for (const part of [...parts].sort((a, b) => b.remainder - a.remainder).slice(0, short)) part.weight += 1;
+  return parts.filter((p) => p.weight > 0).map(({ metric, weight }) => ({ metric, weight }));
+}
+
+const componentsOf = (by: GoalId | Criteria): Criteria => (typeof by === 'string' ? GOAL_COMPONENTS[by] : by);
 
 /** Reads a curve at `x`, interpolating linearly between points. */
 export function evaluateCurve(curve: Curve, x: number): number {
@@ -184,12 +213,12 @@ export type ScoreResult =
   | { scored: false; missing: (keyof Nutrition)[] };
 
 /**
- * Scores a product for a goal. Each component is rounded to whole points and the
- * total is their sum, so a breakdown like "42 + 32 + 8 = 82" always adds up.
+ * Scores a product for a goal, or for criteria a person chose. Each component is rounded
+ * to whole points and the total is their sum, so a breakdown like "42 + 32 + 8 = 82" always adds up.
  */
-export function scoreProduct(product: Product, goal: GoalId): ScoreResult {
+export function scoreProduct(product: Product, by: GoalId | Criteria): ScoreResult {
   const n = product.nutrition;
-  const parts = GOAL_COMPONENTS[goal];
+  const parts = componentsOf(by);
   const missing = new Set<keyof Nutrition>();
   for (const { metric } of parts) {
     for (const key of METRICS[metric].needs) if (n[key] === null) missing.add(key);
@@ -213,12 +242,12 @@ export interface RankedProduct {
 }
 
 /**
- * Ranks products for a goal, highest score first. Equal scores share a rank.
+ * Ranks products for a goal (or chosen criteria), highest score first. Equal scores share a rank.
  * Products that cannot be scored come last, in their original order.
  * Callers should pass products from a single category.
  */
-export function rankProducts(products: readonly Product[], goal: GoalId): RankedProduct[] {
-  const results = products.map((product) => ({ product, result: scoreProduct(product, goal) }));
+export function rankProducts(products: readonly Product[], by: GoalId | Criteria): RankedProduct[] {
+  const results = products.map((product) => ({ product, result: scoreProduct(product, by) }));
   const scored = results
     .filter((r): r is { product: Product; result: Extract<ScoreResult, { scored: true }> } => r.result.scored)
     .sort((a, b) => b.result.score - a.result.score);

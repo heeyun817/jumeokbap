@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { GOAL_COMPONENTS, evaluateCurve, rankProducts, scoreProduct, type GoalId } from './scoring';
+import { GOAL_COMPONENTS, customCriteria, evaluateCurve, rankProducts, scoreProduct, type GoalId } from './scoring';
 import { makeProduct } from './testing';
 
 const bigMac = makeProduct();
@@ -124,6 +124,37 @@ describe('scoreProduct', () => {
     // Franchise data often lacks carbs and fat; no goal depends on them.
     const r = scoreProduct(makeProduct({ nutrition: { carbs: null, fat: null } }), 'weight-loss');
     expect(r.scored).toBe(true);
+  });
+});
+
+describe('customCriteria', () => {
+  it('scales relative weights to points that add up to 100', () => {
+    expect(customCriteria({ kcal: 2, sugar: 1 })).toEqual([
+      { metric: 'kcal', weight: 67 },
+      { metric: 'sugar', weight: 33 },
+    ]);
+    expect(customCriteria({ kcal: 50, sugar: 50, sodium: 50 })!.reduce((s, c) => s + c.weight, 0)).toBe(100);
+  });
+
+  it('leaves out metrics at 0, and has nothing to score with when every weight is 0', () => {
+    expect(customCriteria({ protein: 100, sodium: 0 })).toEqual([{ metric: 'protein', weight: 100 }]);
+    expect(customCriteria({ kcal: 0 })).toBeNull();
+    expect(customCriteria({})).toBeNull();
+  });
+
+  it('scores the same as the goal when given the goal\'s own weights', () => {
+    const weights = Object.fromEntries(GOAL_COMPONENTS['muscle-gain'].map((c) => [c.metric, c.weight]));
+    const custom = score(bigMac, 'muscle-gain');
+    const chosen = scoreProduct(bigMac, customCriteria(weights)!);
+    if (!chosen.scored) throw new Error('not scored');
+    const byMetric = (r: typeof custom) => Object.fromEntries(r.components.map((c) => [c.metric, c.points]));
+    expect([chosen.score, byMetric(chosen)]).toEqual([custom.score, byMetric(custom)]);
+  });
+
+  it('needs every nutrient the chosen metrics use', () => {
+    const noSodium = makeProduct({ nutrition: { sodium: null } });
+    expect(scoreProduct(noSodium, customCriteria({ kcal: 1 })!).scored).toBe(true);
+    expect(scoreProduct(noSodium, customCriteria({ kcal: 1, sodium: 1 })!)).toEqual({ scored: false, missing: ['sodium'] });
   });
 });
 
