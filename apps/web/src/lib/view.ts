@@ -42,6 +42,9 @@ export function listedNutrient(criteria: Criteria): NutrientKey {
   return METRIC_NUTRIENT[top.metric];
 }
 
+/** "1팩 기준". Labels that already say 기준 ("100g 기준", per-100 g chicken) are left as they are. */
+export const basis = (text: string) => (text.endsWith('기준') ? text : `${text} 기준`);
+
 export function nutrientText(product: Product, key: NutrientKey): string {
   const row = NUTRIENT_ROWS.find((r) => r.key === key)!;
   const value = product.nutrition[key];
@@ -68,8 +71,8 @@ export function conversionNote(product: Product): string {
   const total = serving.amount === undefined ? '' : `${formatNumber(serving.amount)}${serving.unit}`;
   if (product.source.type === 'mfds-nutrition-db' && total) return `100${serving.unit}당 영양값을 총중량 ${total}으로 환산했어요.`;
   if (product.source.type === 'foodqr' && total) return `포장에 표시된 총 내용량 ${total} 기준 값이에요.`;
-  if (product.source.type === 'brand-site') return `브랜드가 공개한 ${servingText(serving)} 기준 값이에요.`;
-  return `${servingText(serving)} 기준 값이에요.`;
+  if (product.source.type === 'brand-site') return `브랜드가 공개한 ${basis(servingText(serving))} 값이에요.`;
+  return `${basis(servingText(serving))} 값이에요.`;
 }
 
 /** "한 팩의 열량 514kcal로 35/50점, 가장 크게 기여했어요." */
@@ -77,7 +80,7 @@ export function bestReason(product: Product, components: ScoreComponent[]): stri
   // Most points in absolute terms: that is what moved the total the most.
   const best = [...components].sort((a, b) => b.points - a.points)[0];
   if (!best) return '';
-  return `${product.serving.label} 기준 ${best.name} ${formatNumber(best.value)}${best.unit}로 ${best.points}/${best.maxPoints}점, 점수에 가장 크게 기여했어요.`;
+  return `${basis(product.serving.label)} ${best.name} ${formatNumber(best.value)}${best.unit}로 ${best.points}/${best.maxPoints}점, 점수에 가장 크게 기여했어요.`;
 }
 
 export function worstReason(components: ScoreComponent[]): string | null {

@@ -18,7 +18,7 @@ import {
   toggleCompare,
   type SearchParams,
 } from '@/lib/selection';
-import { NUTRIENT_ROWS, SOURCE_LABELS, bestReason, brandName, conversionNote, worstReason } from '@/lib/view';
+import { NUTRIENT_ROWS, SOURCE_LABELS, basis, bestReason, brandName, conversionNote, worstReason } from '@/lib/view';
 
 /** 식약처 권고: 성인 하루 카페인 최대 섭취량. */
 const CAFFEINE_DAILY_MAX = 400;
@@ -122,9 +122,9 @@ export default async function ProductPage({ params, searchParams }: Props) {
           <section className="nutrition-label">
             <div className="between">
               <h2>영양정보</h2>
-              <small>{servingText(product.serving)} 기준</small>
+              <small>{basis(servingText(product.serving))}</small>
             </div>
-            <table aria-label={`${product.serving.label} 기준 영양성분`}>
+            <table aria-label={`${basis(product.serving.label)} 영양성분`}>
               <thead><tr><th scope="col">성분</th><th scope="col">함량</th><th scope="col">1일 기준치 대비</th></tr></thead>
               <tbody>
                 {NUTRIENT_ROWS.map(({ key, label, unit }) => {
