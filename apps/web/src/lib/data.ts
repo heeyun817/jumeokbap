@@ -13,7 +13,7 @@ import {
   type ProductRow,
   type RankedProduct,
 } from '@jumeokbap/core';
-import type { Selection } from './selection';
+import { criteriaOf, type Selection } from './selection';
 
 export interface Catalog {
   products: Product[];
@@ -79,7 +79,12 @@ export function productsFor(selection: Selection, data: Catalog): Product[] {
 }
 
 export function ranking(selection: Selection, data: Catalog): RankedProduct[] {
-  return rankProducts(productsFor(selection, data), selection.goal);
+  return rankProducts(productsFor(selection, data), criteriaOf(selection));
+}
+
+/** The products picked for comparison that are still in the catalog, in the order picked. */
+export function comparedProducts(selection: Pick<Selection, 'compare'>, data: Catalog): Product[] {
+  return selection.compare.flatMap((id) => data.byId.get(id) ?? []);
 }
 
 export function productCount(brand: BrandId, data: Catalog): number {

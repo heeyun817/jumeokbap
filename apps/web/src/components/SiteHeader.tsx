@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 
-type Section = 'home' | 'kinds' | 'ranking' | 'scoring' | 'product';
+type Section = 'home' | 'kinds' | 'ranking' | 'scoring' | 'product' | 'compare';
 
 export function SiteHeader({ current, query = '' }: { current: Section; query?: string }) {
   const link = (section: Section, href: string, label: string) => (

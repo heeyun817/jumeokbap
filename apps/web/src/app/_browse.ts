@@ -1,6 +1,6 @@
 import { CATEGORIES, brandsOfStoreType, getKind, kindOf, menuGroups, rankProducts, type Product } from '@jumeokbap/core';
 import { catalog } from '@/lib/data';
-import { kindParam, parseSelection, toQuery, type SearchParams, type Selection } from '@/lib/selection';
+import { criteriaOf, kindParam, parseSelection, toQuery, type SearchParams, type Selection } from '@/lib/selection';
 
 /** A store type's menu group (커피, 논커피, 식사...) with the kind names it has products for. */
 export interface MenuTab {
@@ -29,7 +29,7 @@ export async function browse(params: SearchParams) {
     const scoped = { ...selection, category: products[0]?.category ?? selection.category };
     return {
       selection: scoped, data, menu: name, options: [name], groups: [] as MenuTab[], kind,
-      ranked: rankProducts(products, selection.goal),
+      ranked: rankProducts(products, criteriaOf(selection)),
       query: (change: Partial<Selection> = {}, extra: Record<string, string> = {}) => toQuery(scoped, change, { kind, ...extra }),
     };
   }
@@ -59,7 +59,7 @@ export async function browse(params: SearchParams) {
   return {
     selection: { ...selection, category: scoringCategory }, data, menu, groups,
     options: options.includes(menu) ? options : [menu, ...options],
-    ranked: rankProducts(products, selection.goal),
+    ranked: rankProducts(products, criteriaOf(selection)),
     query: (change: Partial<Selection> = {}, extra: Record<string, string> = {}) =>
       toQuery({ ...selection, category: scoringCategory }, change, options.includes(menu) ? { menu, ...extra } : extra),
   };

@@ -1,10 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CATEGORIES, GOALS, GOAL_COMPONENTS, METRICS, formatNumber, servingText, type Category, type GoalId } from '@jumeokbap/core';
+import { CATEGORIES, METRICS, formatNumber, servingText, type Category } from '@jumeokbap/core';
+import { CompareTray } from '@/components/CompareTray';
+import { GoalRail } from '@/components/GoalRail';
 import { SiteHeader } from '@/components/SiteHeader';
-import { catalog, ranking } from '@/lib/data';
-import type { SearchParams } from '@/lib/selection';
+import { catalog, comparedProducts, ranking } from '@/lib/data';
+import { criteriaName, criteriaOf, parseSelection, scoringQuery, type SearchParams } from '@/lib/selection';
 import { brandName } from '@/lib/view';
+import { METRIC_LABELS } from '@/lib/weights';
 
 export const metadata: Metadata = { title: '점수 기준' };
 
@@ -20,17 +23,16 @@ function curveLabels(curve: readonly (readonly [number, number])[], unit: string
 
 export default async function ScoringPage({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const params = await searchParams;
-  const goalParam = first(params.goal);
+  const selection = parseSelection(params);
   const categoryParam = first(params.category);
-  const goal: GoalId = GOALS.some((g) => g.id === goalParam) ? (goalParam as GoalId) : 'weight-loss';
   const category: Category = CATEGORIES.includes(categoryParam as Category) ? (categoryParam as Category) : '식사';
-  const goalName = GOALS.find((g) => g.id === goal)!.name;
-  const parts = GOAL_COMPONENTS[goal];
+  const name = criteriaName(selection);
+  const parts = criteriaOf(selection);
+  const here = (change: Parameters<typeof scoringQuery>[1] = {}, next: Category = category) =>
+    `/scoring${scoringQuery(selection, change, { category: next })}`;
+  const data = await catalog();
 
-  const examples = ranking(
-    { store: 'all', brand: 'all', category, goal, categoryChosen: true },
-    await catalog(),
-  )
+  const examples = ranking({ ...selection, store: 'all', brand: 'all', category, categoryChosen: true }, data)
     .filter((r) => r.rank !== null)
     .slice(0, 3);
 
@@ -40,29 +42,27 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
 
   return (
     <>
-      <SiteHeader current="scoring" query={`?goal=${goal}&category=${category}`} />
+      <SiteHeader current="scoring" query={scoringQuery(selection, {}, { category })} />
       <h1 className="page-title">점수 기준</h1>
       <p>구매 단위에 맞춰 환산한 영양값으로 같은 카테고리의 상품을 비교합니다.</p>
 
-      <nav className="guide-tabs goal-rail" aria-label="목적 선택">
-        {GOALS.map((g) => (
-          <Link key={g.id} href={`/scoring?goal=${g.id}&category=${category}`} aria-current={g.id === goal ? 'true' : undefined}>
-            {g.name}
-          </Link>
-        ))}
-      </nav>
+      <GoalRail selection={selection} href={(change) => here(change)} label="목적 선택" />
 
       <div className="guide-layout">
         <section className="allocation">
-          <h2>{goalName} 배점</h2>
-          <p>항목별 점수를 합하면 최대 100점이에요.</p>
+          <h2>{name} 배점</h2>
+          <p>
+            {selection.weights
+              ? '직접 올린 비율대로 100점을 나눴어요. 항목별 구간은 기본 기준과 같아요.'
+              : '항목별 점수를 합하면 최대 100점이에요. 기준 직접 정하기로 배점을 바꿀 수 있어요.'}
+          </p>
           {parts.map(({ metric, weight }) => (
             <div key={metric} className="weight-row">
               <div className="between">
-                <strong>{METRICS[metric].name}</strong>
+                <strong>{METRIC_LABELS[metric].name}</strong>
                 <b>{weight}점</b>
               </div>
-              <meter min={0} max={100} value={weight} aria-label={`${METRICS[metric].name} 배점`} />
+              <meter min={0} max={100} value={weight} aria-label={`${METRIC_LABELS[metric].name} 배점`} />
             </div>
           ))}
         </section>
@@ -72,7 +72,7 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
             <h2>항목별 구간</h2>
             <nav className="guide-tabs" aria-label="카테고리 선택">
               {CATEGORIES.map((c) => (
-                <Link key={c} href={`/scoring?goal=${goal}&category=${c}`} aria-current={c === category ? 'true' : undefined}>
+                <Link key={c} href={here({}, c)} aria-current={c === category ? 'true' : undefined}>
                   {c}
                 </Link>
               ))}
@@ -91,7 +91,7 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
                   const { full, zero } = curveLabels(m.curve[category], m.unit);
                   return (
                     <tr key={metric}>
-                      <th scope="row">{m.name}</th>
+                      <th scope="row">{METRIC_LABELS[metric].name}</th>
                       <td>{full}</td>
                       <td>{zero}</td>
                     </tr>
@@ -105,14 +105,14 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
 
           <section>
             <h2>
-              {category}의 {goalName} 상위 상품
+              {category}의 {name} 상위 상품
             </h2>
             <table>
               <tbody>
                 {examples.map(({ product, result }) => (
                   <tr key={product.id}>
                     <th scope="row">
-                      <Link href={`/product/${product.id}?goal=${goal}`}>{product.name}</Link>
+                      <Link href={`/product/${product.id}${scoringQuery(selection)}`}>{product.name}</Link>
                       <small className="bio">
                         {[brandName(product.stores[0]!), product.variant, servingText(product.serving)]
                           .filter(Boolean)
@@ -126,9 +126,10 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
             </table>
           </section>
 
-          <p className="meta">필수 영양성분이 빠지면 ‘점수 산정 전’으로 표시해요. 같은 점수는 공동 순위예요. 2026.11.26 승인 기준이며 전문가 검증 전입니다.</p>
+          <p className="meta">필수 영양성분이 빠지면 ‘점수 산정 전’으로 표시해요. 같은 점수는 공동 순위예요. 기본 배점과 구간은 2026.11.26 승인 기준이며 전문가 검증 전입니다.</p>
         </div>
       </div>
+      <CompareTray products={comparedProducts(selection, data)} compareHref={`/compare${scoringQuery(selection)}`} clearHref={here({ compare: [] })} />
     </>
   );
 }

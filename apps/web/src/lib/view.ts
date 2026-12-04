@@ -6,7 +6,8 @@ import {
   getBrand,
   servingText,
   type BrandId,
-  type GoalId,
+  type Criteria,
+  type MetricId,
   type NutrientKey,
   type Product,
   type ScoreComponent,
@@ -25,14 +26,21 @@ export const NUTRIENT_ROWS: readonly { key: NutrientKey; label: string; unit: st
   { key: 'cholesterol', label: '콜레스테롤', unit: 'mg' },
 ];
 
-/** The nutrient shown next to each product in a list, per goal. */
-export const GOAL_METRIC: Record<GoalId, NutrientKey> = {
-  'weight-loss': 'kcal',
-  'muscle-gain': 'protein',
-  'low-sugar': 'sugar',
-  'low-sodium': 'sodium',
-  'high-protein': 'protein',
+const METRIC_NUTRIENT: Record<MetricId, NutrientKey> = {
+  kcal: 'kcal',
+  kcalForGain: 'kcal',
+  protein: 'protein',
+  proteinDensity: 'protein',
+  sugar: 'sugar',
+  sodium: 'sodium',
+  satFat: 'satFat',
 };
+
+/** The nutrient shown next to each product in a list: the one the score leans on most. */
+export function listedNutrient(criteria: Criteria): NutrientKey {
+  const top = criteria.reduce((best, part) => (part.weight > best.weight ? part : best));
+  return METRIC_NUTRIENT[top.metric];
+}
 
 export function nutrientText(product: Product, key: NutrientKey): string {
   const row = NUTRIENT_ROWS.find((r) => r.key === key)!;

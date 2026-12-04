@@ -1,10 +1,14 @@
-import type { GoalId, RankedProduct } from '@jumeokbap/core';
+import type { RankedProduct } from '@jumeokbap/core';
 import { ProductCard } from './ProductCard';
+import { COMPARE_MAX, criteriaOf, scoringQuery, toggleCompare, type Selection } from '@/lib/selection';
+import { listedNutrient } from '@/lib/view';
 
 type Props = {
   visible: readonly RankedProduct[];
   ranking: readonly RankedProduct[];
-  goal: GoalId;
+  selection: Selection;
+  /** This page with the comparison changed to `compare`. */
+  compareHref: (compare: string[]) => string;
 };
 
 type Group = { tiedRank: number | null; items: RankedProduct[] };
@@ -15,11 +19,18 @@ type Group = { tiedRank: number | null; items: RankedProduct[] };
  */
 const HEADED_TIE = 5;
 
-export function ProductGrid({ visible, ranking, goal }: Props) {
+export function ProductGrid({ visible, ranking, selection, compareHref }: Props) {
   const counts = new Map<number, number>();
   for (const { rank } of ranking) {
     if (rank !== null) counts.set(rank, (counts.get(rank) ?? 0) + 1);
   }
+  const nutrient = listedNutrient(criteriaOf(selection));
+  const productQuery = scoringQuery(selection);
+  const full = selection.compare.length >= COMPARE_MAX;
+  const compareOf = (id: string) => {
+    const on = selection.compare.includes(id);
+    return on || !full ? { on, href: compareHref(toggleCompare(selection.compare, id)) } : undefined;
+  };
 
   // Keep everything else in one grid; a big tie starts and ends its own full-width section.
   const groups: Group[] = [];
@@ -41,8 +52,9 @@ export function ProductGrid({ visible, ranking, goal }: Props) {
           )}
           <div className="product-grid">
             {items.map(item => (
-              <ProductCard key={item.product.id} ranked={item} goal={goal}
-                tied={item.rank !== null && (counts.get(item.rank) ?? 0) > 1} showRank={tiedRank === null} />
+              <ProductCard key={item.product.id} ranked={item} href={`/product/${item.product.id}${productQuery}`} nutrient={nutrient}
+                tied={item.rank !== null && (counts.get(item.rank) ?? 0) > 1} showRank={tiedRank === null}
+                compare={compareOf(item.product.id)} />
             ))}
           </div>
         </div>

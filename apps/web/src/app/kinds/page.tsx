@@ -1,21 +1,21 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
-  GOALS,
   STORE_TYPES,
   brandsOfStoreType,
   formatNumber,
   menuGroups,
   rankProducts,
-  type GoalId,
   type KindId,
   type Product,
   type StoreType,
 } from '@jumeokbap/core';
+import { CompareTray } from '@/components/CompareTray';
+import { GoalRail } from '@/components/GoalRail';
 import { ProductImage } from '@/components/ProductImage';
 import { SiteHeader } from '@/components/SiteHeader';
-import { catalog } from '@/lib/data';
-import { parseSelection, type SearchParams } from '@/lib/selection';
+import { catalog, comparedProducts } from '@/lib/data';
+import { criteriaOf, parseSelection, scoringQuery, toQuery, type SearchParams, type Selection } from '@/lib/selection';
 
 export const metadata: Metadata = { title: '종류별 모아보기' };
 
@@ -35,16 +35,14 @@ export default async function KindsPage({ searchParams }: { searchParams: Promis
     byKind.get(kind)!.push(p);
   }
   /** The best product with a photo for the chosen goal stands for its kind (else its brand logo). */
-  const coverOf = (products: Product[]) => rankProducts(products, selection.goal).find((r) => r.product.image)?.product ?? products[0]!;
-  const query = (next: { store?: StoreType | 'all'; goal?: GoalId; kind?: KindId } = {}) => {
-    const s = next.store ?? store;
-    const q = new URLSearchParams({ ...(s !== 'all' ? { store: s } : {}), goal: next.goal ?? selection.goal, ...(next.kind ? { kind: next.kind } : {}) });
-    return `?${q}`;
-  };
+  const criteria = criteriaOf(selection);
+  const coverOf = (products: Product[]) => rankProducts(products, criteria).find((r) => r.product.image)?.product ?? products[0]!;
+  const query = (next: { store?: StoreType | 'all'; kind?: KindId } = {}, change: Partial<Selection> = {}) =>
+    toQuery({ ...selection, store: next.store ?? store, brand: 'all', categoryChosen: false }, change, next.kind ? { kind: next.kind } : {});
 
   return (
     <>
-      <SiteHeader current="kinds" />
+      <SiteHeader current="kinds" query={scoringQuery(selection)} />
       <div className="page-title">
         <h1>종류별 모아보기</h1>
       </div>
@@ -58,13 +56,7 @@ export default async function KindsPage({ searchParams }: { searchParams: Promis
           </Link>
         ))}
       </nav>
-      <div className="guide-tabs goal-rail" role="group" aria-label="목적">
-        {GOALS.map((goal) => (
-          <Link key={goal.id} href={`/kinds${query({ goal: goal.id })}`} aria-current={selection.goal === goal.id ? 'true' : undefined}>
-            {goal.name}
-          </Link>
-        ))}
-      </div>
+      <GoalRail selection={selection} href={(change) => `/kinds${query({}, change)}`} />
 
       {menuGroups(store).map((group) => {
         const kinds = group.kinds.filter((k) => (byKind.get(k.id)?.length ?? 0) > 0);
@@ -90,6 +82,7 @@ export default async function KindsPage({ searchParams }: { searchParams: Promis
           </section>
         );
       })}
+      <CompareTray products={comparedProducts(selection, data)} compareHref={`/compare${scoringQuery(selection)}`} clearHref={`/kinds${query({}, { compare: [] })}`} />
     </>
   );
 }

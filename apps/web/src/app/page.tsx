@@ -1,11 +1,13 @@
 import Link from 'next/link';
-import { BRANDS, GOALS, STORE_TYPES, brandsOfStoreType, type StoreType } from '@jumeokbap/core';
+import { BRANDS, STORE_TYPES, brandsOfStoreType, type StoreType } from '@jumeokbap/core';
 import { ProductImage } from '@/components/ProductImage';
 import { ProductGrid } from '@/components/ProductGrid';
+import { CompareTray } from '@/components/CompareTray';
+import { GoalRail } from '@/components/GoalRail';
 import { KindChoices } from '@/components/KindChoices';
 import { SiteHeader } from '@/components/SiteHeader';
-import { productCount } from '@/lib/data';
-import { toQuery, type SearchParams } from '@/lib/selection';
+import { comparedProducts, productCount } from '@/lib/data';
+import { criteriaName, scoringQuery, toQuery, type SearchParams } from '@/lib/selection';
 import { scopeLabel } from '@/lib/view';
 
 import { browse } from './_browse';
@@ -18,7 +20,6 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
   const { selection, data, ranked, menu, options, groups, query } = await browse(await searchParams);
   const picks = ranked.filter((r) => r.rank !== null).slice(0, PICKS);
   const brands = selection.store === 'all' ? [] : brandsOfStoreType(selection.store);
-  const goalName = GOALS.find((g) => g.id === selection.goal)!.name;
   return (
     <>
       <SiteHeader current="home" query={query()} />
@@ -72,24 +73,19 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
           <div className="results-heading">
             <div>
               <h2 id="picks-title">{menu} 상위 상품</h2>
-              <small>{scopeLabel(selection)} / {goalName} 기준</small>
+              <small>{scopeLabel(selection)} / {criteriaName(selection)} 기준</small>
             </div>
             <Link className="primary" href={`/ranking${query()}`}>전체 랭킹 보기</Link>
           </div>
-          <nav className="guide-tabs goal-rail" aria-label="목적 선택">
-            {GOALS.map((goal) => (
-              <Link key={goal.id} href={`/${query({ goal: goal.id })}`} scroll={false} aria-current={selection.goal === goal.id ? 'true' : undefined}>
-                {goal.name}
-              </Link>
-            ))}
-          </nav>
+          <GoalRail selection={selection} href={(change) => `/${query(change)}`} label="목적 선택" />
           {picks.length > 0 ? (
-            <ProductGrid visible={picks} ranking={ranked} goal={selection.goal} />
+            <ProductGrid visible={picks} ranking={ranked} selection={selection} compareHref={(compare) => `/${query({ compare })}`} />
           ) : (
             <p className="empty-state">이 조건에 등록된 상품이 아직 없어요. 다른 브랜드나 카테고리를 골라 보세요.</p>
           )}
         </section>
       </div>
+      <CompareTray products={comparedProducts(selection, data)} compareHref={`/compare${scoringQuery(selection)}`} clearHref={`/${query({ compare: [] })}`} />
     </>
   );
 }

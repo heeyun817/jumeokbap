@@ -1,12 +1,23 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { DAILY_VALUES, GOALS, describeProduct, formatNumber, getBrand, scoreProduct, servingText, type BrandId, type GoalId } from '@jumeokbap/core';
+import { DAILY_VALUES, describeProduct, formatNumber, getBrand, scoreProduct, servingText, type BrandId } from '@jumeokbap/core';
+import { CompareTray } from '@/components/CompareTray';
+import { GoalRail } from '@/components/GoalRail';
 import { ProductImage } from '@/components/ProductImage';
 import { SiteHeader } from '@/components/SiteHeader';
 import { productMenu } from '../../_browse';
-import { catalog } from '@/lib/data';
-import type { SearchParams } from '@/lib/selection';
+import { catalog, comparedProducts } from '@/lib/data';
+import {
+  COMPARE_MAX,
+  criteriaName,
+  criteriaOf,
+  parseSelection,
+  scoringQuery,
+  toQuery,
+  toggleCompare,
+  type SearchParams,
+} from '@/lib/selection';
 import { NUTRIENT_ROWS, SOURCE_LABELS, bestReason, brandName, conversionNote, worstReason } from '@/lib/view';
 
 /** 식약처 권고: 성인 하루 카페인 최대 섭취량. */
@@ -26,19 +37,21 @@ export default async function ProductPage({ params, searchParams }: Props) {
   const product = data.byId.get(id);
   if (!product) notFound();
 
-  const goalParam = Array.isArray(query.goal) ? query.goal[0] : query.goal;
-  const goal: GoalId = GOALS.some((g) => g.id === goalParam) ? (goalParam as GoalId) : 'weight-loss';
-  const goalName = GOALS.find((g) => g.id === goal)!.name;
-  const result = scoreProduct(product, goal);
+  const selection = parseSelection(query);
+  const goalName = criteriaName(selection);
+  const result = scoreProduct(product, criteriaOf(selection));
   const notes = describeProduct(product);
   const brand = getBrand(product.stores[0] as BrandId);
   const missing = NUTRIENT_ROWS.filter((r) => product.nutrition[r.key] === null).map((r) => r.label);
   const menu = productMenu(product);
-  const backQuery = `?brand=${brand.id}&menu=${encodeURIComponent(menu)}&goal=${goal}`;
+  const backQuery = toQuery({ ...selection, store: brand.storeType, brand: brand.id as BrandId, categoryChosen: false }, {}, { menu });
+  const here = (change: Parameters<typeof scoringQuery>[1]) => `/product/${product.id}${scoringQuery(selection, change)}`;
+  const inCompare = selection.compare.includes(product.id);
+  const compareFull = !inCompare && selection.compare.length >= COMPARE_MAX;
 
   return (
     <>
-      <SiteHeader current="product" query={`?goal=${goal}`} />
+      <SiteHeader current="product" query={scoringQuery(selection)} />
       <Link className="nav" href={`/ranking${backQuery}`}>
         {brand.name} {menu} 랭킹
       </Link>
@@ -55,6 +68,14 @@ export default async function ProductPage({ params, searchParams }: Props) {
               {[product.variant, servingText(product.serving)].filter(Boolean).join('  ')}
               {product.price ? `  참고가 ${formatNumber(product.price)}원` : ''}
             </p>
+            {compareFull ? (
+              <p className="compare-full">비교함이 가득 찼어요. {COMPARE_MAX}개까지 담을 수 있어요.</p>
+            ) : (
+              <Link className="compare-button" href={here({ compare: toggleCompare(selection.compare, product.id) })} scroll={false}
+                data-on={inCompare || undefined}>
+                {inCompare ? '비교에서 빼기' : '비교에 담기'}
+              </Link>
+            )}
           </div>
           <div className="band-stage" data-brand={brand.id} aria-hidden="true">
             <ProductImage src={product.image} />
@@ -63,13 +84,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
 
         <div>
           <section className="scorebox">
-            <nav className="guide-tabs goal-rail" aria-label="목적">
-              {GOALS.map((g) => (
-                <Link key={g.id} href={`/product/${product.id}?goal=${g.id}`} aria-current={g.id === goal ? 'true' : undefined} scroll={false}>
-                  {g.name}
-                </Link>
-              ))}
-            </nav>
+            <GoalRail selection={selection} href={here} />
             <div className="between">
               <h2>{goalName} 점수</h2>
               <div>
@@ -99,8 +114,8 @@ export default async function ProductPage({ params, searchParams }: Props) {
             ) : (
               <p>점수에 필요한 성분({result.missing.map((k) => NUTRIENT_ROWS.find((r) => r.key === k)?.label).join(', ')})이 원자료에 없어요.</p>
             )}
-            <Link className="guide-link" href={`/scoring?goal=${goal}&category=${product.category}`}>
-              목적별 점수 기준
+            <Link className="guide-link" href={`/scoring${scoringQuery(selection, {}, { category: product.category })}`}>
+              {selection.weights ? '내 기준 보기' : '목적별 점수 기준'}
             </Link>
           </section>
 
@@ -165,6 +180,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
           </section>
         </div>
       </div>
+      <CompareTray products={comparedProducts(selection, data)} compareHref={`/compare${scoringQuery(selection)}`} clearHref={here({ compare: [] })} />
     </>
   );
 }
