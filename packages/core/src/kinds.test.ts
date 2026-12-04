@@ -160,6 +160,16 @@ describe('kindOf for meals', () => {
     expect(kindOf(snack('팥빙수', ['lotteria']))).toBe('bingsu');
   });
 
+  it('makes a chicken chain\'s unnamed snacks sides, not desserts', () => {
+    expect(kindOf(snack('오감볼', ['bbq']))).toBe('fries');
+    expect(kindOf(snack('새우스틱(2개)', ['bbq']))).toBe('fries');
+    expect(kindOf(snack('BBQ 감자튀김', ['bbq']))).toBe('fries');
+    expect(kindOf(snack('BBQ 떡볶이', ['bbq']))).toBe('bunsik');
+    expect(kindOf(snack('에그타르트(2pcs)', ['goobne']))).toBe('pastry');
+    // A cafe's unnamed snack is still a dessert.
+    expect(kindOf(snack('오감볼', ['starbucks']))).toBe('dessert');
+  });
+
   it('sorts meat packs into chicken, 안주, and side dishes', () => {
     const pack = (name: string, foodType: string) => makeProduct({ name, category: '간식', stores: ['cu'], foodType });
     expect(kindOf(pack('맥시칸양념치킨순살', '양념육'))).toBe('chicken');
@@ -168,6 +178,8 @@ describe('kindOf for meals', () => {
     expect(kindOf(pack('한돈삼겹살', '양념육'))).toBe('meat');
     expect(kindOf(pack('비비고순살고등어구이', '고등어'))).toBe('meat');
     expect(kindOf(pack('저당 오리지널 떡볶이', '떡볶이'))).toBe('bunsik');
+    expect(kindOf(pack('매콤치즈 소떡소떡', '떡강정'))).toBe('bunsik');
+    expect(kindOf(pack('폭립', '돼지갈비구이'))).toBe('meat');
   });
 });
 

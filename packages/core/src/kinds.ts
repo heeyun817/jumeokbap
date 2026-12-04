@@ -249,7 +249,7 @@ const KIND_BY_TYPE: readonly [RegExp, KindId | ((p: Item) => KindId)][] = [
   [/만두/, 'dumpling'],
   [/밥류/, 'rice'],
   [/죽$|국\/탕|찌개|전골|^스프$|식육간편조리/, 'soup'],
-  [/떡볶이/, 'bunsik'],
+  [/떡볶이|떡강정|떡꼬치/, 'bunsik'],
   [/유산균음료/, 'drink-yogurt'],
   [/농후발효유|^발효유$/, (p) => (p.serving?.unit === 'mL' || p.category === '음료' ? 'drink-yogurt' : 'yogurt')],
   [/^우유|유당분해|강화우유/, 'milk'],
@@ -281,7 +281,7 @@ const KIND_BY_TYPE: readonly [RegExp, KindId | ((p: Item) => KindId)][] = [
   [/두부/, 'tofu'],
   // Chicken chains' chicken ("뿌링클", "레드콤보") and packs the DB files as 치킨.
   [/^치킨$|닭튀김|닭다리튀김|닭다리구이/, 'chicken'],
-  [/양념육|기타 식육가공품|반찬|조림|찜|함박|미트볼|크로켓|연어|고등어|참치|수산가공품|^전$/, (p) => meatKind(p.name)],
+  [/양념육|기타 식육가공품|반찬|조림|찜|함박|미트볼|크로켓|연어|고등어|참치|수산가공품|^전$|갈비구이/, (p) => meatKind(p.name)],
   [/과일가공품|서류가공품|옥수수/, 'fruit'],
 ];
 
@@ -456,8 +456,9 @@ function snackByName(product: Item): KindId {
   if (SANDWICH.test(name) && !BREAD.test(name) && !COOKIE.test(name)) return 'sandwich';
   if (GIMBAP.test(name)) return 'gimbap';
   if (/볶음밥|덮밥|리조또/.test(name)) return 'rice';
-  if (BUNSIK.test(name)) return 'bunsik';
+  // "모둠감자튀김" ends in 튀김 like 분식 튀김, but it is fries.
   if (FRIES.test(name)) return 'fries';
+  if (BUNSIK.test(name)) return 'bunsik';
   if (ANJU.test(name)) return 'anju';
   if (CHICKEN.test(name)) return 'chicken';
   if (PUDDING.test(name)) return 'pudding';
@@ -473,5 +474,6 @@ function snackByName(product: Item): KindId {
   if (CHIPS.test(name)) return 'chips';
   if (FRUIT.test(name)) return 'fruit';
   if (SOUP.test(name)) return 'soup';
-  return 'dessert';
+  // At a chicken or pizza chain, a snack that is nothing above is a side ("오감볼", "새우스틱").
+  return storeType === 'chicken' || storeType === 'pizza' ? 'fries' : 'dessert';
 }
