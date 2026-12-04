@@ -50,6 +50,8 @@ export const MFDS_BRANDS: readonly { maker: string; brand: BrandId }[] = [
   { maker: '서브웨이', brand: 'subway' },
   // Not in the DB either; its site has nutrition per 100 g (sites/bhc.ts).
   { maker: 'bhc', brand: 'bhc' },
+  // In the DB only up to 2023; its order site has the current menu per 100 g (sites/bbq.ts).
+  { maker: '비비큐', brand: 'bbq' },
 ];
 
 /**
@@ -100,7 +102,7 @@ export function parseMenuName(raw: string): MenuName {
 const DRINK_CATEGORIES = new Set(['음료 및 차류', '음료류']);
 const DRINK_TYPES = new Set(['우유', '요구르트(액상)']);
 const MEAL_CATEGORIES = new Set(['밥류', '죽 및 스프류']);
-const MEAL_TYPES = new Set(['버거', '햄버거', '또띠아', '샌드위치', '샐러드', '주먹밥', '리소토/리조또', '스프', '파스타', '스파게티', '오븐스파게티', '그라탕']);
+const MEAL_TYPES = new Set(['버거', '햄버거', '또띠아', '샌드위치', '샐러드', '주먹밥', '리소토/리조또', '스프', '파스타', '스파게티', '오븐스파게티', '그라탕', '피자']);
 
 /** Maps the DB's category and food type to 식사, 간식, or 음료. */
 export function categorize(type: string | null, category: string | null): Category {

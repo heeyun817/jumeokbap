@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { kindOf, servingText } from '@jumeokbap/core';
+import { parseGoobneMenu } from '../photos/goobne';
 import { parseKyochonMenu } from '../photos/kyochon';
+import { bbqName, bbqProduct } from '../sites/bbq';
 import { bhcProducts } from '../sites/bhc';
 import { CHICKEN_BRANDS, chickenName, chickenProducts } from './chicken';
 import type { MfdsRow } from './mfds';
@@ -33,6 +35,17 @@ describe('chicken from the public DB', () => {
     ]);
   });
 
+  it('keeps the portion of a side the DB weighs per portion', () => {
+    const wedge = { ...row('감자튀김_웨지감자', '231'), Z10500: '250.000g' };
+    const [product] = chickenProducts([wedge], kyochon);
+    expect([servingText(product!.serving), product!.nutrition.kcal]).toEqual(['1개 250g', 578]);
+  });
+
+  it('reads 굽네 menu cards', () => {
+    const html = '<a href="/menu/menu_view_p?itemId=30001" class="item">\n  <span><img src="https://cdn.goob-ne.com/goobne/img/menu/a.png" alt="바질&amp;토마토 피자(S)"></span>';
+    expect(parseGoobneMenu(html)).toEqual([{ name: '바질&토마토 피자(S)', image: 'https://cdn.goob-ne.com/goobne/img/menu/a.png' }]);
+  });
+
   it('reads 교촌 menu cards', () => {
     const html = '<p class="img"><img src="/uploadFiles/TB_ITEM/간장콤보_list.png" alt="간장콤보 제품 이미지" width="300"/></p>';
     expect(parseKyochonMenu(html)).toEqual([
@@ -61,5 +74,29 @@ describe('bhc', () => {
     const option = [{ optionNm: '기본', optionNutrition: nutrition }];
     expect(bhcProducts({ productCd: '2', productNm: '뿌링클(반)+맛초킹라이스\n+콜라500ml', optionList: option }, undefined, true, '2026-12-01')).toEqual([]);
     expect(bhcProducts({ productCd: '3', productNm: '허니버터요거트 소스', optionList: option }, undefined, false, '2026-12-01')).toEqual([]);
+  });
+});
+
+describe('BBQ', () => {
+  const nutrient = { calorie: 253, sugars: 0, protein: 18, saturatedFat: 2, natrium: 408 };
+
+  it('cleans names: no [NEW] tag, no ™, a half is the same as the whole', () => {
+    expect(bbqName('황금올리브치킨™핫크리스피')).toBe('황금올리브치킨 핫크리스피');
+    expect(bbqName('[NEW] 쏘이뿜 반마리')).toBe('쏘이뿜');
+    expect(bbqName('[황.양.반] 황올 반+양념 반')).toBe('[황.양.반] 황올 반+양념 반');
+  });
+
+  it('makes a product per item, per 100 g, as chicken or a side', () => {
+    const chicken = bbqProduct({ id: 3003, menuName: '황금올리브치킨™', menuImageUrl: 'https://x/a.jpg', nutrient }, true, '2026-12-04')!;
+    expect([chicken.name, servingText(chicken.serving), chicken.nutrition.kcal, chicken.nutrition.sodium, chicken.image, kindOf(chicken)]).toEqual([
+      '황금올리브치킨', '100g 기준', 253, 408, 'https://x/a.jpg', 'chicken',
+    ]);
+    const side = bbqProduct({ id: 1, menuName: '오감볼', nutrient: { ...nutrient, calorie: 259 } }, false, '2026-12-04')!;
+    expect([side.category, kindOf(side)]).toEqual(['간식', 'fries']);
+  });
+
+  it('skips items without calories or with every value at 0', () => {
+    expect(bbqProduct({ id: 2, menuName: '필크런치', nutrient: null }, true, '2026-12-04')).toBeUndefined();
+    expect(bbqProduct({ id: 3, menuName: 'BBQ볼(5개)', nutrient: { calorie: 0, sugars: 0, protein: 0, saturatedFat: 0, natrium: 0 } }, false, '2026-12-04')).toBeUndefined();
   });
 });

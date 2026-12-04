@@ -46,6 +46,8 @@ export const BRANDS = [
   { id: 'gopizza', name: '고피자', storeType: 'pizza' },
   { id: 'kyochon', name: '교촌치킨', storeType: 'chicken' },
   { id: 'bhc', name: 'bhc', storeType: 'chicken' },
+  { id: 'bbq', name: 'BBQ', storeType: 'chicken' },
+  { id: 'goobne', name: '굽네치킨', storeType: 'chicken' },
   { id: 'parisbaguette', name: '파리바게뜨', storeType: 'bakery' },
   { id: 'touslesjours', name: '뚜레쥬르', storeType: 'bakery' },
   { id: 'dunkin', name: '던킨', storeType: 'bakery' },

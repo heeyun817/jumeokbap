@@ -25,6 +25,8 @@ export const CHICKEN_BRANDS: readonly ChickenBrand[] = [
       [/^리얼후라이드$/, '후라이드한마리'],
     ],
   },
+  // Its site shows nutrition only as a picture of a table: the DB (2023) plus its menu photos.
+  { maker: '굽네치킨', brand: 'goobne' },
 ];
 
 /** MFDS food types that are chicken itself, not a side. */
@@ -51,8 +53,9 @@ export function chickenProducts(rows: readonly MfdsRow[], spec: ChickenBrand): P
       id: productId(spec.brand, name),
       name,
       ...(isChicken ? { category: '식사' as const, foodType: '치킨' } : type ? { foodType: type } : {}),
-      // Values are per 100 g whatever the size, so the size is not a variant.
-      serving: { label: '100g 기준' },
+      // Values are per 100 g whatever the size, so the size is not a variant. A side the DB
+      // weighs per portion ("웨지감자" 250 g) keeps that portion.
+      serving: base.serving.amount === 100 && base.serving.unit === 'g' ? { label: '100g 기준' } : base.serving,
     };
     delete (product as { variant?: string }).variant;
     const seen = byName.get(name);
