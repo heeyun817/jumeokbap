@@ -92,7 +92,8 @@ function findPhotoByName(product: Product, name: string, entries: readonly Index
     .replace(/\([^)]*\)/g, ' ')
     .split(/\s+/)
     .map(photoKey)
-    .filter((w) => w.length >= 2);
+    // A one-letter Korean word still counts: "오븐 바사삭 윙" is not "오븐 바사삭".
+    .filter((w) => w.length >= 2 || /[가-힣]/.test(w));
   if (words.length >= 2) {
     const reordered = entries.filter((e) => !e.alias && isSameWords(e.key, words));
     if (reordered.length) return prefer(reordered)!.image;
@@ -109,6 +110,8 @@ const DIFFERENT_PRODUCT = new RegExp(
     '피치|복숭아|백년초|자몽|레몬|감귤|오렌지|딸기|체리|초코|바닐라|민트|망고|바나나|당근|땅콩|피스타치오|녹차|말차',
     '더블|트리플|에그|흑당|카라멜|헤이즐넛|모카|요거트|치즈|베이컨|새우|치킨|불고기|디카페인|콘파냐',
     '라떼|프라페|프라푸치노|스무디|에이드|주스|마카롱|케이크|쿠키|베이글|크로플|샌드위치|빵',
+    // Chicken cuts: "오븐 바사삭 윙" is not the "오븐 바사삭" on the menu.
+    '윙|순살|콤보',
   ].join('|'),
 );
 

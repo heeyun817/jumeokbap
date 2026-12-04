@@ -62,6 +62,11 @@ describe('attachPhotos', () => {
     expect(products.map((p) => p.image)).toEqual([undefined, undefined, 'https://img/hongsi.jpg', undefined, undefined]);
   });
 
+  it('does not give a whole chicken\'s photo to its wings, even with a one-letter word', () => {
+    const { products } = attachPhotos([product('오븐 바사삭 윙'), product('오븐바사삭')], [{ name: '오븐 바사삭', image: 'https://img/oven.png' }]);
+    expect(products.map((p) => p.image)).toEqual([undefined, 'https://img/oven.png']);
+  });
+
   it('uses the regular drink photo for a decaf drink, and handles spelling differences', () => {
     const more = [{ name: '(L) HOT 카라멜 마끼아또', image: 'https://img/caramel.jpg' }];
     const { products } = attachPhotos([product('디카페인 카라멜 마끼야또', 'HOT · L')], more);
