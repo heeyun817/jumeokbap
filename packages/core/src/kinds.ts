@@ -326,10 +326,13 @@ function coffeeKind(product: Item): KindId {
   const { name } = product;
   if (SWEET_COFFEE.test(name)) return 'sweet-coffee';
   if (MILK_COFFEE.test(name)) return 'latte';
-  if (/아메리카노|에스프레소|에소프레소|콜드\s?브루|리카노|롱\s?블[랙랫]|룽고|리스트레또|블랙|나이트로|드립|브루드|오늘의 커피/.test(name)) return 'americano';
-  // Canned and bottled coffee names often say neither: go by what is in it.
   const kcal = product.nutrition.kcal ?? 0;
   const sugar = product.nutrition.sugar ?? 0;
+  // Black coffee has next to nothing in it. One named so with 15 g of sugar or 100 kcal has milk,
+  // syrup, or ice cream added that the name does not say ("콜드브루 딜라이트", "콜드 브루 몰트").
+  const added = sugar >= 15 || kcal >= 100;
+  if (!added && /아메리카노|에스프레소|에소프레소|콜드\s?브루|리카노|롱\s?블[랙랫]|룽고|리스트레또|블랙|나이트로|드립|브루드|오늘의 커피/.test(name)) return 'americano';
+  // Canned and bottled coffee names often say neither: go by what is in it.
   if (kcal < 30) return 'americano';
   return sugar >= 15 ? 'sweet-coffee' : 'latte';
 }

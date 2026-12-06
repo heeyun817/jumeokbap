@@ -71,14 +71,21 @@ describe('kindOf for drinks', () => {
   });
 
   it('splits coffee into black, milk, and sweet', () => {
-    expect(kindOf(drink('아메리카노'))).toBe('americano');
-    expect(kindOf(drink('디카페인 콜드브루'))).toBe('americano');
-    expect(kindOf(drink('(ICE)헛개리카노'))).toBe('americano');
+    const black = { kcal: 10, sugar: 0, protein: 1 };
+    expect(kindOf(drink('아메리카노', black))).toBe('americano');
+    expect(kindOf(drink('디카페인 콜드브루', black))).toBe('americano');
+    expect(kindOf(drink('(ICE)헛개리카노', { kcal: 41, sugar: 2.4, protein: 1.2 }))).toBe('americano');
     expect(kindOf(drink('카페라떼'))).toBe('latte');
     expect(kindOf(drink('아이스 카푸치노'))).toBe('latte');
     expect(kindOf(drink('바닐라 라떼'))).toBe('sweet-coffee');
     expect(kindOf(drink('카라멜 마끼아또'))).toBe('sweet-coffee');
     expect(kindOf(drink('아이스크림 카페라떼'))).toBe('sweet-coffee');
+  });
+
+  it('does not call a cold brew with milk or syrup in it black coffee', () => {
+    expect(kindOf(drink('콜드브루 딜라이트', { kcal: 198, sugar: 23, protein: 7 }))).toBe('sweet-coffee');
+    expect(kindOf(drink('블랙&화이트 콜드 브루', { kcal: 175, sugar: 12, protein: 1 }))).toBe('latte');
+    expect(kindOf(drink('민트 콜드 브루', { kcal: 100, sugar: 23, protein: 0 }))).toBe('sweet-coffee');
   });
 
   it('sorts canned coffee without telling words by what is in it', () => {
