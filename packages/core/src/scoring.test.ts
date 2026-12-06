@@ -1,5 +1,15 @@
 import { describe, expect, it } from 'vitest';
-import { GOAL_COMPONENTS, customCriteria, evaluateCurve, rankProducts, scoreProduct, type GoalId } from './scoring';
+import {
+  GOAL_COMPONENTS,
+  customCriteria,
+  evaluateCurve,
+  isProteinSource,
+  needsProteinSource,
+  qualifies,
+  rankProducts,
+  scoreProduct,
+  type GoalId,
+} from './scoring';
 import { makeProduct } from './testing';
 
 const bigMac = makeProduct();
@@ -155,6 +165,42 @@ describe('customCriteria', () => {
     const noSodium = makeProduct({ nutrition: { sodium: null } });
     expect(scoreProduct(noSodium, customCriteria({ kcal: 1 })!).scored).toBe(true);
     expect(scoreProduct(noSodium, customCriteria({ kcal: 1, sodium: 1 })!)).toEqual({ scored: false, missing: ['sodium'] });
+  });
+});
+
+describe('protein sources', () => {
+  const latte = makeProduct({
+    id: 'test-latte',
+    name: '카페라떼',
+    category: '음료',
+    serving: { label: '1잔', amount: 473, unit: 'mL' },
+    nutrition: { kcal: 180, protein: 10, sugar: 15, sodium: 140, satFat: 5 },
+  });
+  // 6 g of protein, but in 450 kcal: 1.3 g per 100 kcal.
+  const cake = makeProduct({ id: 'test-cake', name: '치즈케이크', category: '간식', nutrition: { kcal: 450, protein: 6, sugar: 30 } });
+
+  it('needs 5.5 g a serving and 2.75 g per 100 kcal', () => {
+    expect(isProteinSource(bigMac)).toBe(true);
+    expect(isProteinSource(latte)).toBe(true);
+    expect(isProteinSource(blackCoffee)).toBe(false);
+    expect(isProteinSource(cake)).toBe(false);
+    expect(isProteinSource(makeProduct({ nutrition: { protein: null } }))).toBe(false);
+  });
+
+  it('is required when protein outweighs every other metric', () => {
+    expect(needsProteinSource('muscle-gain')).toBe(true);
+    expect(needsProteinSource('high-protein')).toBe(true);
+    expect(needsProteinSource('weight-loss')).toBe(false);
+    expect(needsProteinSource('low-sugar')).toBe(false);
+    expect(needsProteinSource(customCriteria({ protein: 30, proteinDensity: 30, kcal: 40 })!)).toBe(true);
+    expect(needsProteinSource(customCriteria({ protein: 1, kcal: 1 })!)).toBe(false);
+  });
+
+  it('leaves black coffee out of a muscle-gain ranking but not out of a low-sugar one', () => {
+    expect(qualifies(blackCoffee, 'muscle-gain')).toBe(false);
+    expect(qualifies(blackCoffee, 'low-sugar')).toBe(true);
+    expect(rankProducts([blackCoffee, latte], 'muscle-gain').map((r) => r.product.id)).toEqual(['test-latte']);
+    expect(rankProducts([blackCoffee, latte], 'low-sugar')).toHaveLength(2);
   });
 });
 

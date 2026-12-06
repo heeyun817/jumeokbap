@@ -184,6 +184,37 @@ export function customCriteria(weights: Partial<Record<MetricId, number>>): Crit
 
 const componentsOf = (by: GoalId | Criteria): Criteria => (typeof by === 'string' ? GOAL_COMPONENTS[by] : by);
 
+/**
+ * A protein source, after the MFDS "단백질 함유" claim: at least 10% of the 55 g daily value per
+ * serving, and 5% of it per 100 kcal (counting under 100 kcal as 100, as protein density does).
+ * Black coffee fails both; a big slice of cake has the grams but not per 100 kcal.
+ */
+export const PROTEIN_SOURCE = { perServing: 5.5, per100kcal: 2.75 } as const;
+
+export function isProteinSource(product: Product): boolean {
+  const n = product.nutrition;
+  if (n.protein === null || n.kcal === null) return false;
+  return n.protein >= PROTEIN_SOURCE.perServing && METRICS.proteinDensity.value(n) >= PROTEIN_SOURCE.per100kcal;
+}
+
+const PROTEIN_METRICS: ReadonlySet<MetricId> = new Set(['protein', 'proteinDensity']);
+
+/**
+ * Criteria that are mostly about protein rank protein sources only: a muscle-gain list of
+ * americanos means nothing. "Mostly" is when the protein metrics together outweigh every other
+ * metric: 근육 증량 (45 against at most 20) and 고단백 (100), but not 체중 감량 (30 against 50).
+ */
+export function needsProteinSource(by: GoalId | Criteria): boolean {
+  const parts = componentsOf(by);
+  const protein = parts.filter((p) => PROTEIN_METRICS.has(p.metric)).reduce((sum, p) => sum + p.weight, 0);
+  return protein > 0 && parts.every((p) => PROTEIN_METRICS.has(p.metric) || p.weight < protein);
+}
+
+/** Whether a product belongs in the ranking for a goal (or chosen criteria) at all. */
+export function qualifies(product: Product, by: GoalId | Criteria): boolean {
+  return !needsProteinSource(by) || isProteinSource(product);
+}
+
 /** Reads a curve at `x`, interpolating linearly between points. */
 export function evaluateCurve(curve: Curve, x: number): number {
   const first = curve[0];
@@ -243,11 +274,15 @@ export interface RankedProduct {
 
 /**
  * Ranks products for a goal (or chosen criteria), highest score first. Equal scores share a rank.
- * Products that cannot be scored come last, in their original order.
+ * Products that cannot be scored come last, in their original order. Products that do not
+ * qualify (a muscle-gain ranking takes protein sources only) are left out.
  * Callers should pass products from a single category.
  */
 export function rankProducts(products: readonly Product[], by: GoalId | Criteria): RankedProduct[] {
-  const results = products.map((product) => ({ product, result: scoreProduct(product, by) }));
+  const proteinOnly = needsProteinSource(by);
+  const results = products
+    .filter((product) => !proteinOnly || isProteinSource(product))
+    .map((product) => ({ product, result: scoreProduct(product, by) }));
   const scored = results
     .filter((r): r is { product: Product; result: Extract<ScoreResult, { scored: true }> } => r.result.scored)
     .sort((a, b) => b.result.score - a.result.score);
