@@ -1,6 +1,7 @@
 // Labels and small formatting helpers shared by pages.
 
 import {
+  PROTEIN_SOURCE,
   STORE_TYPES,
   formatNumber,
   getBrand,
@@ -12,7 +13,16 @@ import {
   type Product,
   type ScoreComponent,
 } from '@jumeokbap/core';
-import type { Selection } from './selection';
+import { criteriaName, type Selection } from './selection';
+
+/** The protein-source bar, as the lists explain it. */
+export const PROTEIN_SOURCE_TEXT = `단백질이 1회 ${PROTEIN_SOURCE.perServing}g 이상, 100kcal당 ${PROTEIN_SOURCE.per100kcal}g 이상`;
+
+/** Why a list has protein sources only, for a goal (or the user's weights) that needs them. */
+export function proteinNote(selection: Pick<Selection, 'goal' | 'weights'>): string {
+  const subject = selection.weights ? '내 기준은 단백질 비중이 가장 커서' : `${criteriaName(selection)}은`;
+  return `${subject} ${PROTEIN_SOURCE_TEXT}인 메뉴만 보여 줘요.`;
+}
 
 export const NUTRIENT_ROWS: readonly { key: NutrientKey; label: string; unit: string }[] = [
   { key: 'kcal', label: '열량', unit: 'kcal' },

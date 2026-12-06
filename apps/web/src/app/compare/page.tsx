@@ -1,37 +1,42 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import type { CSSProperties, ReactNode } from 'react';
-import { GOALS, formatNumber, scoreProduct, servingText, type Product, type ScoreResult } from '@jumeokbap/core';
+import { GOALS, formatNumber, qualifies, scoreProduct, servingText, type Criteria, type GoalId, type Product, type ScoreResult } from '@jumeokbap/core';
 import { GoalRail } from '@/components/GoalRail';
 import { ProductImage } from '@/components/ProductImage';
 import { SiteHeader } from '@/components/SiteHeader';
 import { catalog, comparedProducts } from '@/lib/data';
 import { COMPARE_MAX, criteriaName, criteriaOf, parseSelection, scoringQuery, type SearchParams } from '@/lib/selection';
-import { NUTRIENT_ROWS, brandName } from '@/lib/view';
+import { NUTRIENT_ROWS, PROTEIN_SOURCE_TEXT, brandName } from '@/lib/view';
 import { METRIC_LABELS } from '@/lib/weights';
 
 export const metadata: Metadata = { title: '상품 비교' };
 
+/** A score, null when it cannot be worked out, or false when the product is not ranked for it. */
+type Cell = number | null | false;
+
 /** Columns holding the highest number in a row, when there is something to compare. */
-function highest(values: readonly (number | null)[]): Set<number> {
-  const present = values.filter((v): v is number => v !== null);
+function highest(values: readonly Cell[]): Set<number> {
+  const present = values.filter((v): v is number => typeof v === 'number');
   if (present.length < 2) return new Set();
   const top = Math.max(...present);
   if (present.every((v) => v === top)) return new Set();
   return new Set(values.flatMap((v, i) => (v === top ? [i] : [])));
 }
 
-function ScoreCells({ values, render }: { values: readonly (number | null)[]; render: (value: number, i: number) => ReactNode }) {
+function ScoreCells({ values, render }: { values: readonly Cell[]; render: (value: number, i: number) => ReactNode }) {
   const best = highest(values);
   return values.map((value, i) => (
     <td key={i} className={best.has(i) ? 'best' : undefined}>
-      {value === null ? <span className="missing">산정 전</span> : render(value, i)}
+      {value === false ? <span className="missing">순위 제외</span> : value === null ? <span className="missing">산정 전</span> : render(value, i)}
       {best.has(i) && <span className="sr-only"> (가장 높음)</span>}
     </td>
   ));
 }
 
 const scoreOf = (r: ScoreResult) => (r.scored ? r.score : null);
+/** The score as a ranking would show it: none for a product the goal does not rank (black coffee for 근육 증량). */
+const rankedScore = (product: Product, by: GoalId | Criteria): Cell => (qualifies(product, by) ? scoreOf(scoreProduct(product, by)) : false);
 
 export default async function ComparePage({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const selection = parseSelection(await searchParams);
@@ -92,7 +97,7 @@ export default async function ComparePage({ searchParams }: { searchParams: Prom
               <tbody>
                 <tr className="total-row">
                   <th scope="row">{name} 점수</th>
-                  <ScoreCells values={results.map(scoreOf)} render={(v) => <><b>{v}</b>점</>} />
+                  <ScoreCells values={products.map((p) => rankedScore(p, criteria))} render={(v) => <><b>{v}</b>점</>} />
                 </tr>
                 {criteria.map(({ metric, weight }) => (
                   <tr key={metric}>
@@ -113,7 +118,7 @@ export default async function ComparePage({ searchParams }: { searchParams: Prom
                 {GOALS.map((goal) => (
                   <tr key={goal.id}>
                     <th scope="row">{goal.name}</th>
-                    <ScoreCells values={products.map((p) => scoreOf(scoreProduct(p, goal.id)))} render={(v) => <>{v}점</>} />
+                    <ScoreCells values={products.map((p) => rankedScore(p, goal.id))} render={(v) => <>{v}점</>} />
                   </tr>
                 ))}
               </tbody>
@@ -141,6 +146,9 @@ export default async function ComparePage({ searchParams }: { searchParams: Prom
             </table>
           </div>
           <p className="meta">점수가 가장 높은 칸을 표시했어요. 영양값은 상품마다 1회 제공량 기준이라 양이 서로 다를 수 있어요.</p>
+          {products.some((p) => !qualifies(p, 'muscle-gain')) && (
+            <p className="meta">순위 제외: 근육 증량, 고단백처럼 단백질을 보는 기준은 {PROTEIN_SOURCE_TEXT}인 메뉴만 순위에 올려요.</p>
+          )}
         </>
       )}
     </>

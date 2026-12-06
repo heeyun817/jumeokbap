@@ -5,6 +5,8 @@ import {
   brandsOfStoreType,
   formatNumber,
   menuGroups,
+  needsProteinSource,
+  qualifies,
   rankProducts,
   type KindId,
   type Product,
@@ -16,6 +18,7 @@ import { ProductImage } from '@/components/ProductImage';
 import { SiteHeader } from '@/components/SiteHeader';
 import { catalog, comparedProducts } from '@/lib/data';
 import { criteriaOf, parseSelection, scoringQuery, toQuery, type SearchParams, type Selection } from '@/lib/selection';
+import { proteinNote } from '@/lib/view';
 
 export const metadata: Metadata = { title: '종류별 모아보기' };
 
@@ -27,15 +30,16 @@ export default async function KindsPage({ searchParams }: { searchParams: Promis
   const storeBrands = store === 'all' ? null : new Set<string>(brandsOfStoreType(store).map((b) => b.id));
   const inStore = (p: Product) => !storeBrands || p.stores.some((s) => storeBrands.has(s));
 
+  // Only what fits the goal: under 근육 증량, a kind with no protein source in it is not listed.
+  const criteria = criteriaOf(selection);
   const byKind = new Map<KindId, Product[]>();
   for (const p of data.products) {
-    if (!inStore(p)) continue;
+    if (!inStore(p) || !qualifies(p, criteria)) continue;
     const kind = data.kinds.get(p.id)!;
     if (!byKind.has(kind)) byKind.set(kind, []);
     byKind.get(kind)!.push(p);
   }
   /** The best product with a photo for the chosen goal stands for its kind (else its brand logo). */
-  const criteria = criteriaOf(selection);
   const coverOf = (products: Product[]) => rankProducts(products, criteria).find((r) => r.product.image)?.product ?? products[0]!;
   const query = (next: { store?: StoreType | 'all'; kind?: KindId } = {}, change: Partial<Selection> = {}) =>
     toQuery({ ...selection, store: next.store ?? store, brand: 'all', categoryChosen: false }, change, next.kind ? { kind: next.kind } : {});
@@ -57,6 +61,7 @@ export default async function KindsPage({ searchParams }: { searchParams: Promis
         ))}
       </nav>
       <GoalRail selection={selection} href={(change) => `/kinds${query({}, change)}`} />
+      {needsProteinSource(criteria) && <p className="gate-note">{proteinNote(selection)} 개수도 그런 메뉴만 센 거예요.</p>}
 
       {menuGroups(store).map((group) => {
         const kinds = group.kinds.filter((k) => (byKind.get(k.id)?.length ?? 0) > 0);

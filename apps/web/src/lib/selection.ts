@@ -98,14 +98,14 @@ function setScoring(query: URLSearchParams, next: Pick<Selection, 'goal' | 'weig
   if (next.compare.length > 0) query.set('cmp', next.compare.join('.'));
 }
 
-/** A query string for the selection with some fields changed. */
+/** A query string for the selection with some fields changed. Empty `extra` values are left out. */
 export function toQuery(selection: Selection, change: Partial<Selection> = {}, extra: Record<string, string> = {}): string {
   const next = { ...selection, ...change };
   const query = new URLSearchParams();
   if (next.store !== 'all') query.set('store', next.store);
   if (next.brand !== 'all') query.set('brand', next.brand);
   if (next.categoryChosen || change.category) query.set('category', next.category);
-  for (const [k, v] of Object.entries(extra)) query.set(k, v);
+  for (const [k, v] of Object.entries(extra)) if (v) query.set(k, v);
   setScoring(query, next);
   return `?${query}`;
 }

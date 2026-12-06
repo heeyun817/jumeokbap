@@ -1,12 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { DAILY_VALUES, describeProduct, formatNumber, getBrand, scoreProduct, servingText, type BrandId } from '@jumeokbap/core';
+import { DAILY_VALUES, METRICS, describeProduct, formatNumber, getBrand, getKind, qualifies, scoreProduct, servingText, type BrandId } from '@jumeokbap/core';
 import { CompareTray } from '@/components/CompareTray';
 import { GoalRail } from '@/components/GoalRail';
 import { ProductImage } from '@/components/ProductImage';
 import { SiteHeader } from '@/components/SiteHeader';
-import { productMenu } from '../../_browse';
 import { catalog, comparedProducts } from '@/lib/data';
 import {
   COMPARE_MAX,
@@ -18,7 +17,7 @@ import {
   toggleCompare,
   type SearchParams,
 } from '@/lib/selection';
-import { NUTRIENT_ROWS, SOURCE_LABELS, basis, bestReason, brandName, conversionNote, worstReason } from '@/lib/view';
+import { NUTRIENT_ROWS, PROTEIN_SOURCE_TEXT, SOURCE_LABELS, basis, bestReason, brandName, conversionNote, worstReason } from '@/lib/view';
 
 /** 식약처 권고: 성인 하루 카페인 최대 섭취량. */
 const CAFFEINE_DAILY_MAX = 400;
@@ -39,12 +38,18 @@ export default async function ProductPage({ params, searchParams }: Props) {
 
   const selection = parseSelection(query);
   const goalName = criteriaName(selection);
-  const result = scoreProduct(product, criteriaOf(selection));
+  const criteria = criteriaOf(selection);
+  const result = scoreProduct(product, criteria);
+  // A muscle-gain score for black coffee would only mislead: say why it is not ranked instead.
+  const ranked = qualifies(product, criteria);
+  const { protein, kcal } = product.nutrition;
+  const density = protein !== null && kcal !== null ? Math.round(METRICS.proteinDensity.value(product.nutrition) * 10) / 10 : null;
   const notes = describeProduct(product);
   const brand = getBrand(product.stores[0] as BrandId);
   const missing = NUTRIENT_ROWS.filter((r) => product.nutrition[r.key] === null).map((r) => r.label);
-  const menu = productMenu(product);
-  const backQuery = toQuery({ ...selection, store: brand.storeType, brand: brand.id as BrandId, categoryChosen: false }, {}, { menu });
+  const kind = data.kinds.get(product.id)!;
+  const menu = getKind(kind).name;
+  const backQuery = toQuery({ ...selection, store: brand.storeType, brand: brand.id as BrandId, category: product.category, categoryChosen: true }, {}, { kind });
   const here = (change: Parameters<typeof scoringQuery>[1]) => `/product/${product.id}${scoringQuery(selection, change)}`;
   const inCompare = selection.compare.includes(product.id);
   const compareFull = !inCompare && selection.compare.length >= COMPARE_MAX;
@@ -88,7 +93,9 @@ export default async function ProductPage({ params, searchParams }: Props) {
             <div className="between">
               <h2>{goalName} 점수</h2>
               <div>
-                {result.scored ? (
+                {!ranked ? (
+                  <strong>순위 제외</strong>
+                ) : result.scored ? (
                   <>
                     <strong className="score">{result.score}</strong> / 100
                   </>
@@ -97,7 +104,16 @@ export default async function ProductPage({ params, searchParams }: Props) {
                 )}
               </div>
             </div>
-            {result.scored ? (
+            {!ranked ? (
+              <>
+                <p>
+                  {protein === null || density === null
+                    ? `${protein === null ? '단백질' : '열량'} 정보가 없어서 ${goalName} 순위에 넣지 않아요.`
+                    : `단백질이 ${formatNumber(protein)}g, 100kcal당 ${formatNumber(density)}g이라 ${goalName} 순위에 넣지 않아요.`}
+                </p>
+                <p className="meta">{PROTEIN_SOURCE_TEXT}인 메뉴만 순위에 올려요.</p>
+              </>
+            ) : result.scored ? (
               <>
                 <p>{bestReason(product, result.components)}</p>
                 {worstReason(result.components) && <p className="meta">{worstReason(result.components)}</p>}

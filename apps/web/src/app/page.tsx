@@ -1,29 +1,40 @@
 import Link from 'next/link';
-import { BRANDS, STORE_TYPES, brandsOfStoreType, type StoreType } from '@jumeokbap/core';
+import { BRANDS, STORE_TYPES, brandsOfStoreType, formatNumber, getKind, type StoreType } from '@jumeokbap/core';
 import { ProductImage } from '@/components/ProductImage';
 import { ProductGrid } from '@/components/ProductGrid';
 import { CompareTray } from '@/components/CompareTray';
 import { GoalRail } from '@/components/GoalRail';
 import { KindChoices } from '@/components/KindChoices';
+import { NoFit } from '@/components/NoFit';
 import { SiteHeader } from '@/components/SiteHeader';
 import { comparedProducts, productCount } from '@/lib/data';
 import { criteriaName, scoringQuery, toQuery, type SearchParams } from '@/lib/selection';
-import { scopeLabel } from '@/lib/view';
+import { proteinNote, scopeLabel } from '@/lib/view';
 
 import { browse } from './_browse';
 
 const STORE_TABS: (StoreType | 'all')[] = ['all', 'cafe', 'convenience', 'burger', 'pizza', 'chicken', 'bakery', 'restaurant'];
-const PICKS = 8;
+/** Top picks per section: one row on a wide screen. */
+const SHELF = 5;
+/** Top picks when one kind is chosen and there is a single list. */
+const KIND_PICKS = 10;
 const storeCovers = { cafe: ['mega', '헤이즐넛라떼'], convenience: ['cu', '한돈불백정식'], burger: ['mcdonalds', '더블쿼터파운더치즈 버거'], pizza: ['pizzaschool', '페퍼로니피자'], chicken: ['bhc', '뿌링클'], bakery: ['dunkin', '페이머스 글레이즈드 도넛'], restaurant: ['subway', '그린 샐러드'] } as const;
 
 export default async function Home({ searchParams }: { searchParams: Promise<SearchParams> }) {
-  const { selection, data, ranked, menu, options, groups, query } = await browse(await searchParams);
-  const picks = ranked.filter((r) => r.rank !== null).slice(0, PICKS);
+  const { selection, data, kind, groups, sections, excluded, inScope, proteinOnly, query } = await browse(await searchParams);
   const brands = selection.store === 'all' ? [] : brandsOfStoreType(selection.store);
+  const goal = criteriaName(selection);
+  const scope = scopeLabel(selection);
+  const kindName = kind ? getKind(kind).name : null;
+  const kinds = groups.flatMap((g) => g.kinds);
+  const allKinds = `/${query({}, { kind: '' })}`;
+
   return (
     <>
       <SiteHeader current="home" query={query()} />
       <h1 className="page-title">매장 탐색</h1>
+
+      <GoalRail selection={selection} href={(change) => `/${query(change)}`} label="목적 선택" />
 
       <nav className="store-tabs store-shelf" aria-label="매장 종류">
         {STORE_TABS.map((store) => {
@@ -62,29 +73,48 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
         </nav>
       )}
 
-      <div className="workspace">
-        <aside className="filters">
-          <h2>탐색 조건</h2>
-          <KindChoices current={menu} groups={groups}
-            options={options.map(name => ({ name, href: `/${query({}, { menu: name })}` }))} />
-        </aside>
+      {kinds.length > 0 && (
+        <div className="menu-bar">
+          <KindChoices current={kindName}
+            all={{ name: '전체', href: allKinds, count: kinds.reduce((sum, k) => sum + k.count, 0) }}
+            options={kinds.map((k) => ({ name: k.name, href: `/${query({}, { kind: k.id })}`, count: k.count }))}
+            groups={groups.map((g) => ({ name: g.name, kinds: g.kinds.map((k) => k.name) }))} />
+        </div>
+      )}
 
-        <section aria-labelledby="picks-title">
-          <div className="results-heading">
-            <div>
-              <h2 id="picks-title">{menu} 상위 상품</h2>
-              <small>{scopeLabel(selection)} / {criteriaName(selection)} 기준</small>
-            </div>
-            <Link className="primary" href={`/ranking${query()}`}>전체 랭킹 보기</Link>
-          </div>
-          <GoalRail selection={selection} href={(change) => `/${query(change)}`} label="목적 선택" />
-          {picks.length > 0 ? (
-            <ProductGrid visible={picks} ranking={ranked} selection={selection} compareHref={(compare) => `/${query({ compare })}`} />
-          ) : (
-            <p className="empty-state">이 조건에 등록된 상품이 아직 없어요. 다른 브랜드나 카테고리를 골라 보세요.</p>
-          )}
-        </section>
-      </div>
+      {proteinOnly && sections.length > 0 && (
+        <p className="gate-note">
+          {proteinNote(selection)}
+          {excluded > 0 && ` 나머지 ${formatNumber(excluded)}개는 뺐어요.`}{' '}
+          <Link href={`/scoring${scoringQuery(selection, {}, { category: sections[0]!.category })}`}>기준 보기</Link>
+        </p>
+      )}
+
+      {sections.length === 0 ? (
+        <NoFit subject={kindName ?? scope} criteria={goal} inScope={inScope} allHref={kind ? allKinds : undefined} />
+      ) : (
+        sections.map(({ category, ranked }) => {
+          const scored = ranked.filter((r) => r.rank !== null);
+          const picks = (scored.length > 0 ? scored : ranked).slice(0, kind ? KIND_PICKS : SHELF);
+          const title = !kindName ? category : sections.length > 1 ? `${kindName} / ${category}` : kindName;
+          const id = `picks-${category}`;
+          return (
+            <section key={category} className="menu-section" aria-labelledby={id}>
+              <div className="results-heading">
+                <div>
+                  <h2 id={id}>{title}</h2>
+                  <small>{scope} / {goal} 기준 상위</small>
+                </div>
+                <Link className="text-link" href={`/ranking${query({ category })}`}>
+                  {ranked.length > picks.length ? `${formatNumber(ranked.length)}개 모두 보기` : '랭킹 보기'}
+                </Link>
+              </div>
+              <ProductGrid visible={picks} ranking={ranked} selection={selection} layout={kind ? 'grid' : 'shelf'}
+                compareHref={(compare) => `/${query({ compare })}`} />
+            </section>
+          );
+        })
+      )}
       <CompareTray products={comparedProducts(selection, data)} compareHref={`/compare${scoringQuery(selection)}`} clearHref={`/${query({ compare: [] })}`} />
     </>
   );

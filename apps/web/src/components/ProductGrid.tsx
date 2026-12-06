@@ -9,6 +9,8 @@ type Props = {
   selection: Selection;
   /** This page with the comparison changed to `compare`. */
   compareHref: (compare: string[]) => string;
+  /** "shelf": one row of top picks (scrolls sideways on small screens), ties marked on each card. */
+  layout?: 'grid' | 'shelf';
 };
 
 type Group = { tiedRank: number | null; items: RankedProduct[] };
@@ -19,7 +21,8 @@ type Group = { tiedRank: number | null; items: RankedProduct[] };
  */
 const HEADED_TIE = 5;
 
-export function ProductGrid({ visible, ranking, selection, compareHref }: Props) {
+export function ProductGrid({ visible, ranking, selection, compareHref, layout = 'grid' }: Props) {
+  const headedTie = layout === 'shelf' ? Infinity : HEADED_TIE;
   const counts = new Map<number, number>();
   for (const { rank } of ranking) {
     if (rank !== null) counts.set(rank, (counts.get(rank) ?? 0) + 1);
@@ -35,7 +38,7 @@ export function ProductGrid({ visible, ranking, selection, compareHref }: Props)
   // Keep everything else in one grid; a big tie starts and ends its own full-width section.
   const groups: Group[] = [];
   for (const item of visible) {
-    const tiedRank = item.rank !== null && (counts.get(item.rank) ?? 0) >= HEADED_TIE ? item.rank : null;
+    const tiedRank = item.rank !== null && (counts.get(item.rank) ?? 0) >= headedTie ? item.rank : null;
     const previous = groups.at(-1);
     if (previous && previous.tiedRank === tiedRank) previous.items.push(item);
     else groups.push({ tiedRank, items: [item] });
@@ -50,7 +53,7 @@ export function ProductGrid({ visible, ranking, selection, compareHref }: Props)
               공동 {tiedRank}위 <small>{counts.get(tiedRank)}개</small>
             </h3>
           )}
-          <div className="product-grid">
+          <div className={layout === 'shelf' ? 'product-grid shelf' : 'product-grid'}>
             {items.map(item => (
               <ProductCard key={item.product.id} ranked={item} href={`/product/${item.product.id}${productQuery}`} nutrient={nutrient}
                 tied={item.rank !== null && (counts.get(item.rank) ?? 0) > 1} showRank={tiedRank === null}

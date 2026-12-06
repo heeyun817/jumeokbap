@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CATEGORIES, METRICS, formatNumber, servingText, type Category } from '@jumeokbap/core';
+import { CATEGORIES, METRICS, formatNumber, needsProteinSource, servingText, type Category } from '@jumeokbap/core';
 import { CompareTray } from '@/components/CompareTray';
 import { GoalRail } from '@/components/GoalRail';
 import { SiteHeader } from '@/components/SiteHeader';
 import { catalog, comparedProducts, ranking } from '@/lib/data';
 import { criteriaName, criteriaOf, parseSelection, scoringQuery, type SearchParams } from '@/lib/selection';
-import { brandName } from '@/lib/view';
+import { brandName, proteinNote } from '@/lib/view';
 import { METRIC_LABELS } from '@/lib/weights';
 
 export const metadata: Metadata = { title: '점수 기준' };
@@ -65,6 +65,12 @@ export default async function ScoringPage({ searchParams }: { searchParams: Prom
               <meter min={0} max={100} value={weight} aria-label={`${METRIC_LABELS[metric].name} 배점`} />
             </div>
           ))}
+          {needsProteinSource(parts) && (
+            <p className="gate-note">
+              {proteinNote(selection)} 아메리카노나 젤리처럼 단백질이 거의 없는 메뉴는 점수가 있어도 순위에 넣지 않아요.
+              식약처 ‘단백질 함유’ 표시 기준을 빌렸어요.
+            </p>
+          )}
         </section>
 
         <div>
